@@ -1,0 +1,237 @@
+{
+ "version": "0.1.96",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_041218_468183_v0196_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_041301_383899_v0196_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_041320_690937_v0196_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_041331_034456_v0196_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "brain",
+   "label": "Hoping for a little affection",
+   "ids": [
+    "03219:00125a"
+   ],
+   "file": "20261221_041357_783373_v0196_kurano_proof_03219_00125a_ea100a07_68df8c447d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "score",
+   "label": "A wager",
+   "ids": [
+    "03220:000e0d"
+   ],
+   "file": "20261221_041411_120004_v0196_kurano_proof_03220_000e0d_ea100a07_dfcac80451.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "comparison",
+   "label": "The monkey comparison",
+   "ids": [
+    "03221:001df0"
+   ],
+   "file": "20261221_041423_041413_v0196_kurano_proof_03221_001df0_ea100a07_594435cf4e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "sight",
+   "label": "Seeing a face",
+   "ids": [
+    "03222:002293"
+   ],
+   "file": "20261221_041433_771483_v0196_kurano_proof_03222_002293_ea100a07_f1f4989de3.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "backup",
+   "label": "Araki and the pun",
+   "ids": [
+    "03223:002dd1"
+   ],
+   "file": "20261221_041445_409653_v0196_kurano_proof_03223_002dd1_ea100a07_46bba42461.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "enemy",
+   "label": "Three name references",
+   "ids": [
+    "03224:00461c"
+   ],
+   "file": "20261221_041458_128700_v0196_kurano_proof_03224_00461c_ea100a07_1ad834dc26.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "fate",
+   "label": "A dilemma",
+   "ids": [
+    "03225:001896"
+   ],
+   "file": "20261221_041509_745733_v0196_kurano_proof_03225_001896_ea100a07_a78ac35fe2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "home",
+   "label": "Home",
+   "ids": [
+    "03226:001893"
+   ],
+   "file": "20261221_041520_745685_v0196_kurano_proof_03226_001893_ea100a07_bab0c3c59b.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "sister",
+   "label": "Yuki and Hikaru",
+   "ids": [
+    "03227:00218d"
+   ],
+   "file": "20261221_041531_774938_v0196_kurano_proof_03227_00218d_ea100a07_349c24bd77.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "family",
+   "label": "A remembered district",
+   "ids": [
+    "03228:000e91"
+   ],
+   "file": "20261221_041545_031061_v0196_kurano_proof_03228_000e91_ea100a07_20b87876b8.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_041600_338853_v0196_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

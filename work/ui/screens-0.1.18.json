@@ -1,0 +1,186 @@
+{
+ "version": "0.1.18",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261216_005159_443021_v0118_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "EE3736B9"
+  },
+  {
+   "file": "20261216_005237_553001_v0118_kurano_proof_13166_000ed7_ea100a07_4e8c6ae464.png",
+   "ids": [
+    "13166:000ed7",
+    "13166:000eee"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    210,
+    51
+   ]
+  },
+  {
+   "file": "20261216_005248_721749_v0118_kurano_proof_13167_001df5_ea100a07_435be0df28.png",
+   "ids": [
+    "13167:001df5",
+    "13167:001e8c"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    368,
+    79
+   ]
+  },
+  {
+   "file": "20261216_005258_545646_v0118_kurano_proof_13168_0011b0_ea100a07_e934323db0.png",
+   "ids": [
+    "13168:0011b0",
+    "13168:0011be"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    270,
+    51
+   ]
+  },
+  {
+   "file": "20261216_005307_683466_v0118_kurano_proof_13168_001213_ea100a07_e6419f148d.png",
+   "ids": [
+    "13168:001213"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    269,
+    23
+   ]
+  },
+  {
+   "file": "20261216_005317_813830_v0118_kurano_proof_13168_00667b_ea100a07_28e9ac928d.png",
+   "ids": [
+    "13168:00667b",
+    "13168:00668f"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    309,
+    51
+   ]
+  },
+  {
+   "file": "20261216_005329_744155_v0118_kurano_proof_13170_000494_ea100a07_30877708cf.png",
+   "ids": [
+    "13170:000494",
+    "13170:0004b5",
+    "13170:0004ca"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    369,
+    79
+   ]
+  },
+  {
+   "file": "20261216_005340_732613_v0118_kurano_proof_13171_000331_ea100a07_0718df2f16.png",
+   "ids": [
+    "13171:000331",
+    "13171:00035e",
+    "13171:000387"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    282,
+    79
+   ]
+  },
+  {
+   "file": "20261216_005352_745770_v0118_kurano_proof_13174_000bf2_ea100a07_30bbcbcd26.png",
+   "ids": [
+    "13174:000bf2",
+    "13174:000c0d",
+    "13174:000c2e"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    309,
+    79
+   ]
+  },
+  {
+   "file": "20261216_005405_786683_v0118_kurano_proof_13176_0009a7_ea100a07_4c9ce0ca8d.png",
+   "ids": [
+    "13176:0009a7",
+    "13176:0009d4",
+    "13176:0009e9"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    302,
+    79
+   ]
+  },
+  {
+   "file": "20261216_005418_758419_v0118_kurano_proof_13178_000728_ea100a07_a83f51ff8b.png",
+   "ids": [
+    "13178:000728",
+    "13178:00074b",
+    "13178:000768"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    359,
+    79
+   ]
+  },
+  {
+   "file": "20261216_005428_926319_v0118_kurano_proof_13168_003689_ea100a07_52f8f65413.png",
+   "ids": [
+    "13168:003689"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    452,
+    23
+   ]
+  }
+ ]
+}

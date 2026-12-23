@@ -1,0 +1,115 @@
+{
+  "source": "SCPS-15110 10972:0014a6 through 10972:0019de, linked by award name ID.",
+  "dialogue": {
+    "source": "GH_036.TXT 11986:000b0c, 11986:0013cf, 11986:002b5f and https://sekino.seesaa.net/article/11304765.html. Romanization of Murbusbeihelm is provisional.",
+    "ますらお": "Masurao",
+    "士魂徽章": "Shikon Badge",
+    "badge_source": "11990:0014ad, an earlier award listed at https://gpm.kumalog.com/database/kunsho.html. English label chosen for this translation.",
+    "カエンジェル": "Kaengel",
+    "nickname_source": "11989:00205c, Kaen's angel persona in the Dragonfly Demon skit. Localized wordplay.",
+    "極楽トンボ": "Happy-Go-Lucky (dragonfly badge)",
+    "絢爛舞踏祭": "Kenran Butosai",
+    "第６世界": "Sixth World",
+    "アルガナ・ナイツ": "Argana Knights",
+    "アルガナ勲章": "Argana Medal",
+    "alias_source": "11998:000b3b, alternate name for the individual Gold Winged Sword Medal. Argana follows the provisional inscription in GH_043.",
+    "ウーンズライオン": "Wounded Lion",
+    "lion_source": "GH_050 rows 49–50, 69–72 and 92–94. Use the same English name for the phonetic and kanji labels.",
+    "order_source": "11993:000e9d, 11993:000ec4, 11993:001812. Inscription matches https://w.atwiki.jp/wiki3_hope/pages/142.html in Japanese. English spelling provisional.",
+    "ブータ": "Buta",
+    "cat_source": "11995:0015cd and https://www.alfasystem.net/game/gp/character_syoukai7.html",
+    "万葉集": "Man'yoshu",
+    "防人": "defender, frontier guard",
+    "ぼうじん": "deefender",
+    "shield_source": "11995:001243, 11995:00164f, 11995:0019aa, 11995:002045. Normal reading sakimori in https://kotenlibrary.jp/en/manyoshu/20/4425/. Use deefender only for the mistaken reading.",
+    "マジックソード・オブ・ムルブスベイヘルム": "Magic Sword of Murbusbeihelm",
+    "マジック・オブ・ムルブスベイヘルム": "Magic of Murbusbeihelm"
+  },
+  "awards": [
+    {
+      "id": "10972:0014a6",
+      "jp": "傷ついた獅子勲章",
+      "en": "Wounded Lion Medal"
+    },
+    {
+      "id": "10972:0014f4",
+      "jp": "銀剣突撃勲章",
+      "en": "Silver Sword Assault Medal"
+    },
+    {
+      "id": "10972:001542",
+      "jp": "黄金突撃勲章",
+      "en": "Gold Assault Medal"
+    },
+    {
+      "id": "10972:001590",
+      "jp": "黄金剣翼突撃勲章",
+      "en": "Gold Winged Sword Medal"
+    },
+    {
+      "id": "10972:0015de",
+      "jp": "銀楯従事章",
+      "en": "Silver Shield Service Medal"
+    },
+    {
+      "id": "10972:001628",
+      "jp": "火の国の宝剣",
+      "en": "Jewel Sword of the Land of Fire"
+    },
+    {
+      "id": "10972:00168c",
+      "jp": "絢爛舞踏章",
+      "en": "Glorious Dance Medal"
+    },
+    {
+      "id": "10972:0016e6",
+      "jp": "極楽トンボ章",
+      "en": "Happy-Go-Lucky Medal"
+    },
+    {
+      "id": "10972:001740",
+      "jp": "手作り勲章",
+      "en": "Handmade Medal"
+    },
+    {
+      "id": "10972:001794",
+      "jp": "黄金武士団勲章",
+      "en": "Order of the Golden Samurai"
+    },
+    {
+      "id": "10972:0017e8",
+      "jp": "黄金剣翼武士団勲章",
+      "en": "Golden Winged Sword Order"
+    },
+    {
+      "id": "10972:001840",
+      "jp": "奪回従軍記章",
+      "en": "Liberation Campaign Medal"
+    },
+    {
+      "id": "10972:001888",
+      "jp": "防人の盾",
+      "en": "Defender's Shield"
+    },
+    {
+      "id": "10972:0018d0",
+      "jp": "市民からの感謝状",
+      "en": "Citizens' Letter of Thanks"
+    },
+    {
+      "id": "10972:00193e",
+      "jp": "議会名誉勲章",
+      "en": "Parliamentary Medal of Honor"
+    },
+    {
+      "id": "10972:00198a",
+      "jp": "勝利勲章",
+      "en": "Victory Medal"
+    },
+    {
+      "id": "10972:0019de",
+      "jp": "一等賞メダル",
+      "en": "First Prize Medal"
+    }
+  ]
+}

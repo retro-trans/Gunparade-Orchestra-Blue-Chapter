@@ -1,0 +1,1631 @@
+{
+ "objective": {
+  "ids": [261, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 299, 300],
+  "boxes": [
+   [154, 164, 50, 13, "white", "right", "left", 7]
+  ]
+ },
+ "objectiveRadar": {
+  "ids": [262],
+  "boxes": [
+   [154, 164, 50, 10, "white", "right", "left", 7]
+  ]
+ },
+ "leader": {
+  "ids": [261, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 285, 299, 300],
+  "boxes": [
+   [224, 211, 55, 13, "white", "black", "left", 7]
+  ]
+ },
+ "radarLeader": {
+  "ids": [262],
+  "boxes": [
+   [224, 211, 3, 13, "white", "black"],
+   [231, 211, 57, 13, "white", "black", "left", 7]
+  ]
+ },
+ "unit0": {
+  "ids": [261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 283, 285, 299, 300],
+  "boxes": [
+   [294, 214, 40, 13, "white", "black", "left", 7]
+  ]
+ },
+ "order0F": {
+  "ids": [261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 273, 274, 276, 278, 279, 281, 299, 300],
+  "boxes": [
+   [294, 230, 25, 12, "white", "follow", "left", 7]
+  ]
+ },
+ "order0H": {
+  "ids": [271, 272, 277, 280, 283, 285],
+  "boxes": [
+   [294, 230, 25, 12, "white", "hold", "left", 7]
+  ]
+ },
+ "order0N": {
+  "ids": [275],
+  "boxes": [
+   [294, 230, 25, 12, "white", "normal", "left", 7]
+  ]
+ },
+ "unit1": {
+  "ids": [261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 283, 285, 299, 300],
+  "boxes": [
+   [341, 214, 40, 13, "white", "black", "left", 7]
+  ]
+ },
+ "order1F": {
+  "ids": [264, 279, 281, 299, 300],
+  "boxes": [
+   [341, 230, 25, 12, "white", "follow", "left", 7]
+  ]
+ },
+ "order1H": {
+  "ids": [261, 262, 263, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 276, 277, 278, 280, 283, 285],
+  "boxes": [
+   [341, 230, 25, 12, "white", "hold", "left", 7]
+  ]
+ },
+ "order1N": {
+  "ids": [275],
+  "boxes": [
+   [341, 230, 25, 12, "white", "normal", "left", 7]
+  ]
+ },
+ "unit2": {
+  "ids": [261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 285, 299, 300],
+  "boxes": [
+   [388, 214, 40, 13, "white", "black", "left", 7]
+  ]
+ },
+ "order2F": {
+  "ids": [264, 279, 281, 299, 300],
+  "boxes": [
+   [388, 230, 25, 12, "white", "follow", "left", 7]
+  ]
+ },
+ "order2H": {
+  "ids": [261, 262, 263, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 276, 277, 278, 280, 285],
+  "boxes": [
+   [388, 230, 25, 12, "white", "hold", "left", 7]
+  ]
+ },
+ "order2N": {
+  "ids": [275],
+  "boxes": [
+   [388, 230, 25, 12, "white", "normal", "left", 7]
+  ]
+ },
+ "unit3": {
+  "ids": [261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 285, 299, 300],
+  "boxes": [
+   [435, 214, 40, 13, "white", "black", "left", 7]
+  ]
+ },
+ "order3F": {
+  "ids": [264, 265, 279, 281, 299, 300],
+  "boxes": [
+   [435, 230, 25, 12, "white", "follow", "left", 7]
+  ]
+ },
+ "order3H": {
+  "ids": [261, 262, 263, 266, 267, 268, 269, 270, 271, 272, 273, 274, 276, 277, 278, 280, 285],
+  "boxes": [
+   [435, 230, 25, 12, "white", "hold", "left", 7]
+  ]
+ },
+ "order3N": {
+  "ids": [275],
+  "boxes": [
+   [435, 230, 25, 12, "white", "normal", "left", 7]
+  ]
+ },
+ "order4F": {
+  "ids": [264, 279, 281, 299, 300],
+  "boxes": [
+   [481, 230, 25, 12, "white", "follow", "left", 7]
+  ]
+ },
+ "order4H": {
+  "ids": [261, 262, 263, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 276, 277, 278, 280, 282, 283, 284, 285],
+  "boxes": [
+   [481, 230, 25, 12, "white", "hold", "left", 7]
+  ]
+ },
+ "order4N": {
+  "ids": [275],
+  "boxes": [
+   [481, 230, 25, 12, "white", "normal", "left", 7]
+  ]
+ },
+ "selected": {
+  "ids": [283, 284],
+  "boxes": [
+   [435, 214, 2, 13, "white", "black"],
+   [435, 230, 2, 12, "white", "hold"],
+   [439, 214, 36, 13, "white", "black", "left", 7],
+   [439, 230, 18, 12, "white", "hold", "left", 7],
+   [388, 210, 39, 13, "white", "black", "left", 7],
+   [388, 226, 23, 13, "white", "hold", "left", 7]
+  ]
+ },
+ "mission": {
+  "ids": [261],
+  "boxes": [
+   [18, 114, 90, 22, "ink", "light"]
+  ]
+ },
+ "radar": {
+  "ids": [262],
+  "boxes": [
+   [24, 133, 90, 22, "ink", "light"]
+  ]
+ },
+ "platoon": {
+  "ids": [263],
+  "boxes": [
+   [528, 160, 90, 22, "ink", "light"]
+  ]
+ },
+ "sortie": {
+  "ids": [264],
+  "boxes": [
+   [284, 96, 72, 13, "lavender", "black"],
+   [298, 110, 43, 17, "lavender", "dark"],
+   [284, 141, 73, 21, "white", "dark"]
+  ]
+ },
+ "report": {
+  "ids": [265],
+  "boxes": [
+   [250, 177, 106, 12, "white", "dark", "left"],
+   [250, 189, 106, 13, "white", "dark", "left", 7]
+  ]
+ },
+ "markers": {
+  "ids": [266],
+  "boxes": [
+   [522, 32, 90, 22, "ink", "light"]
+  ]
+ },
+ "enemy": {
+  "ids": [267],
+  "boxes": [
+   [525, 63, 90, 22, "ink", "light"]
+  ]
+ },
+ "position": {
+  "ids": [268],
+  "boxes": [
+   [534, 70, 89, 16, "ink", "light"],
+   [534, 86, 89, 16, "ink", "light"]
+  ]
+ },
+ "aim269": {
+  "ids": [269],
+  "boxes": [
+   [524, 53, 58, 22, "ink", "light"]
+  ]
+ },
+ "aim270": {
+  "ids": [270],
+  "boxes": [
+   [524, 70, 58, 22, "ink", "light"]
+  ]
+ },
+ "aim271": {
+  "ids": [271, 272],
+  "boxes": [
+   [523, 56, 58, 22, "ink", "light"]
+  ]
+ },
+ "reload": {
+  "ids": [273],
+  "boxes": [
+   [525, 44, 89, 17, "ink", "light"],
+   [525, 61, 89, 17, "ink", "light"]
+  ]
+ },
+ "empty": {
+  "ids": [274],
+  "boxes": [
+   [523, 53, 89, 17, "ink", "light"],
+   [523, 70, 89, 17, "ink", "light"]
+  ]
+ },
+ "broken": {
+  "ids": [275],
+  "boxes": [
+   [523, 60, 90, 22, "ink", "light"],
+   [249, 255, 31, 12, "white", "red", "center", 7]
+  ]
+ },
+ "alert": {
+  "ids": [276],
+  "boxes": [
+   [523, 106, 90, 22, "ink", "light"]
+  ]
+ },
+ "vbat": {
+  "ids": [267, 270],
+  "boxes": [
+   [391, 87, 34, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "locked": {
+  "ids": [271],
+  "boxes": [
+   [366, 91, 34, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "lock2": {
+  "ids": [272],
+  "boxes": [
+   [366, 93, 34, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "swarm": {
+  "ids": [276],
+  "boxes": [
+   [209, 120, 34, 9, "orange", "tag", "center", 7],
+   [316, 117, 34, 9, "orange", "tag", "center", 7],
+   [387, 94, 34, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "scope": {
+  "ids": [277, 280],
+  "boxes": [
+   [334, 104, 34, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "turret": {
+  "ids": [279],
+  "boxes": [
+   [342, 65, 39, 9, "orange", "tag", "center", 7],
+   [427, 106, 34, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "air": {
+  "ids": [281],
+  "boxes": [
+   [331, 65, 37, 9, "orange", "tag", "center", 7],
+   [465, 125, 15, 9, "orange", "tag", "center", 7],
+   [491, 125, 4, 9, "orange", "tag", "center", 7]
+  ]
+ },
+ "weapon": {
+  "ids": [282],
+  "boxes": [
+   [527, 170, 90, 22, "ink", "light"],
+   [312, 209, 106, 14, "white", "right", "left", 7],
+   [312, 226, 107, 12, "white", "right", "left"],
+   [451, 215, 6, 12, "white", "black"],
+   [451, 231, 6, 11, "white", "hold"]
+  ]
+ },
+ "camera": {
+  "ids": [283],
+  "boxes": [
+   [524, 179, 89, 17, "ink", "light"],
+   [524, 196, 89, 16, "ink", "light"]
+  ]
+ },
+ "subWeapon": {
+  "ids": [284],
+  "boxes": [
+   [521, 162, 89, 17, "ink", "light"],
+   [521, 179, 89, 17, "ink", "light"],
+   [242, 209, 108, 14, "white", "right", "left", 7],
+   [242, 225, 108, 14, "white", "right", "left", 7]
+  ]
+ },
+ "radarZoom": {
+  "ids": [285],
+  "boxes": [
+   [16, 158, 90, 22, "ink", "light"]
+  ]
+ },
+ "brief": {
+  "ids": [248],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [180, 218, 320, 17, "white", "black", "left", 12],
+   [180, 235, 320, 18, "white", "black", "left", 12],
+   [284, 261, 51, 17, "sky", "black", "center", 10],
+   [359, 261, 25, 17, "sky", "black", "center", 7]
+  ]
+ },
+ "balance": {
+  "ids": [249, 251],
+  "boxes": [
+   [369, 49, 130, 14, "white", "black", "left", 7],
+   [293, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "briefMenu": {
+  "ids": [249],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [172, 49, 52, 13, "sky", "black", "left", 7],
+   [226, 49, 40, 13, "white", "black", "left", 7],
+   [190, 63, 105, 12, "white", "right", "left", 7],
+   [188, 75, 109, 13, "white", "row", "left", 7],
+   [165, 90, 63, 14, "sky", "black", "left", 7],
+   [247, 90, 44, 14, "white", "black", "left", 7],
+   [183, 105, 112, 13, "white", "right", "left", 7],
+   [165, 132, 54, 14, "sky", "black", "left", 7],
+   [222, 132, 78, 14, "white", "black", "left", 7],
+   [183, 146, 112, 13, "white", "right", "left", 7],
+   [164, 174, 82, 13, "sky", "black", "left", 7],
+   [252, 174, 57, 13, "white", "black", "left", 7],
+   [167, 187, 45, 13, "white", "col", "left", 7],
+   [214, 187, 45, 13, "white", "col", "left", 7],
+   [261, 187, 45, 13, "white", "col", "left", 7],
+   [181, 200, 34, 13, "white", "right", "left", 7],
+   [228, 200, 34, 13, "white", "right", "left", 7],
+   [275, 200, 34, 13, "white", "right", "left", 7],
+   [201, 224, 104, 24, "white", "black"],
+   [345, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "allies": {
+  "ids": [251],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [173, 63, 113, 13, "sky", "dark", "left", 7],
+   [345, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "organize": {
+  "ids": [250, 258, 259],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"]
+  ]
+ },
+ "input": {
+  "ids": [250, 258, 259, 260],
+  "boxes": [
+   [265, 261, 32, 17, "sky", "black", "center", 10],
+   [317, 261, 31, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "exitMenu": {
+  "ids": [250, 259],
+  "boxes": [
+   [369, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "backMenu": {
+  "ids": [258, 260],
+  "boxes": [
+   [369, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "soldier0": {
+  "ids": [250, 254, 258, 259],
+  "boxes": [
+   [185, 52, 95, 13, "white", "black", "left", 7]
+  ]
+ },
+ "scout0": {
+  "ids": [250],
+  "boxes": [
+   [202, 68, 54, 12, "white", "left", "left", 7],
+   [202, 81, 105, 13, "white", "right", "left", 7],
+   [202, 95, 105, 13, "white", "right", "left", 7]
+  ]
+ },
+ "totals0": {
+  "ids": [254],
+  "boxes": [
+   [185, 68, 79, 12, "sky", "right", "left", 7],
+   [197, 81, 51, 13, "white", "left", "left", 7],
+   [185, 95, 70, 13, "sky", "right", "left", 7]
+  ]
+ },
+ "soldier1": {
+  "ids": [250, 254],
+  "boxes": [
+   [185, 119, 95, 13, "white", "black", "left", 7]
+  ]
+ },
+ "scout1": {
+  "ids": [250],
+  "boxes": [
+   [202, 135, 54, 12, "muted", "left", "left", 7],
+   [202, 148, 105, 13, "muted", "right", "left", 7],
+   [202, 162, 105, 13, "muted", "right", "left", 7]
+  ]
+ },
+ "totals1": {
+  "ids": [254],
+  "boxes": [
+   [185, 135, 79, 12, "sky", "right", "left", 7],
+   [197, 148, 51, 13, "white", "left", "left", 7],
+   [185, 162, 70, 13, "sky", "right", "left", 7]
+  ]
+ },
+ "soldier2": {
+  "ids": [250, 254],
+  "boxes": [
+   [185, 186, 95, 13, "white", "black", "left", 7]
+  ]
+ },
+ "scout2": {
+  "ids": [250],
+  "boxes": [
+   [202, 202, 54, 12, "muted", "left", "left", 7],
+   [202, 215, 105, 13, "muted", "right", "left", 7],
+   [202, 229, 105, 13, "muted", "right", "left", 7]
+  ]
+ },
+ "totals2": {
+  "ids": [254],
+  "boxes": [
+   [185, 202, 79, 12, "sky", "right", "left", 7],
+   [197, 215, 51, 13, "white", "left", "left", 7],
+   [185, 229, 70, 13, "sky", "right", "left", 7]
+  ]
+ },
+ "soldier3": {
+  "ids": [250, 254],
+  "boxes": [
+   [367, 61, 95, 13, "white", "black", "left", 7]
+  ]
+ },
+ "scout3": {
+  "ids": [250],
+  "boxes": [
+   [384, 77, 54, 12, "muted", "left", "left", 7],
+   [384, 90, 105, 13, "muted", "right", "left", 7],
+   [384, 104, 105, 13, "muted", "right", "left", 7]
+  ]
+ },
+ "totals3": {
+  "ids": [254],
+  "boxes": [
+   [367, 77, 79, 12, "sky", "right", "left", 7],
+   [379, 90, 51, 13, "white", "left", "left", 7],
+   [367, 104, 70, 13, "sky", "right", "left", 7]
+  ]
+ },
+ "soldier4": {
+  "ids": [250, 254],
+  "boxes": [
+   [367, 128, 95, 13, "white", "black", "left", 7]
+  ]
+ },
+ "scout4": {
+  "ids": [250],
+  "boxes": [
+   [384, 144, 54, 12, "muted", "left", "left", 7],
+   [384, 157, 105, 13, "muted", "right", "left", 7],
+   [384, 171, 105, 13, "muted", "right", "left", 7]
+  ]
+ },
+ "totals4": {
+  "ids": [254],
+  "boxes": [
+   [367, 144, 79, 12, "sky", "right", "left", 7],
+   [379, 157, 51, 13, "white", "left", "left", 7],
+   [367, 171, 70, 13, "sky", "right", "left", 7]
+  ]
+ },
+ "missionInfo": {
+  "ids": [250],
+  "boxes": [
+   [330, 198, 111, 13, "white", "row", "left", 7],
+   [330, 211, 111, 13, "white", "row", "left", 7],
+   [330, 237, 42, 13, "white", "row", "left", 7]
+  ]
+ },
+ "victory": {
+  "ids": [252],
+  "boxes": [
+   [258, 74, 124, 25, "gold", "black", "center", 22],
+   [258, 99, 124, 29, "gold", "black", "center", 26],
+   [262, 137, 116, 21, "white", "dark"],
+   [150, 187, 89, 17, "white", "black", "left", 11],
+   [150, 205, 89, 17, "white", "black", "left", 11],
+   [150, 223, 89, 17, "white", "black", "left", 11]
+  ]
+ },
+ "resultsNext": {
+  "ids": [253, 254, 255],
+  "boxes": [
+   [317, 261, 38, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "leaderStats": {
+  "ids": [253],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [276, 51, 113, 13, "white", "black", "left", 7],
+   [276, 65, 94, 14, "sky", "right", "left", 7],
+   [276, 79, 94, 14, "sky", "right", "left", 7],
+   [276, 93, 94, 14, "sky", "right", "left", 7],
+   [239, 111, 59, 13, "sky", "right", "left", 7],
+   [239, 124, 59, 13, "sky", "right", "left", 7],
+   [239, 138, 59, 13, "sky", "right", "left", 7],
+   [239, 151, 59, 13, "sky", "right", "left", 7],
+   [239, 165, 59, 13, "sky", "right", "left", 7],
+   [304, 111, 62, 13, "white", "row", "left", 7],
+   [304, 124, 62, 13, "white", "row", "left", 7],
+   [304, 138, 62, 13, "white", "row", "left", 7],
+   [239, 182, 106, 16, "sky", "right", "left", 7],
+   [239, 198, 101, 12, "white", "right", "left", 7],
+   [239, 210, 101, 12, "white", "right", "left", 7],
+   [239, 222, 101, 12, "white", "right", "left", 7],
+   [239, 234, 101, 14, "white", "right", "left", 7]
+  ]
+ },
+ "statistics": {
+  "ids": [254],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"]
+  ]
+ },
+ "scrap": {
+  "ids": [255],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [207, 56, 220, 13, "white", "black", "center", 7],
+   [207, 69, 220, 13, "white", "black", "center", 7],
+   [208, 109, 92, 13, "white", "row", "left", 7],
+   [327, 109, 115, 13, "white", "row", "left", 7]
+  ]
+ },
+ "equipment": {
+  "ids": [256, 257, 298],
+  "boxes": [
+   [139, 26, 55, 10, "sky", "black", "left", 7],
+   [256, 26, 30, 10, "sky", "black", "left", 7],
+   [139, 50, 45, 11, "sky", "dark", "left", 7],
+   [256, 50, 39, 11, "sky", "dark", "left", 7],
+   [330, 29, 100, 12, "sky", "black", "left", 7],
+   [145, 79, 46, 10, "white", "dark", "left", 7],
+   [142, 94, 66, 12, "sky", "dark", "left", 7],
+   [142, 151, 66, 13, "sky", "dark", "left", 7],
+   [150, 165, 84, 14, "sky", "right", "left", 7],
+   [150, 179, 84, 14, "sky", "right", "left", 7],
+   [150, 194, 84, 14, "sky", "right", "left", 7],
+   [150, 208, 84, 14, "sky", "right", "left", 7],
+   [181, 261, 38, 17, "sky", "black", "center", 10],
+   [255, 261, 36, 17, "sky", "black", "center", 10],
+   [322, 261, 40, 17, "sky", "black", "center", 10],
+   [383, 261, 30, 17, "sky", "black", "center", 10],
+   [431, 261, 30, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "gear256": {
+  "ids": [256],
+  "boxes": [
+   [139, 36, 112, 11, "white", "black", "left", 7],
+   [139, 61, 99, 12, "white", "dark", "left", 7],
+   [331, 43, 20, 11, "muted", "dark", "center", 7],
+   [355, 43, 20, 11, "muted", "dark", "center", 7],
+   [379, 43, 20, 11, "white", "dark", "center", 7],
+   [403, 43, 20, 11, "white", "dark", "center", 7],
+   [427, 43, 20, 11, "white", "dark", "center", 7],
+   [451, 43, 20, 11, "white", "dark", "center", 7],
+   [475, 43, 20, 11, "muted", "dark", "center", 7],
+   [170, 109, 26, 10, "gold", "dark", "center", 7],
+   [170, 123, 26, 10, "gold", "dark", "center", 7],
+   [170, 138, 47, 9, "white", "dark", "center", 7]
+  ]
+ },
+ "gear257": {
+  "ids": [257],
+  "boxes": [
+   [139, 36, 112, 11, "white", "black", "left", 7],
+   [139, 61, 99, 12, "white", "dark", "left", 7],
+   [331, 43, 20, 11, "white", "dark", "center", 7],
+   [355, 43, 20, 11, "muted", "dark", "center", 7],
+   [379, 43, 20, 11, "muted", "dark", "center", 7],
+   [403, 43, 20, 11, "muted", "dark", "center", 7],
+   [427, 43, 20, 11, "muted", "dark", "center", 7],
+   [451, 43, 20, 11, "muted", "dark", "center", 7],
+   [475, 43, 20, 11, "muted", "dark", "center", 7],
+   [170, 109, 26, 10, "sky", "dark", "center", 7],
+   [170, 123, 26, 10, "sky", "dark", "center", 7],
+   [170, 138, 47, 9, "white", "dark", "center", 7]
+  ]
+ },
+ "gear298": {
+  "ids": [298],
+  "boxes": [
+   [139, 36, 112, 11, "white", "black", "left", 7],
+   [139, 61, 99, 12, "white", "dark", "left", 7],
+   [331, 43, 20, 11, "white", "dark", "center", 7],
+   [355, 43, 20, 11, "muted", "dark", "center", 7],
+   [379, 43, 20, 11, "muted", "dark", "center", 7],
+   [403, 43, 20, 11, "muted", "dark", "center", 7],
+   [427, 43, 20, 11, "muted", "dark", "center", 7],
+   [451, 43, 20, 11, "muted", "dark", "center", 7],
+   [475, 43, 20, 11, "muted", "dark", "center", 7],
+   [170, 109, 26, 10, "gold", "dark", "center", 7],
+   [170, 123, 26, 10, "sky", "dark", "center", 7],
+   [170, 138, 26, 9, "gold", "dark", "center", 7]
+  ]
+ },
+ "amphib": {
+  "ids": [257],
+  "boxes": [
+   [204, 107, 111, 14, "white", "dark", "left", 7],
+   [204, 121, 111, 14, "white", "dark", "left", 7]
+  ]
+ },
+ "claw": {
+  "ids": [298],
+  "boxes": [
+   [204, 121, 96, 14, "white", "dark", "left", 7]
+  ]
+ },
+ "attributes": {
+  "ids": [258, 259, 260],
+  "boxes": [
+   [327, 59, 88, 14, "sky", "dark", "left", 7],
+   [338, 74, 62, 13, "white", "dark", "left", 7],
+   [338, 87, 62, 13, "white", "dark", "left", 7]
+  ]
+ },
+ "class": {
+  "ids": [258, 259],
+  "boxes": [
+   [202, 70, 55, 9, "white", "left", "left", 7],
+   [202, 82, 103, 12, "white", "right", "left", 7],
+   [202, 95, 103, 13, "white", "right", "left", 7],
+   [327, 135, 95, 14, "sky", "dark", "left", 7],
+   [338, 150, 155, 13, "white", "dark", "left", 7],
+   [338, 163, 155, 13, "white", "dark", "left", 7],
+   [338, 176, 155, 13, "white", "dark", "left", 7],
+   [327, 195, 96, 14, "sky", "dark", "left", 7]
+  ]
+ },
+ "pickClass": {
+  "ids": [259],
+  "boxes": [
+   [156, 134, 56, 12, "white", "left", "left", 7],
+   [156, 147, 56, 12, "white", "left", "left", 7],
+   [156, 160, 56, 12, "white", "left", "left", 7],
+   [156, 173, 56, 12, "white", "left", "left", 7],
+   [156, 186, 56, 12, "white", "left", "left", 7],
+   [156, 199, 56, 12, "white", "left", "left", 7],
+   [156, 212, 56, 12, "white", "left", "left", 7],
+   [389, 217, 67, 14, "sky", "black", "left", 7],
+   [395, 238, 56, 14, "sky", "black", "left", 7]
+  ]
+ },
+ "repair": {
+  "ids": [260],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [147, 54, 85, 13, "white", "dark", "left", 7],
+   [180, 71, 95, 13, "white", "right", "left", 7],
+   [180, 84, 117, 13, "white", "right", "left", 7],
+   [180, 97, 117, 13, "white", "right", "left", 7],
+   [180, 110, 117, 13, "white", "right", "left", 7],
+   [156, 159, 114, 12, "white", "right", "left", 7],
+   [156, 172, 114, 12, "white", "right", "left", 7],
+   [156, 185, 114, 12, "white", "right", "left", 7],
+   [156, 198, 114, 12, "white", "right", "left", 7],
+   [274, 159, 18, 12, "white", "left", "left", 7],
+   [274, 172, 18, 12, "white", "left", "left", 7],
+   [274, 185, 18, 12, "white", "left", "left", 7],
+   [274, 198, 18, 12, "white", "left", "left", 7],
+   [32, 178, 90, 22, "ink", "light"],
+   [327, 139, 70, 15, "sky", "dark", "left", 7],
+   [338, 155, 101, 14, "white", "dark", "left", 7]
+  ]
+ },
+ "map": {
+  "ids": [286, 289, 290, 291, 292, 293, 294],
+  "boxes": [
+   [144, 28, 155, 18, "white", "black", "left"],
+   [332, 28, 149, 18, "white", "black", "left"],
+   [158, 49, 45, 11, "white", "black", "left", 7],
+   [277, 55, 34, 11, "white", "black", "left", 7],
+   [359, 52, 54, 14, "white", "right", "left", 7],
+   [373, 73, 44, 12, "white", "black", "left", 7],
+   [382, 114, 44, 12, "white", "black", "left", 7],
+   [382, 155, 44, 12, "white", "black", "left", 7],
+   [382, 196, 44, 12, "white", "black", "left", 7],
+   [376, 92, 23, 12, "white", "follow", "center", 7],
+   [385, 133, 23, 12, "white", "follow", "center", 7],
+   [385, 174, 23, 12, "white", "follow", "center", 7],
+   [385, 215, 23, 12, "white", "follow", "center", 7],
+   [385, 239, 23, 12, "white", "follow", "center", 7],
+   [410, 92, 41, 12, "white", "right", "center", 7],
+   [419, 133, 41, 12, "white", "right", "center", 7],
+   [419, 174, 41, 12, "white", "right", "center", 7],
+   [419, 215, 41, 12, "white", "right", "center", 7],
+   [212, 261, 58, 17, "sky", "black", "center", 10],
+   [293, 261, 30, 17, "sky", "black", "center", 10],
+   [342, 261, 29, 17, "sky", "black", "center", 10],
+   [405, 261, 50, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "all": {
+  "ids": [286, 289, 290, 291, 292, 294],
+  "boxes": [
+   [141, 238, 54, 14, "white", "row", "center", 7]
+  ]
+ },
+ "follow": {
+  "ids": [286, 289, 290, 291, 292],
+  "boxes": [
+   [173, 183, 89, 14, "white", "dark", "left", 7],
+   [173, 198, 89, 14, "white", "dark", "left", 7],
+   [248, 216, 23, 11, "white", "black", "center", 7]
+  ]
+ },
+ "targetInfo": {
+  "ids": [293, 294],
+  "boxes": [
+   [192, 199, 24, 12, "white", "dark", "left", 7],
+   [239, 199, 33, 12, "white", "dark", "left", 7],
+   [207, 216, 22, 11, "white", "black", "center", 7],
+   [248, 216, 21, 11, "white", "black", "center", 7]
+  ]
+ },
+ "onlyEnemy": {
+  "ids": [293],
+  "boxes": [
+   [174, 183, 94, 14, "white", "dark", "left", 7],
+   [141, 238, 54, 14, "white", "row", "center", 7],
+   [21, 187, 89, 33, "ink", "light"]
+  ]
+ },
+ "slime": {
+  "ids": [294],
+  "boxes": [
+   [174, 183, 94, 14, "white", "dark", "left", 7],
+   [10, 142, 98, 22, "ink", "light"]
+  ]
+ },
+ "forces": {
+  "ids": [289],
+  "boxes": [
+   [21, 20, 90, 22, "ink", "light"]
+  ]
+ },
+ "fullMap": {
+  "ids": [289, 290],
+  "boxes": [
+   [21, 141, 90, 22, "ink", "light"]
+  ]
+ },
+ "units": {
+  "ids": [289, 291, 292],
+  "boxes": [
+   [537, 125, 90, 22, "ink", "light"]
+  ]
+ },
+ "main": {
+  "ids": [287, 296],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [389, 172, 75, 14, "sky", "black", "left", 7],
+   [396, 193, 60, 14, "sky", "black", "left", 7],
+   [262, 261, 33, 17, "sky", "black", "center", 10],
+   [315, 261, 34, 17, "sky", "black", "center", 10],
+   [377, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "support287": {
+  "ids": [287],
+  "boxes": [
+   [172, 69, 130, 17, "white", "right", "left", 12],
+   [164, 90, 130, 17, "white", "right", "left", 12],
+   [164, 112, 130, 17, "white", "right", "left", 12],
+   [164, 133, 130, 17, "white", "right", "left", 12],
+   [164, 155, 130, 17, "white", "right", "left", 12]
+  ]
+ },
+ "support296": {
+  "ids": [296],
+  "boxes": [
+   [164, 69, 130, 17, "white", "right", "left", 12],
+   [164, 90, 130, 17, "white", "right", "left", 12],
+   [164, 112, 130, 17, "white", "right", "left", 12],
+   [164, 133, 130, 17, "white", "right", "left", 12],
+   [172, 155, 130, 17, "white", "right", "left", 12]
+  ]
+ },
+ "assist": {
+  "ids": [295],
+  "boxes": [
+   [257, 103, 126, 23, "white", "dark"]
+  ]
+ },
+ "settings": {
+  "ids": [288],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [167, 81, 149, 19, "white", "row", "left", 13],
+   [167, 104, 149, 19, "white", "row", "left", 13],
+   [167, 128, 149, 19, "white", "row", "left", 13],
+   [353, 57, 57, 17, "white", "row", "center", 12],
+   [353, 81, 57, 17, "white", "row", "center", 12],
+   [353, 105, 57, 17, "white", "row", "center", 12],
+   [353, 129, 57, 17, "white", "row", "center", 12],
+   [187, 159, 83, 12, "white", "row", "left", 7],
+   [187, 171, 83, 12, "white", "row", "left", 7],
+   [187, 185, 83, 12, "white", "row", "left", 7],
+   [187, 197, 83, 12, "white", "row", "left", 7],
+   [302, 159, 81, 12, "white", "row", "left", 7],
+   [302, 171, 81, 12, "white", "row", "left", 7],
+   [302, 185, 81, 13, "white", "row", "left", 7],
+   [302, 199, 81, 12, "white", "row", "left", 7],
+   [405, 159, 74, 13, "white", "left", "left", 7],
+   [405, 172, 74, 13, "white", "left", "left", 7],
+   [405, 185, 74, 13, "white", "left", "left", 7],
+   [405, 198, 74, 13, "white", "left", "left", 7],
+   [187, 214, 127, 12, "white", "row", "left", 7],
+   [187, 226, 131, 13, "white", "row", "left", 7],
+   [345, 213, 133, 14, "white", "row", "left", 7],
+   [345, 231, 133, 14, "white", "row", "left", 7],
+   [269, 261, 31, 17, "sky", "black", "center", 10],
+   [320, 261, 31, 17, "sky", "black", "center", 10],
+   [371, 261, 32, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "trend": {
+  "ids": [297],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [146, 64, 19, 14, "white", "black", "center", 7],
+   [447, 86, 35, 13, "white", "col", "center", 7],
+   [447, 128, 35, 13, "white", "col", "center", 7],
+   [447, 153, 35, 13, "white", "col", "center", 7],
+   [447, 171, 35, 13, "white", "col", "center", 7],
+   [447, 202, 35, 13, "white", "col", "center", 7],
+   [399, 155, 41, 12, "white", "row", "center", 7],
+   [453, 238, 30, 14, "white", "dark", "center", 7],
+   [173, 235, 31, 21, "white", "black", "center", 7],
+   [206, 235, 31, 21, "white", "black", "center", 7],
+   [240, 235, 31, 21, "white", "black", "center", 7],
+   [273, 235, 31, 21, "white", "black", "center", 7],
+   [307, 235, 31, 21, "white", "black", "center", 7],
+   [341, 235, 31, 21, "white", "black", "center", 7],
+   [374, 235, 31, 21, "sky", "black", "center", 7]
+  ]
+ },
+ "commandTitle": {
+  "ids": [302, 304, 305, 306, 309, 312, 316, 321, 330],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"]
+  ]
+ },
+ "actionKeys": {
+  "ids": [302, 303, 305, 306, 308, 309, 313, 314, 316, 320, 321, 322, 323, 340],
+  "boxes": [
+   [264, 261, 33, 17, "sky", "black", "center", 10],
+   [317, 261, 28, 17, "sky", "black", "center", 10],
+   [366, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "singleKeys": {
+  "ids": [304, 330],
+  "boxes": [
+   [281, 261, 32, 17, "sky", "black", "center", 10],
+   [336, 261, 33, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "readOn": {
+  "ids": [312, 315, 318, 326, 331, 333],
+  "boxes": [
+   [317, 261, 40, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "cloutUsage": {
+  "ids": [302, 306, 309, 316, 321],
+  "boxes": [
+   [388, 168, 76, 16, "sky", "dark", "left", 10],
+   [395, 189, 68, 16, "sky", "dark", "left", 10]
+  ]
+ },
+ "menu302,316": {
+  "ids": [302, 316],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "menu303": {
+  "ids": [303],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "paperwork": {
+  "ids": [303],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 215, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "menu304": {
+  "ids": [304],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12]
+  ]
+ },
+ "menu305": {
+  "ids": [305],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "menu306": {
+  "ids": [306],
+  "boxes": [
+   [165, 69, 148, 17, "white", "menu", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [172, 176, 148, 17, "white", "blue", "left", 12]
+  ]
+ },
+ "itemsSchool": {
+  "ids": [308, 323],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 215, 313, 16, "white", "dark", "left", 12],
+   [155, 231, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "menu308": {
+  "ids": [308],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "menu323": {
+  "ids": [323],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "menu309": {
+  "ids": [309],
+  "boxes": [
+   [165, 69, 148, 17, "white", "menu", "left", 12],
+   [172, 90, 161, 17, "white", "blue", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "locations": {
+  "ids": [310],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [156, 191, 54, 11, "white", "dark", "center", 7],
+   [246, 199, 54, 12, "white", "dark", "center", 7],
+   [347, 228, 31, 12, "white", "dark", "center", 7],
+   [435, 167, 41, 12, "white", "dark", "center", 7]
+  ]
+ },
+ "classQuestion": {
+  "ids": [313],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 215, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "menu313": {
+  "ids": [313],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "travel": {
+  "ids": [314],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 215, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "menu314": {
+  "ids": [314],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "dim", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "dim", "menu", "left", 12]
+  ]
+ },
+ "relations": {
+  "ids": [315],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [146, 62, 67, 18, "white", "dark", "left", 12],
+   [430, 62, 64, 18, "white", "dark", "center", 12],
+   [304, 94, 32, 13, "sky", "black", "center", 7],
+   [304, 132, 32, 13, "sky", "black", "center", 7],
+   [304, 170, 32, 13, "sky", "black", "center", 7],
+   [163, 221, 79, 17, "white", "dark", "center", 10],
+   [392, 221, 79, 17, "white", "dark", "center", 10],
+   [272, 208, 94, 11, "sky", "menu", "left", 7],
+   [272, 220, 94, 16, "white", "menu", "center", 7],
+   [272, 237, 95, 12, "sky", "menu", "center", 7]
+  ]
+ },
+ "lookPerson": {
+  "ids": [317],
+  "boxes": [
+   [216, 200, 28, 14, "white", "blue", "center", 7],
+   [221, 193, 17, 7, "white", "blue", "left", 7],
+   [221, 214, 17, 8, "white", "blue", "left", 7],
+   [263, 189, 110, 18, "white", "dark", "left", 12],
+   [263, 211, 145, 17, "white", "dark", "left", 11],
+   [277, 235, 86, 17, "white", "dark", "center", 12],
+   [234, 261, 31, 17, "sky", "black", "center", 10],
+   [286, 261, 58, 17, "sky", "black", "center", 10],
+   [368, 261, 68, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "smile": {
+  "ids": [318],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 202, 264, 18, "white", "dark", "left", 12]
+  ]
+ },
+ "strategy": {
+  "ids": [319],
+  "boxes": [
+   [152, 174, 62, 12, "white", "black", "center", 7],
+   [155, 196, 324, 19, "white", "dark", "left", 13]
+  ]
+ },
+ "lunch": {
+  "ids": [320],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [405, 125, 40, 16, "sky", "dark", "left", 10],
+   [405, 147, 40, 16, "sky", "dark", "left", 10],
+   [405, 169, 42, 16, "sky", "dark", "left", 10],
+   [376, 190, 60, 16, "sky", "dark", "left", 10],
+   [155, 215, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "menu320": {
+  "ids": [320],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "menu321": {
+  "ids": [321],
+  "boxes": [
+   [165, 69, 148, 17, "white", "menu", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [172, 133, 148, 17, "white", "blue", "left", 12]
+  ]
+ },
+ "menu322": {
+  "ids": [322],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12],
+   [165, 176, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "requisition": {
+  "ids": [322],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 215, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "shimashima": {
+  "ids": [326],
+  "boxes": [
+   [155, 202, 272, 18, "white", "dark", "left", 12]
+  ]
+ },
+ "menu330": {
+  "ids": [330],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12]
+  ]
+ },
+ "trainTired": {
+  "ids": [331],
+  "boxes": [
+   [155, 183, 204, 18, "white", "dark", "left", 12],
+   [170, 201, 88, 16, "white", "dark", "left", 11],
+   [170, 218, 88, 16, "white", "dark", "left", 11],
+   [170, 235, 88, 16, "white", "dark", "left", 11]
+  ]
+ },
+ "excellent": {
+  "ids": [332],
+  "boxes": [
+   [270, 122, 179, 58, "gold", "black", "center", 32]
+  ]
+ },
+ "headHome": {
+  "ids": [333],
+  "boxes": [
+   [155, 202, 268, 18, "white", "dark", "left", 12]
+  ]
+ },
+ "menu340": {
+  "ids": [340],
+  "boxes": [
+   [172, 69, 148, 17, "white", "blue", "left", 12],
+   [165, 90, 148, 17, "white", "menu", "left", 12],
+   [165, 112, 148, 17, "white", "menu", "left", 12],
+   [165, 133, 148, 17, "white", "menu", "left", 12],
+   [165, 155, 148, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "study": {
+  "ids": [340],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [155, 215, 313, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "schoolHUD": {
+  "ids": [301, 311, 334, 335, 336, 337, 338, 339, 341, 342, 343, 344, 345, 346, 347, 348],
+  "boxes": [
+   [441, 262, 21, 12, "sky", "dark", "center", 7],
+   [480, 262, 21, 12, "sky", "dark", "center", 7],
+   [474, 216, 27, 11, "sky", "dark", "center", 7],
+   [323, 259, 62, 15, "sky", "dark", "left", 11]
+  ]
+ },
+ "dateThu": {
+  "ids": [301, 311, 335, 337, 338, 339, 341, 342, 344, 345, 346, 347, 348],
+  "boxes": [
+   [146, 259, 88, 15, "white", "dark", "center", 11]
+  ]
+ },
+ "dateMon": {
+  "ids": [334, 336],
+  "boxes": [
+   [146, 259, 88, 15, "white", "dark", "center", 11]
+  ]
+ },
+ "dateClipped": {
+  "ids": [343],
+  "boxes": [
+   [138, 238, 8, 14, "white", "dark", "left", 7],
+   [149, 259, 85, 15, "white", "dark", "center", 11]
+  ]
+ },
+ "walking301": {
+  "ids": [301],
+  "boxes": [
+   [470, 29, 37, 17, "white", "dark", "center", 7],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking311": {
+  "ids": [311],
+  "boxes": [
+   [456, 29, 46, 17, "white", "dark", "center", 7],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking334": {
+  "ids": [334],
+  "boxes": [
+   [398, 29, 104, 17, "white", "dark", "center", 11],
+   [138, 238, 69, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking335": {
+  "ids": [335],
+  "boxes": [
+   [456, 29, 46, 17, "white", "dark", "center", 9],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking336": {
+  "ids": [336],
+  "boxes": [
+   [398, 29, 104, 17, "white", "dark", "center", 11],
+   [138, 238, 44, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking337": {
+  "ids": [337],
+  "boxes": [
+   [441, 29, 61, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking338": {
+  "ids": [338],
+  "boxes": [
+   [413, 29, 89, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking339": {
+  "ids": [339],
+  "boxes": [
+   [470, 29, 32, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking341": {
+  "ids": [341],
+  "boxes": [
+   [355, 29, 147, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking342": {
+  "ids": [342],
+  "boxes": [
+   [456, 29, 46, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking343": {
+  "ids": [343],
+  "boxes": [
+   [456, 29, 46, 17, "white", "dark", "center", 7],
+   [149, 238, 60, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking344": {
+  "ids": [344],
+  "boxes": [
+   [456, 29, 46, 17, "white", "dark", "center", 7],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking345": {
+  "ids": [345],
+  "boxes": [
+   [441, 29, 61, 17, "white", "dark", "center", 9],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking346": {
+  "ids": [346],
+  "boxes": [
+   [470, 29, 32, 17, "white", "dark", "center", 9],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking347": {
+  "ids": [347],
+  "boxes": [
+   [413, 29, 89, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "walking348": {
+  "ids": [348],
+  "boxes": [
+   [426, 29, 76, 17, "white", "dark", "center", 11],
+   [138, 238, 71, 14, "white", "dark", "center", 11]
+  ]
+ },
+ "clockPartial": {
+  "ids": [336],
+  "boxes": [
+   [187, 238, 22, 13, "white", "dark", "left", 7]
+  ]
+ },
+ "schoolArrows": {
+  "ids": [301],
+  "boxes": [
+   [536, 22, 88, 25, "ink", "light"],
+   [18, 235, 88, 25, "ink", "light"],
+   [534, 116, 88, 25, "ink", "light"],
+   [530, 226, 88, 17, "ink", "light", "center", 11],
+   [530, 243, 88, 16, "ink", "light", "center", 11]
+  ]
+ },
+ "ring": {
+  "ids": [311],
+  "boxes": [
+   [530, 227, 88, 16, "ink", "light", "center", 11],
+   [530, 243, 88, 16, "ink", "light", "center", 11],
+   [128, 107, 21, 11, "white", "menu", "left", 7],
+   [128, 119, 21, 11, "muted", "menu", "left", 7],
+   [128, 130, 21, 11, "muted", "menu", "left", 7]
+  ]
+ },
+ "hours": {
+  "ids": [312],
+  "boxes": [
+   [251, 58, 33, 13, "sky", "blue", "center", 7],
+   [286, 58, 33, 13, "sky", "blue", "center", 7],
+   [322, 58, 33, 13, "sky", "blue", "center", 7],
+   [357, 58, 33, 13, "sky", "blue", "center", 7],
+   [393, 58, 33, 13, "sky", "blue", "center", 7],
+   [428, 58, 33, 13, "sky", "blue", "center", 7],
+   [251, 77, 33, 18, "white", "black", "center", 7],
+   [286, 77, 33, 18, "white", "menu", "center", 7],
+   [322, 77, 33, 18, "white", "black", "center", 7],
+   [357, 77, 33, 18, "white", "menu", "center", 7],
+   [393, 77, 33, 18, "white", "black", "center", 7],
+   [428, 77, 33, 18, "white", "menu", "center", 7],
+   [251, 114, 33, 18, "white", "black", "center", 7],
+   [286, 114, 33, 18, "white", "menu", "center", 7],
+   [322, 114, 33, 18, "white", "black", "center", 7],
+   [357, 114, 33, 18, "white", "menu", "center", 7],
+   [393, 114, 33, 18, "white", "black", "center", 7],
+   [428, 111, 33, 12, "white", "menu", "center", 7],
+   [251, 151, 33, 18, "white", "black", "center", 7],
+   [286, 151, 33, 18, "white", "menu", "center", 7],
+   [322, 151, 33, 18, "white", "black", "center", 7],
+   [357, 151, 33, 18, "white", "menu", "center", 7],
+   [393, 151, 33, 18, "white", "black", "center", 7],
+   [428, 151, 33, 18, "white", "menu", "center", 7],
+   [251, 188, 33, 18, "white", "black", "center", 7],
+   [286, 188, 33, 18, "white", "menu", "center", 7],
+   [322, 188, 33, 18, "white", "black", "center", 7],
+   [357, 188, 33, 18, "white", "menu", "center", 7],
+   [393, 188, 33, 18, "white", "black", "center", 7],
+   [428, 188, 33, 18, "white", "menu", "center", 7],
+   [251, 225, 33, 18, "white", "black", "center", 7],
+   [286, 225, 33, 18, "white", "menu", "center", 7],
+   [322, 225, 33, 18, "white", "black", "center", 7],
+   [357, 225, 33, 18, "white", "menu", "center", 7],
+   [393, 225, 33, 18, "white", "black", "center", 7],
+   [429, 123, 33, 12, "white", "menu", "center", 7],
+   [182, 75, 63, 13, "sky", "blue", "center", 7],
+   [182, 112, 63, 13, "sky", "blue", "center", 7],
+   [182, 149, 63, 13, "sky", "blue", "center", 7],
+   [182, 187, 63, 13, "sky", "blue", "center", 7],
+   [182, 224, 63, 13, "sky", "blue", "center", 7],
+   [185, 99, 58, 10, "sky", "blue", "center", 7],
+   [185, 136, 58, 10, "sky", "blue", "center", 7],
+   [185, 174, 58, 10, "sky", "blue", "center", 7],
+   [185, 211, 58, 10, "sky", "blue", "center", 7]
+  ]
+ },
+ "casting": {
+  "ids": [325, 327, 328],
+  "boxes": [
+   [144, 28, 244, 18, "white", "black", "left"],
+   [217, 261, 29, 17, "sky", "black", "center", 10],
+   [267, 261, 30, 17, "sky", "black", "center", 10],
+   [318, 261, 56, 17, "sky", "black", "center", 10],
+   [398, 261, 36, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "castNames325": {
+  "ids": [325],
+  "boxes": [
+   [235, 67, 145, 17, "white", "blue", "left", 12],
+   [235, 91, 145, 17, "white", "menu", "left", 12],
+   [235, 115, 145, 17, "white", "menu", "left", 12],
+   [235, 139, 145, 17, "white", "menu", "left", 12],
+   [235, 163, 145, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "castNames327": {
+  "ids": [327],
+  "boxes": [
+   [235, 67, 145, 17, "white", "menu", "left", 12],
+   [235, 91, 145, 17, "white", "blue", "left", 12],
+   [235, 115, 145, 17, "white", "menu", "left", 12],
+   [235, 139, 145, 17, "white", "menu", "left", 12],
+   [235, 163, 145, 17, "white", "menu", "left", 12]
+  ]
+ },
+ "castNames328": {
+  "ids": [328],
+  "boxes": [
+   [235, 67, 145, 17, "white", "menu", "left", 12],
+   [235, 91, 145, 17, "white", "menu", "left", 12],
+   [235, 115, 145, 17, "white", "menu", "left", 12],
+   [235, 139, 145, 17, "white", "blue", "left", 12]
+  ]
+ },
+ "roles": {
+  "ids": [325, 327],
+  "boxes": [
+   [168, 66, 53, 9, "sky", "menu", "center", 7],
+   [168, 75, 53, 10, "sky", "menu", "center", 7],
+   [162, 89, 59, 10, "sky", "menu", "center", 7],
+   [162, 99, 59, 10, "sky", "menu", "center", 7],
+   [162, 112, 59, 10, "sky", "menu", "center", 7],
+   [162, 122, 59, 10, "sky", "menu", "center", 7],
+   [162, 136, 59, 10, "sky", "menu", "center", 7],
+   [162, 146, 59, 10, "sky", "menu", "center", 7],
+   [162, 159, 59, 10, "sky", "menu", "center", 7],
+   [162, 169, 59, 10, "sky", "menu", "center", 7]
+  ]
+ },
+ "classmates": {
+  "ids": [328],
+  "boxes": [
+   [168, 64, 47, 15, "sky", "menu", "center", 7],
+   [168, 89, 47, 15, "sky", "menu", "center", 7],
+   [168, 114, 47, 15, "sky", "menu", "center", 7],
+   [168, 139, 47, 15, "sky", "menu", "center", 7]
+  ]
+ },
+ "profile325": {
+  "ids": [325],
+  "boxes": [
+   [155, 202, 327, 16, "white", "dark", "left", 12],
+   [155, 218, 327, 16, "white", "dark", "left", 12],
+   [155, 234, 327, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "profile327": {
+  "ids": [327],
+  "boxes": [
+   [155, 202, 327, 16, "white", "dark", "left", 12],
+   [155, 218, 327, 16, "white", "dark", "left", 12],
+   [155, 234, 327, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "profile328": {
+  "ids": [328],
+  "boxes": [
+   [155, 202, 327, 16, "white", "dark", "left", 12],
+   [155, 218, 327, 16, "white", "dark", "left", 12],
+   [155, 234, 327, 16, "white", "dark", "left", 12]
+  ]
+ },
+ "statusDetails": {
+  "ids": [307, 324, 329],
+  "boxes": [
+   [137, 26, 45, 10, "sky", "menu", "left", 7],
+   [137, 36, 100, 12, "white", "menu", "center", 7],
+   [284, 26, 36, 10, "sky", "menu", "left", 7],
+   [335, 26, 18, 10, "sky", "menu", "left", 7],
+   [335, 36, 18, 12, "white", "menu", "center", 7],
+   [137, 51, 40, 10, "sky", "menu", "left", 7],
+   [137, 61, 40, 11, "white", "menu", "center", 7],
+   [180, 51, 40, 10, "sky", "menu", "left", 7],
+   [180, 61, 20, 11, "white", "menu", "left", 7],
+   [235, 51, 35, 10, "sky", "menu", "left", 7],
+   [284, 51, 38, 10, "sky", "menu", "left", 7],
+   [284, 61, 38, 11, "white", "menu", "center", 7]
+  ]
+ },
+ "stats307": {
+  "ids": [307],
+  "boxes": [
+   [176, 79, 32, 9, "sky", "black", "center", 7],
+   [177, 93, 36, 14, "sky", "menu", "left", 7],
+   [177, 107, 36, 15, "sky", "menu", "left", 7],
+   [177, 122, 58, 14, "sky", "menu", "left", 7],
+   [177, 136, 58, 15, "sky", "menu", "left", 7],
+   [177, 151, 58, 14, "sky", "menu", "left", 7],
+   [177, 165, 58, 14, "sky", "menu", "left", 7],
+   [177, 179, 58, 15, "sky", "menu", "left", 7],
+   [177, 194, 58, 14, "sky", "menu", "left", 7],
+   [177, 208, 58, 15, "sky", "menu", "left", 7],
+   [177, 223, 58, 14, "sky", "menu", "left", 7],
+   [177, 237, 58, 14, "sky", "menu", "left", 7]
+  ]
+ },
+ "stats324": {
+  "ids": [324],
+  "boxes": [
+   [351, 79, 32, 9, "sky", "black", "center", 7],
+   [352, 93, 36, 14, "sky", "menu", "left", 7],
+   [352, 107, 36, 15, "sky", "menu", "left", 7],
+   [352, 122, 58, 14, "sky", "menu", "left", 7],
+   [352, 136, 58, 15, "sky", "menu", "left", 7],
+   [352, 151, 58, 14, "sky", "menu", "left", 7],
+   [352, 165, 58, 14, "sky", "menu", "left", 7],
+   [352, 179, 58, 15, "sky", "menu", "left", 7],
+   [352, 194, 58, 14, "sky", "menu", "left", 7],
+   [352, 208, 58, 15, "sky", "menu", "left", 7],
+   [352, 223, 58, 14, "sky", "menu", "left", 7],
+   [352, 237, 58, 14, "sky", "menu", "left", 7]
+  ]
+ },
+ "funds": {
+  "ids": [307],
+  "boxes": [
+   [395, 212, 57, 16, "sky", "dark", "left", 11],
+   [376, 236, 64, 15, "sky", "dark", "left", 11],
+   [181, 261, 31, 17, "sky", "black", "center", 10],
+   [410, 261, 50, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "statusKeys": {
+  "ids": [307, 329],
+  "boxes": [
+   [292, 261, 40, 17, "sky", "black", "center", 10],
+   [355, 261, 32, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "studentTraits": {
+  "ids": [324],
+  "boxes": [
+   [27, 115, 84, 25, "ink", "light"],
+   [143, 79, 22, 9, "sky", "black", "center", 7],
+   [144, 193, 47, 9, "sky", "black", "center", 7],
+   [143, 95, 28, 12, "sky", "menu", "left", 7],
+   [143, 127, 28, 12, "sky", "menu", "left", 7],
+   [143, 159, 28, 12, "sky", "menu", "left", 7],
+   [171, 88, 27, 14, "sky", "menu", "left", 7],
+   [199, 88, 95, 14, "white", "menu", "left", 7],
+   [171, 102, 27, 14, "sky", "menu", "left", 7],
+   [199, 102, 95, 14, "white", "menu", "left", 7],
+   [171, 120, 27, 14, "sky", "menu", "left", 7],
+   [199, 120, 95, 14, "white", "menu", "left", 7],
+   [171, 134, 27, 14, "sky", "menu", "left", 7],
+   [199, 134, 95, 14, "white", "menu", "left", 7],
+   [171, 152, 27, 14, "sky", "menu", "left", 7],
+   [199, 152, 95, 14, "white", "menu", "left", 7],
+   [171, 166, 27, 14, "sky", "menu", "left", 7],
+   [199, 166, 95, 14, "white", "menu", "left", 7],
+   [267, 261, 29, 17, "sky", "black", "center", 10],
+   [319, 261, 31, 17, "sky", "black", "center", 10],
+   [370, 261, 31, 17, "sky", "black", "center", 10]
+  ]
+ },
+ "skillPanel": {
+  "ids": [329],
+  "boxes": [
+   [144, 79, 20, 9, "sky", "black", "center", 7],
+   [153, 95, 29, 14, "dim", "menu", "center", 7],
+   [242, 95, 29, 14, "sky", "menu", "center", 7],
+   [331, 95, 29, 14, "dim", "menu", "center", 7],
+   [420, 95, 29, 14, "dim", "menu", "center", 7],
+   [153, 125, 29, 14, "sky", "menu", "center", 7],
+   [242, 125, 29, 14, "dim", "menu", "center", 7],
+   [331, 125, 29, 14, "sky", "menu", "center", 7],
+   [420, 125, 29, 14, "dim", "menu", "center", 7],
+   [153, 155, 29, 14, "dim", "menu", "center", 7],
+   [242, 155, 29, 14, "sky", "menu", "center", 7],
+   [331, 155, 29, 14, "sky", "menu", "center", 7],
+   [420, 155, 29, 14, "dim", "menu", "center", 7],
+   [153, 185, 29, 14, "dim", "menu", "center", 7],
+   [242, 185, 29, 14, "dim", "menu", "center", 7],
+   [331, 185, 29, 14, "dim", "menu", "center", 7],
+   [420, 185, 29, 14, "sky", "menu", "center", 7],
+   [153, 219, 29, 14, "dim", "menu", "center", 7],
+   [242, 219, 29, 14, "dim", "menu", "center", 7],
+   [331, 224, 29, 14, "dim", "menu", "center", 7],
+   [420, 224, 29, 14, "dim", "menu", "center", 7],
+   [181, 261, 41, 17, "sky", "black", "center", 10],
+   [430, 261, 30, 17, "sky", "black", "center", 10]
+  ]
+ }
+}

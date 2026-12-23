@@ -1,0 +1,237 @@
+{
+ "version": "0.1.97",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_042512_894860_v0197_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_042543_083264_v0197_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_042602_440616_v0197_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_042612_869723_v0197_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "super",
+   "label": "Kaen's catchphrase",
+   "ids": [
+    "03229:001d09"
+   ],
+   "file": "20261221_042644_687146_v0197_kurano_proof_03229_001d09_ea100a07_57e8682857.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "team",
+   "label": "Medical team",
+   "ids": [
+    "03230:00227b"
+   ],
+   "file": "20261221_042656_129067_v0197_kurano_proof_03230_00227b_ea100a07_9e7b47d41e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "orders",
+   "label": "Zengyo and the Chief",
+   "ids": [
+    "03231:001c1e"
+   ],
+   "file": "20261221_042707_574984_v0197_kurano_proof_03231_001c1e_ea100a07_cc1ea4185e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "traitor",
+   "label": "Ishizu's hesitation",
+   "ids": [
+    "03232:0010ec"
+   ],
+   "file": "20261221_042719_643903_v0197_kurano_proof_03232_0010ec_ea100a07_1471ccbbf8.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "revenge",
+   "label": "Takigawa's revenge",
+   "ids": [
+    "03233:0012d2"
+   ],
+   "file": "20261221_042732_501032_v0197_kurano_proof_03233_0012d2_ea100a07_27c750bd10.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wendy",
+   "label": "Wendy System",
+   "ids": [
+    "03234:00115b"
+   ],
+   "file": "20261221_042743_989129_v0197_kurano_proof_03234_00115b_ea100a07_b01c37c06d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "laugh",
+   "label": "Sakuma's laugh",
+   "ids": [
+    "03235:0013f6"
+   ],
+   "file": "20261221_042756_587015_v0197_kurano_proof_03235_0013f6_ea100a07_06ee8ba4b0.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "debt",
+   "label": "Tajima's tab",
+   "ids": [
+    "03236:0015a8"
+   ],
+   "file": "20261221_042808_913606_v0197_kurano_proof_03236_0015a8_ea100a07_f345b8ebb6.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "dandelion",
+   "label": "Kurano's last wish",
+   "ids": [
+    "03237:002451"
+   ],
+   "file": "20261221_042820_011019_v0197_kurano_proof_03237_002451_ea100a07_1f3791246e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "focus",
+   "label": "Takeda on hesitation",
+   "ids": [
+    "03238:004146"
+   ],
+   "file": "20261221_042832_493139_v0197_kurano_proof_03238_004146_ea100a07_d8376b9a36.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_042846_265832_v0197_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

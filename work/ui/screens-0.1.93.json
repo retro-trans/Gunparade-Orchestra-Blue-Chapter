@@ -1,0 +1,218 @@
+{
+ "version": "0.1.93",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_033518_226366_v0193_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_033548_248307_v0193_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_033607_605381_v0193_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_033617_898521_v0193_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "class_results",
+   "kind": "temporary classroom replay",
+   "file": "20261221_033633_113487_v0193_class_results.png",
+   "label": "Class results, English font table from 0.1.93",
+   "rect": [
+    68,
+    327,
+    462,
+    90
+   ]
+  },
+  {
+   "id": "lab",
+   "label": "Mock battle challenge",
+   "ids": [
+    "03194:0025bd"
+   ],
+   "file": "20261221_033702_345981_v0193_kurano_proof_03194_0025bd_ea100a07_c0aea10d13.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "command",
+   "label": "Commander model",
+   "ids": [
+    "03196:001db8"
+   ],
+   "file": "20261221_033816_123187_v0193_kurano_proof_03196_001db8_ea100a07_8d0029c22a.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "warrior",
+   "label": "Ami on training",
+   "ids": [
+    "03197:0027ee"
+   ],
+   "file": "20261221_033828_599498_v0193_kurano_proof_03197_0027ee_ea100a07_287d5274a8.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "glory",
+   "label": "Glory control system",
+   "ids": [
+    "03198:000fea"
+   ],
+   "file": "20261221_033841_285833_v0193_kurano_proof_03198_000fea_ea100a07_621a1876f2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "support",
+   "label": "Saika calls for cover",
+   "ids": [
+    "03199:001c5e"
+   ],
+   "file": "20261221_033852_575061_v0193_kurano_proof_03199_001c5e_ea100a07_869ca98234.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "pilot",
+   "label": "Takeuchi bails out",
+   "ids": [
+    "03200:000045"
+   ],
+   "file": "20261221_033903_046744_v0193_kurano_proof_03200_000045_ea100a07_b8c2f083e2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "field",
+   "label": "Taniguchi on dying in battle",
+   "ids": [
+    "03201:002031"
+   ],
+   "file": "20261221_033914_565634_v0193_kurano_proof_03201_002031_ea100a07_d6fa78d7ed.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "soul",
+   "label": "Fantasia and the traitor",
+   "ids": [
+    "03202:003d5e"
+   ],
+   "file": "20261221_033926_827550_v0193_kurano_proof_03202_003d5e_ea100a07_9a9441f9c5.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "maho",
+   "label": "Sato remembers Maho",
+   "ids": [
+    "03203:0014a9"
+   ],
+   "file": "20261221_033938_671529_v0193_kurano_proof_03203_0014a9_ea100a07_dcbfb2fce2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_034011_874954_v0193_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

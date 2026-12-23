@@ -1,0 +1,267 @@
+{
+ "version": "0.1.116",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Continued to the classroom, a relationship result and the Next Day menu. Only the Options illustration uses a temporary scene. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_075003_205395_v01116_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_075101_939151_v01116_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_075121_264728_v01116_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_075131_909612_v01116_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "sea",
+   "label": "Village Center in the morning",
+   "rect": [
+    395,
+    15,
+    243,
+    39
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075223_170597_v01116_sea.png"
+  },
+  {
+   "id": "school",
+   "label": "Osako welcomes Kurano",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075247_093210_v01116_school.png"
+  },
+  {
+   "id": "intro",
+   "label": "Osako introduces the new commander",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075359_265864_v01116_intro.png"
+  },
+  {
+   "id": "guide",
+   "label": "SELECT opens the campus map",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075453_050286_v01116_guide.png"
+  },
+  {
+   "id": "results",
+   "label": "Class results and changes to three stats",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075517_278737_v01116_results.png"
+  },
+  {
+   "id": "afterclass",
+   "label": "Classroom HUD",
+   "rect": [
+    0,
+    360,
+    640,
+    115
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075531_793165_v01116_afterclass.png"
+  },
+  {
+   "id": "cmdfirst",
+   "label": "Untranslated pronoun in the NPC gaze event. See 11904:043665.",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075545_717095_v01116_cmdfirst.png"
+  },
+  {
+   "id": "nagano",
+   "label": "Six responses to Nagano",
+   "rect": [
+    56,
+    87,
+    267,
+    230
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075552_189820_v01116_nagano.png"
+  },
+  {
+   "id": "smile",
+   "label": "Kurano smiles in response",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075602_666501_v01116_smile.png"
+  },
+  {
+   "id": "bond",
+   "label": "Surnames and relationship results",
+   "rect": [
+    15,
+    75,
+    619,
+    341
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075611_069024_v01116_bond.png"
+  },
+  {
+   "id": "commands",
+   "label": "R1 heading",
+   "rect": [
+    32,
+    11,
+    303,
+    159
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075619_427037_v01116_commands.png"
+  },
+  {
+   "id": "cmdend",
+   "label": "End the day selected",
+   "rect": [
+    36,
+    12,
+    292,
+    160
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075627_240567_v01116_cmdend.png"
+  },
+  {
+   "id": "endconfirm",
+   "label": "End Day heading, prompt and both choices",
+   "rect": [
+    32,
+    12,
+    500,
+    393
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075630_821604_v01116_endconfirm.png"
+  },
+  {
+   "id": "decline",
+   "label": "No returns to class",
+   "rect": [
+    0,
+    0,
+    640,
+    480
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075640_036280_v01116_decline.png"
+  },
+  {
+   "id": "endday",
+   "label": "Yes opens the Next Day menu",
+   "rect": [
+    25,
+    12,
+    331,
+    244
+   ],
+   "kind": "gameplay",
+   "file": "20261221_075712_698722_v01116_endday.png"
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_075727_778140_v01116_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

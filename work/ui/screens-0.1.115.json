@@ -1,0 +1,315 @@
+{
+ "version": "0.1.115",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Continued to lunch and the end-of-day menus. Only the Options illustration uses a temporary scene. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_072310_603390_v01115_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_072339_481097_v01115_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_072358_763450_v01115_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_072409_047835_v01115_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "sea",
+   "label": "Village Center and June 1 HUD",
+   "rect": [
+    0,
+    0,
+    640,
+    480
+   ],
+   "kind": "gameplay",
+   "file": "20261221_072502_058771_v01115_sea.png"
+  },
+  {
+   "id": "intro",
+   "label": "Osako names Kurano commander",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_072635_468951_v01115_intro.png"
+  },
+  {
+   "id": "guide",
+   "label": "Osako explains the map",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_072739_347688_v01115_guide.png"
+  },
+  {
+   "id": "results",
+   "label": "Class results",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_072802_346585_v01115_results.png"
+  },
+  {
+   "id": "lunch2",
+   "label": "Classroom chat",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_072910_851474_v01115_lunch2.png"
+  },
+  {
+   "id": "solo",
+   "label": "Relationship results still show two Japanese surnames",
+   "rect": [
+    27,
+    69,
+    590,
+    341
+   ],
+   "kind": "gameplay",
+   "file": "20261221_072947_397624_v01115_solo.png"
+  },
+  {
+   "id": "postbond",
+   "label": "Command heading and truncated meeting command",
+   "rect": [
+    22,
+    9,
+    311,
+    316
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073008_050673_v01115_postbond.png"
+  },
+  {
+   "id": "cmdend",
+   "label": "End the day in the command list",
+   "rect": [
+    27,
+    265,
+    315,
+    64
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073017_027038_v01115_cmdend.png"
+  },
+  {
+   "id": "settings",
+   "label": "Options values and footer spacing",
+   "rect": [
+    24,
+    16,
+    587,
+    451
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073027_663944_v01115_settings.png"
+  },
+  {
+   "id": "endconfirm",
+   "label": "Japanese End Day confirmation",
+   "rect": [
+    20,
+    10,
+    516,
+    390
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073041_174008_v01115_endconfirm.png"
+  },
+  {
+   "id": "endday",
+   "label": "Next Day menu",
+   "rect": [
+    25,
+    10,
+    348,
+    242
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073056_329833_v01115_endday.png"
+  },
+  {
+   "id": "reports",
+   "label": "Report selection",
+   "rect": [
+    25,
+    8,
+    601,
+    308
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073107_476627_v01115_reports.png"
+  },
+  {
+   "id": "kurano_report",
+   "label": "Report date and stat changes",
+   "rect": [
+    15,
+    60,
+    337,
+    365
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073116_963894_v01115_kurano_report.png"
+  },
+  {
+   "id": "kurano2",
+   "label": "Report date and skills",
+   "rect": [
+    15,
+    60,
+    613,
+    365
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073126_388414_v01115_kurano2.png"
+  },
+  {
+   "id": "repairlist",
+   "label": "Docks and untranslated button prompts",
+   "rect": [
+    10,
+    10,
+    614,
+    461
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073224_201763_v01115_repairlist.png"
+  },
+  {
+   "id": "docka",
+   "label": "Repair headings and class restrictions",
+   "rect": [
+    320,
+    74,
+    300,
+    341
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073233_048405_v01115_docka.png"
+  },
+  {
+   "id": "dockitems",
+   "label": "Untranslated equipment selections",
+   "rect": [
+    32,
+    240,
+    277,
+    178
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073245_600318_v01115_dockitems.png"
+  },
+  {
+   "id": "war",
+   "label": "War Status with Japanese axes",
+   "rect": [
+    18,
+    53,
+    599,
+    374
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073302_802995_v01115_war.png"
+  },
+  {
+   "id": "war2",
+   "label": "Weekly view with Japanese axes",
+   "rect": [
+    18,
+    53,
+    599,
+    374
+   ],
+   "kind": "gameplay",
+   "file": "20261221_073312_484727_v01115_war2.png"
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_073334_607356_v01115_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

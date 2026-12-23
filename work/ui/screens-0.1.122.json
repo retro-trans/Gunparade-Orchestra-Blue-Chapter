@@ -1,0 +1,220 @@
+{
+ "version": "0.1.122",
+ "size": [
+  640,
+  480
+ ],
+ "units": "x, y, width, height in pixels",
+ "route": "June 2 to June 7. Muted PINE development and final replays.",
+ "screens": [
+  {
+   "id": "vhome05",
+   "file": "20261223_192844_787232_june_vhome05.png",
+   "label": "Homeroom",
+   "rect": [
+    160,
+    204,
+    320,
+    65
+   ]
+  },
+  {
+   "id": "vnag04",
+   "file": "20261223_192949_779406_june_vnag04.png",
+   "label": "Promotion",
+   "rect": [
+    30,
+    310,
+    550,
+    96
+   ]
+  },
+  {
+   "id": "vbye00",
+   "file": "20261223_193010_002075_june_vbye00.png",
+   "label": "Officer leaves",
+   "rect": [
+    150,
+    185,
+    340,
+    85
+   ]
+  },
+  {
+   "id": "vvote05",
+   "file": "20261223_193250_166735_june_vvote05.png",
+   "label": "Vote totals",
+   "rect": [
+    483,
+    63,
+    148,
+    100
+   ]
+  },
+  {
+   "id": "vinfo05",
+   "file": "20261223_193345_689143_june_vinfo05.png",
+   "label": "Area and goal",
+   "rect": [
+    153,
+    122,
+    334,
+    236
+   ]
+  },
+  {
+   "id": "vinfo06",
+   "file": "20261223_193347_573688_june_vinfo06.png",
+   "label": "Combat Unit",
+   "rect": [
+    58,
+    50,
+    263,
+    90
+   ]
+  },
+  {
+   "id": "vinfo07",
+   "file": "20261223_193350_220191_june_vinfo07.png",
+   "label": "Formation",
+   "rect": [
+    22,
+    48,
+    600,
+    372
+   ]
+  },
+  {
+   "id": "vmenu05",
+   "file": "20261223_193052_505658_june_vmenu05.png",
+   "label": "Equipment",
+   "rect": [
+    328,
+    101,
+    274,
+    124
+   ]
+  },
+  {
+   "id": "vterrain03",
+   "file": "20261223_194115_361381_june_vterrain03.png",
+   "label": "Plain and map title",
+   "rect": [
+    14,
+    5,
+    610,
+    420
+   ]
+  },
+  {
+   "id": "vradio04",
+   "file": "20261223_193407_460879_june_vradio04.png",
+   "label": "Radio surname",
+   "rect": [
+    178,
+    270,
+    417,
+    83
+   ]
+  },
+  {
+   "id": "vpass01",
+   "file": "20261223_194331_418438_june_vpass01.png",
+   "label": "Breakthrough confirmation",
+   "rect": [
+    20,
+    210,
+    522,
+    77
+   ]
+  },
+  {
+   "id": "vdone01",
+   "file": "20261223_194346_532213_june_vdone01.png",
+   "label": "Mission outcome",
+   "rect": [
+    40,
+    53,
+    554,
+    367
+   ]
+  },
+  {
+   "id": "vdone03",
+   "file": "20261223_194350_949887_june_vdone03.png",
+   "label": "Leader and enemies",
+   "rect": [
+    170,
+    48,
+    296,
+    374
+   ]
+  },
+  {
+   "id": "vdone04",
+   "file": "20261223_194353_189853_june_vdone04.png",
+   "label": "Platoon names",
+   "rect": [
+    20,
+    50,
+    603,
+    371
+   ]
+  },
+  {
+   "id": "vdone05",
+   "file": "20261223_194355_305415_june_vdone05.png",
+   "label": "Grade spacing",
+   "rect": [
+    20,
+    50,
+    603,
+    371
+   ]
+  },
+  {
+   "id": "vdone06",
+   "file": "20261223_194358_332032_june_vdone06.png",
+   "label": "Broken weapons",
+   "rect": [
+    77,
+    79,
+    490,
+    350
+   ]
+  },
+  {
+   "id": "vdone07",
+   "file": "20261223_194400_531340_june_vdone07.png",
+   "label": "War result",
+   "rect": [
+    134,
+    178,
+    406,
+    156
+   ]
+  },
+  {
+   "id": "vpost02",
+   "file": "20261223_194414_493772_june_vpost02.png",
+   "label": "War message",
+   "rect": [
+    35,
+    367,
+    480,
+    91
+   ]
+  },
+  {
+   "id": "vreturn00",
+   "file": "20261223_194437_794610_june_vreturn00.png",
+   "label": "Next Day",
+   "rect": [
+    24,
+    58,
+    292,
+    202
+   ]
+  }
+ ]
+}

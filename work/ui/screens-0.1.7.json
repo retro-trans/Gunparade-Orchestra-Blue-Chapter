@@ -1,0 +1,92 @@
+{
+ "version": "0.1.7",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261215_220114_777562_v017_title.png",
+   "id": "title",
+   "mode": "Cold boot",
+   "choices": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261215_220133_157289_v017_kurano_proof_11104_000233_ea100a07_8f5bc41aec.png",
+   "id": "affection",
+   "mode": "proof",
+   "rows": [
+    "11104:000233",
+    "11104:00024e",
+    "11104:000260"
+   ],
+   "valueX": [
+    161,
+    161,
+    164
+   ]
+  },
+  {
+   "file": "20261215_220144_457976_v017_kurano_proof_11514_000200_ea100a07_03361ef285.png",
+   "id": "meet_all",
+   "mode": "proof",
+   "rows": [
+    "11514:000200",
+    "11514:000215",
+    "11514:00023c"
+   ],
+   "valueX": [
+    161,
+    161,
+    164
+   ]
+  },
+  {
+   "file": "20261215_220159_719937_v017_kurano_proof_11155_006105_ea100a07_c61723775f.png",
+   "id": "two_full_names",
+   "mode": "proof",
+   "rows": [
+    "11155:006105",
+    "11155:006118",
+    "11155:00612d"
+   ],
+   "roster": 3,
+   "firstLinePixels": 494
+  },
+  {
+   "file": "20261215_220210_777016_v017_kurano_proof_11155_006822_ea100a07_9a7ba75a96.png",
+   "id": "two_addresses",
+   "mode": "proof",
+   "rows": [
+    "11155:006822",
+    "11155:00683f"
+   ],
+   "roster": 2,
+   "firstLinePixels": 502
+  },
+  {
+   "file": "20261215_220221_853279_v017_kurano_proof_11155_006822_ea100a07_db92e4df14.png",
+   "id": "two_surnames",
+   "mode": "proof",
+   "rows": [
+    "11155:006822",
+    "11155:00683f"
+   ],
+   "roster": 1,
+   "firstLinePixels": 394
+  }
+ ]
+}

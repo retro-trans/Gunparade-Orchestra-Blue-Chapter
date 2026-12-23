@@ -1,0 +1,204 @@
+{
+ "version": "0.1.108",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_060651_910351_v01108_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_060713_843703_v01108_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_060733_232413_v01108_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_060743_488439_v01108_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "ready",
+   "label": "Wardress warning",
+   "ids": [
+    "ee:2b45f0"
+   ],
+   "file": "20261221_060806_351706_v01108_kurano_proof_ee_2b45f0_ea100a07_afbd64c47f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "ask",
+   "label": "Request types",
+   "ids": [
+    "ee:2b46b0",
+    "ee:2b46d0",
+    "ee:2b46f0"
+   ],
+   "file": "20261221_060818_458382_v01108_kurano_proof_ee_2b46b0_ea100a07_a266b4db5d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "hangar",
+   "label": "Hangar alerts",
+   "ids": [
+    "ee:2aa268",
+    "ee:2aa278",
+    "ee:2aa3e0"
+   ],
+   "file": "20261221_060829_062759_v01108_kurano_proof_ee_2aa268_ea100a07_e8f8c62576.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "ammo",
+   "label": "Protection and trajectory",
+   "ids": [
+    "ee:2aa978",
+    "ee:2aa998",
+    "ee:2aab10"
+   ],
+   "file": "20261221_060839_264351_v01108_kurano_proof_ee_2aa978_ea100a07_5112f76378.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "enemy",
+   "label": "Genju display names",
+   "ids": [
+    "ee:2c0a10",
+    "ee:2c0c40",
+    "ee:2c1260"
+   ],
+   "file": "20261221_060850_035443_v01108_kurano_proof_ee_2c0a10_ea100a07_063ea0357f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "field",
+   "label": "Terrain and targets",
+   "ids": [
+    "ee:2a3f20",
+    "ee:2a3f48",
+    "ee:2a3f58"
+   ],
+   "file": "20261221_060901_160163_v01108_kurano_proof_ee_2a3f20_ea100a07_5ab5ddee1b.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "key",
+   "label": "Skills and role",
+   "ids": [
+    "ee:2aa840",
+    "ee:2aa848",
+    "ee:2ab860"
+   ],
+   "file": "20261221_060912_153051_v01108_kurano_proof_ee_2aa840_ea100a07_381366d337.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_060930_654168_v01108_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "version": "0.1.101",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_050630_580074_v01101_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_050703_891683_v01101_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_050723_178349_v01101_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_050733_529510_v01101_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "save",
+   "label": "Save in slot 1",
+   "ids": [
+    "free:0cb760"
+   ],
+   "file": "20261221_050752_046606_v01101_kurano_proof_free_0cb760_ea100a07_538c7aa3f9.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "warn",
+   "label": "Saving warning",
+   "ids": [
+    "free:0cb850"
+   ],
+   "file": "20261221_050803_658621_v01101_kurano_proof_free_0cb850_ea100a07_629f66c79d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "next",
+   "label": "Continue without saving",
+   "ids": [
+    "free:0cb7d0"
+   ],
+   "file": "20261221_050814_972750_v01101_kurano_proof_free_0cb7d0_ea100a07_a91520db64.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "end",
+   "label": "End of day",
+   "ids": [
+    "free:0ce1d0",
+    "free:0ce200",
+    "free:0ce220"
+   ],
+   "file": "20261221_050827_443932_v01101_kurano_proof_free_0ce1d0_ea100a07_6f174fbe05.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "opinion",
+   "label": "Personal opinions",
+   "ids": [
+    "free:0ce348",
+    "free:0ce3b0",
+    "free:0ce4b0"
+   ],
+   "file": "20261221_050838_682382_v01101_kurano_proof_free_0ce348_ea100a07_02b77eca99.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "relation",
+   "label": "Relationships",
+   "ids": [
+    "free:0ce810",
+    "free:0ce6f0",
+    "free:0ce700"
+   ],
+   "file": "20261221_050849_401351_v01101_kurano_proof_free_0ce810_ea100a07_ff9f9c4f29.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "map",
+   "label": "Map choice",
+   "ids": [
+    "free:0cf798",
+    "free:0cf7b0",
+    "free:0cf7d0"
+   ],
+   "file": "20261221_050900_053458_v01101_kurano_proof_free_0cf798_ea100a07_394fedcfaf.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "results",
+   "label": "Report selection",
+   "ids": [
+    "free:0ce1c0",
+    "free:0ce250",
+    "free:0ce280"
+   ],
+   "file": "20261221_050911_591292_v01101_kurano_proof_free_0ce1c0_ea100a07_a20a3fa86e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_050925_814985_v01101_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

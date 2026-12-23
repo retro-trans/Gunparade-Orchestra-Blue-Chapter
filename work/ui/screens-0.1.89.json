@@ -1,0 +1,215 @@
+{
+ "version": "0.1.89",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_023011_323479_v0189_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_023043_904489_v0189_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_023103_250055_v0189_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_023113_675430_v0189_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "rival",
+   "label": "A successful challenge",
+   "ids": [
+    "11163:001846",
+    "11163:00185f",
+    "11163:001870"
+   ],
+   "file": "20261221_023137_628916_v0189_kurano_proof_11163_001846_ea100a07_afb5dac612.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "loss",
+   "label": "An unsuccessful challenge",
+   "ids": [
+    "11163:001a6e",
+    "11163:001a87",
+    "11163:001aa2"
+   ],
+   "file": "20261221_023151_224378_v0189_kurano_proof_11163_001a6e_ea100a07_3a8b8bd051.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "cat",
+   "label": "A demand for an apology",
+   "ids": [
+    "11168:000ce6",
+    "11168:000cf1"
+   ],
+   "file": "20261221_023203_230151_v0189_kurano_proof_11168_000ce6_ea100a07_f0e3758db4.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "penguin",
+   "label": "The same demand from Penguin",
+   "ids": [
+    "11193:00075b",
+    "11193:000768"
+   ],
+   "file": "20261221_023214_784967_v0189_kurano_proof_11193_00075b_ea100a07_dbb94fdf33.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "kiss",
+   "label": "Setoguchi after the pause",
+   "ids": [
+    "11171:001257"
+   ],
+   "file": "20261221_023226_130261_v0189_kurano_proof_11171_001257_ea100a07_624dfe4d2e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "kin",
+   "label": "Shibamura on family",
+   "ids": [
+    "11451:00106d",
+    "11451:00109e",
+    "11451:0010cd"
+   ],
+   "file": "20261221_023239_666020_v0189_kurano_proof_11451_00106d_ea100a07_d7152a96b0.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "moon",
+   "label": "The starry screen",
+   "ids": [
+    "12572:00aed2"
+   ],
+   "file": "20261221_023251_565399_v0189_kurano_proof_12572_00aed2_ea100a07_b361b987c4.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wish",
+   "label": "Kurano after a loss",
+   "ids": [
+    "13168:003689"
+   ],
+   "file": "20261221_023302_502851_v0189_kurano_proof_13168_003689_ea100a07_0a4e05ff16.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "hint",
+   "label": "Two long names in the feud hint",
+   "ids": [
+    "13185:0001be",
+    "13185:0001d7"
+   ],
+   "file": "20261221_023313_729155_v0189_kurano_proof_13185_0001be_ea100a07_9ff1a943bb.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_023330_763804_v0189_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

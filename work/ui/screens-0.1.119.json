@@ -1,0 +1,136 @@
+{
+ "version": "0.1.119",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Capture pixels in x, y, width, height order.",
+ "route": "Muted PCSX2 via PINE. Cold boot, Kurano, June 1 and both narration pages. Separate disposable Options and text previews.",
+ "screens": [
+  {
+   "file": "20261222_084731_536234_v01119_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_084806_888120_v01119_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_084832_956635_v01119_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_084844_655717_v01119_dedication.png",
+   "id": "dedication",
+   "label": "Opening dedication",
+   "rect": [
+    83,
+    144,
+    472,
+    164
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_084857_424981_v01119_startscene.png",
+   "id": "startscene",
+   "label": "First narration page, 36 pair adjustments",
+   "rect": [
+    30,
+    327,
+    580,
+    90
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_084907_417397_v01119_spacing.png",
+   "id": "spacing",
+   "label": "Second narration page, 30 pair adjustments",
+   "rect": [
+    30,
+    327,
+    580,
+    90
+   ],
+   "kind": "gameplay",
+   "lines": [
+    {
+     "id": "11492:000502",
+     "rect": [
+      48,
+      331,
+      255,
+      27
+     ]
+    },
+    {
+     "id": "11492:00052f",
+     "rect": [
+      48,
+      361,
+      298,
+      25
+     ]
+    },
+    {
+     "id": "11492:000550",
+     "rect": [
+      48,
+      389,
+      354,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "file": "20261222_085007_882031_v01119_lesson_288.png",
+   "id": "lesson_288",
+   "label": "Options illustration",
+   "rect": [
+    128,
+    19,
+    384,
+    288
+   ],
+   "kind": "preview"
+  },
+  {
+   "file": "20261222_085026_180654_v01119_kurano_proof_11492_000502_ea100a07_16631a0b96.png",
+   "id": "kurano_proof_11492_000502_ea100a07_16631a0b96",
+   "label": "Second page in the reusable preview",
+   "rect": [
+    30,
+    327,
+    580,
+    90
+   ],
+   "kind": "preview"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "version": "0.1.88",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live dates.",
+ "screens": [
+  {
+   "file": "20261221_021938_637760_v0188_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_022027_578542_v0188_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_022151_266122_v0188_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_022201_611333_v0188_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "no_show",
+   "label": "Missed meeting with a long partner name",
+   "ids": [
+    "11768:00009d"
+   ],
+   "file": "20261221_022222_286015_v0188_kurano_proof_11768_00009d_ea100a07_a7a8d91f54.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "venue",
+   "label": "Botanical Garden invitation",
+   "ids": [
+    "11768:001535"
+   ],
+   "file": "20261221_022233_219332_v0188_kurano_proof_11768_001535_ea100a07_855d7c5aec.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "bowling",
+   "label": "Winning at bowling",
+   "ids": [
+    "11768:006636",
+    "11768:00664d"
+   ],
+   "file": "20261221_022244_828470_v0188_kurano_proof_11768_006636_ea100a07_d32dba16db.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "beach",
+   "label": "Kurano at the beach",
+   "ids": [
+    "11768:007ea2",
+    "11768:007ebf",
+    "11768:007ed2"
+   ],
+   "file": "20261221_022256_156481_v0188_kurano_proof_11768_007ea2_ea100a07_50955a6547.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "museum",
+   "label": "Noguchi asks about the other participant",
+   "ids": [
+    "11768:01363c"
+   ],
+   "file": "20261221_022307_029922_v0188_kurano_proof_11768_01363c_ea100a07_cfd933a850.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "art",
+   "label": "Noguchi compares the painting to the other participant",
+   "ids": [
+    "11768:017b66",
+    "11768:017b85"
+   ],
+   "file": "20261221_022318_700543_v0188_kurano_proof_11768_017b66_ea100a07_620b9bb14c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "rocket",
+   "label": "Invitation to visit the Black Moon",
+   "ids": [
+    "11768:01ecee",
+    "11768:01ed0f",
+    "11768:01ed2e"
+   ],
+   "file": "20261221_022331_364641_v0188_kurano_proof_11768_01ecee_ea100a07_72a133c473.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "parting",
+   "label": "Kurano after a good date",
+   "ids": [
+    "11768:03799f",
+    "11768:0379b2",
+    "11768:0379cb"
+   ],
+   "file": "20261221_022344_090436_v0188_kurano_proof_11768_03799f_ea100a07_9dd17cd7a2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "cat",
+   "label": "Hara as Motoko the Cat",
+   "ids": [
+    "11768:03cbcf",
+    "11768:03cc0a",
+    "11768:03cc3b"
+   ],
+   "file": "20261221_022356_716340_v0188_kurano_proof_11768_03cbcf_ea100a07_5dd2555ecf.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_022412_791503_v0188_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

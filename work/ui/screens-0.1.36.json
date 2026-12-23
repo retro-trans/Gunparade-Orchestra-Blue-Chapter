@@ -1,0 +1,231 @@
+{
+ "version": "0.1.36",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261216_051318_628508_v0136_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "048D99C4"
+  },
+  {
+   "file": "20261216_051359_268521_v0136_kurano_proof_12772_00006b_ea100a07_721d2cb100.png",
+   "ids": [
+    "12772:00006b",
+    "12772:000098",
+    "12772:0000b9"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    294,
+    79
+   ]
+  },
+  {
+   "file": "20261216_051410_787411_v0136_kurano_proof_12780_00011b_ea100a07_8c9d3e6c65.png",
+   "ids": [
+    "12780:00011b",
+    "12780:000140",
+    "12780:000161"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    328,
+    79
+   ]
+  },
+  {
+   "file": "20261216_051422_753687_v0136_kurano_proof_12786_00006b_ea100a07_0922df8d55.png",
+   "ids": [
+    "12786:00006b",
+    "12786:000087"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    374,
+    51
+   ]
+  },
+  {
+   "file": "20261216_051434_187163_v0136_kurano_proof_12798_000063_ea100a07_8228c09b25.png",
+   "ids": [
+    "12798:000063",
+    "12798:000086"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    476,
+    51
+   ]
+  },
+  {
+   "file": "20261216_051445_528554_v0136_kurano_proof_12804_00009d_ea100a07_b3f9e38a5d.png",
+   "ids": [
+    "12804:00009d"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    132,
+    23
+   ]
+  },
+  {
+   "file": "20261216_051457_364666_v0136_kurano_proof_12804_0000c4_ea100a07_794115ba3d.png",
+   "ids": [
+    "12804:0000c4",
+    "12804:0000ed"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    468,
+    51
+   ]
+  },
+  {
+   "file": "20261216_051509_103094_v0136_kurano_proof_12807_000445_ea100a07_6c4f9dc6ed.png",
+   "ids": [
+    "12807:000445",
+    "12807:000466",
+    "12807:000487"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    346,
+    79
+   ]
+  },
+  {
+   "file": "20261216_051521_999848_v0136_kurano_proof_12811_000696_ea100a07_548ecf6364.png",
+   "ids": [
+    "12811:000696",
+    "12811:0006bf",
+    "12811:0006e6"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    458,
+    79
+   ]
+  },
+  {
+   "file": "20261216_051532_358560_v0136_kurano_proof_12812_0000d5_ea100a07_7fe7c288d9.png",
+   "ids": [
+    "12812:0000d5"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    424,
+    23
+   ]
+  },
+  {
+   "file": "20261216_051542_323251_v0136_kurano_proof_12821_0003fb_ea100a07_63952ff56f.png",
+   "ids": [
+    "12821:0003fb",
+    "12821:000408"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    108,
+    51
+   ]
+  },
+  {
+   "file": "20261216_051553_033003_v0136_kurano_proof_12826_000193_ea100a07_ce6bfaf790.png",
+   "ids": [
+    "12826:000193",
+    "12826:0001be"
+   ],
+   "kind": "failed preview",
+   "issue": "ASCII percent consumed the following space and initial letter on both lines. Bounds represent intended layout.",
+   "bounds": [
+    48,
+    333,
+    414,
+    51
+   ]
+  },
+  {
+   "file": "20261216_051603_658040_v0136_kurano_proof_12831_000062_ea100a07_0baf10f6e3.png",
+   "ids": [
+    "12831:000062",
+    "12831:000073",
+    "12831:000096"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    336,
+    79
+   ]
+  },
+  {
+   "file": "20261216_051615_423145_v0136_kurano_proof_12837_000233_ea100a07_312312bfdf.png",
+   "ids": [
+    "12837:000233",
+    "12837:000260",
+    "12837:00028f"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    400,
+    79
+   ]
+  },
+  {
+   "file": "20261216_051626_416127_v0136_kurano_proof_12840_000588_ea100a07_844b9d48a1.png",
+   "ids": [
+    "12840:000588",
+    "12840:0005a5",
+    "12840:0005d0"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    350,
+    79
+   ]
+  }
+ ]
+}

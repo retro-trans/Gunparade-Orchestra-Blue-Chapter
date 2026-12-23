@@ -1,0 +1,213 @@
+{
+ "version": "0.1.76",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live bowling gameplay.",
+ "screens": [
+  {
+   "file": "20261220_220714_118399_v0176_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_220741_693175_v0176_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_220800_960763_v0176_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_220811_387761_v0176_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "penguin",
+   "label": "A penguin catches people staring",
+   "ids": [
+    "11867:0008bf",
+    "11867:0008d8",
+    "11867:0008f9"
+   ],
+   "file": "20261220_220837_996821_v0176_kurano_proof_11867_0008bf_ea100a07_b87557369e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "handicap",
+   "label": "Araki wants to improve",
+   "ids": [
+    "11867:000daa"
+   ],
+   "file": "20261220_220849_463444_v0176_kurano_proof_11867_000daa_ea100a07_8300bd0b03.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "technique",
+   "label": "A delivery banned in Kumamoto",
+   "ids": [
+    "11867:001a3f",
+    "11867:001a64"
+   ],
+   "file": "20261220_220901_419107_v0176_kurano_proof_11867_001a3f_ea100a07_d1c3c3c92b.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "fee",
+   "label": "Confirmation and price",
+   "ids": [
+    "11906:09603f"
+   ],
+   "file": "20261220_220911_896390_v0176_kurano_proof_11906_09603f_ea100a07_087a11e6f9.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "caller",
+   "label": "Animal invitation with a long name",
+   "ids": [
+    "11867:0022c5",
+    "11867:0022d4"
+   ],
+   "file": "20261220_220923_065927_v0176_kurano_proof_11867_0022c5_ea100a07_742cd0f178.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wind",
+   "label": "Shimashima asks to be heard",
+   "ids": [
+    "11867:003f36",
+    "11867:003f53"
+   ],
+   "file": "20261220_220934_759967_v0176_kurano_proof_11867_003f36_ea100a07_1d016c4aa8.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "partner",
+   "label": "Partner mood after bowling",
+   "ids": [
+    "11867:009676",
+    "11867:009684"
+   ],
+   "file": "20261220_220945_847503_v0176_kurano_proof_11867_009676_ea100a07_d5774a255d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "group",
+   "label": "Friends at the alley",
+   "ids": [
+    "11867:00d431",
+    "11867:00d452"
+   ],
+   "file": "20261220_220957_607432_v0176_kurano_proof_11867_00d431_ea100a07_40672d127c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "spares",
+   "label": "Widest line in the group result",
+   "ids": [
+    "11867:00f2d3"
+   ],
+   "file": "20261220_221008_287032_v0176_kurano_proof_11867_00f2d3_ea100a07_27c1396f28.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261220_221029_775522_v0176_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1656 @@
+{
+ "version": "0.1.72",
+ "source": "CS154 via CSPCAQA slot 111 in the original disc. IDs map to the archive table. Null means no matching file in this disc's table.",
+ "size": [
+  640,
+  448
+ ],
+ "units": "Approximate original regions on six samples in texture pixels, x, y, width, height, text role. Full English layout in lesson.json.",
+ "translated": "node tools/lesson_text.cjs ID",
+ "placements": "lesson.json",
+ "text": "../translation/en/ui/lesson.en.json",
+ "decoder": "node tools/lesson_art.cjs ID",
+ "tileLayout": "Five columns by four rows in reading order. Tiles are 128 by 128 pixels except for the last row at 128 by 64. Each tile has its own 256-color palette.",
+ "images": {
+  "tutorial/tu_battle_001.tm2": {
+   "id": 248,
+   "lessons": [
+    {
+     "call": 309,
+     "event": "101",
+     "first": "11882:000453",
+     "last": "11882:000453"
+    },
+    {
+     "call": 322,
+     "event": "3101",
+     "first": "11882:0004d0",
+     "last": "11882:0004d0"
+    },
+    {
+     "call": 328,
+     "event": "5101",
+     "first": "11882:00054c",
+     "last": "11882:000573"
+    }
+   ],
+   "regions": [
+    [
+     144,
+     28,
+     70,
+     19,
+     "Mission briefing"
+    ],
+    [
+     175,
+     217,
+     250,
+     35,
+     "Attack objective"
+    ],
+    [
+     286,
+     260,
+     101,
+     20,
+     "Skip and Next"
+    ]
+   ]
+  },
+  "tutorial/tu_battle_002.tm2": {
+   "id": 249,
+   "lessons": [
+    {
+     "call": 343,
+     "event": "102",
+     "first": "11882:0005e8",
+     "last": "11882:00072d"
+    },
+    {
+     "call": 356,
+     "event": "3102",
+     "first": "11882:0007ae",
+     "last": "11882:0008e9"
+    },
+    {
+     "call": 362,
+     "event": "5102",
+     "first": "11882:000969",
+     "last": "11882:000ad6"
+    }
+   ],
+   "regions": [
+    [
+     143,
+     28,
+     154,
+     19,
+     "Briefing menu"
+    ],
+    [
+     168,
+     47,
+     148,
+     45,
+     "Organize and WP budget"
+    ],
+    [
+     162,
+     91,
+     150,
+     38,
+     "Allies"
+    ],
+    [
+     162,
+     131,
+     151,
+     42,
+     "Overview"
+    ],
+    [
+     162,
+     173,
+     151,
+     46,
+     "Genju Intel"
+    ],
+    [
+     197,
+     222,
+     110,
+     30,
+     "Start Mission"
+    ],
+    [
+     365,
+     47,
+     137,
+     20,
+     "Balance of power"
+    ],
+    [
+     269,
+     259,
+     103,
+     20,
+     "Select and confirm"
+    ]
+   ]
+  },
+  "tutorial/tu_battle_003.tm2": {
+   "id": 250,
+   "lessons": [
+    {
+     "call": 377,
+     "event": "103",
+     "first": "11882:000b33",
+     "last": "11882:000d09"
+    },
+    {
+     "call": 390,
+     "event": "3103",
+     "first": "11882:000d82",
+     "last": "11882:000f24"
+    },
+    {
+     "call": 396,
+     "event": "5103",
+     "first": "11882:000fa0",
+     "last": "11882:001127"
+    }
+   ]
+  },
+  "tutorial/tu_battle_004.tm2": {
+   "id": 251,
+   "lessons": [
+    {
+     "call": 411,
+     "event": "104",
+     "first": "11882:001192",
+     "last": "11882:0012c6"
+    },
+    {
+     "call": 424,
+     "event": "3104",
+     "first": "11882:001341",
+     "last": "11882:00147f"
+    },
+    {
+     "call": 430,
+     "event": "5104",
+     "first": "11882:0014f9",
+     "last": "11882:00168a"
+    }
+   ]
+  },
+  "tutorial/tu_battle_005.tm2": {
+   "id": 252,
+   "lessons": [
+    {
+     "call": 452,
+     "event": "201",
+     "first": "11882:0017ad",
+     "last": "11882:00188f"
+    },
+    {
+     "call": 465,
+     "event": "3201",
+     "first": "11882:00190c",
+     "last": "11882:0019d2"
+    },
+    {
+     "call": 471,
+     "event": "5201",
+     "first": "11882:001a4c",
+     "last": "11882:001aec"
+    }
+   ]
+  },
+  "tutorial/tu_battle_006.tm2": {
+   "id": 253,
+   "lessons": [
+    {
+     "call": 486,
+     "event": "202",
+     "first": "11882:001b51",
+     "last": "11882:001c31"
+    },
+    {
+     "call": 499,
+     "event": "3202",
+     "first": "11882:001c98",
+     "last": "11882:001d3b"
+    },
+    {
+     "call": 505,
+     "event": "5202",
+     "first": "11882:001db5",
+     "last": "11882:001f08"
+    }
+   ]
+  },
+  "tutorial/tu_battle_007.tm2": {
+   "id": 254,
+   "lessons": [
+    {
+     "call": 520,
+     "event": "203",
+     "first": "11882:001f7f",
+     "last": "11882:002082"
+    },
+    {
+     "call": 533,
+     "event": "3203",
+     "first": "11882:0020f1",
+     "last": "11882:0021ea"
+    },
+    {
+     "call": 539,
+     "event": "5203",
+     "first": "11882:002258",
+     "last": "11882:00238f"
+    }
+   ]
+  },
+  "tutorial/tu_battle_008.tm2": {
+   "id": 255,
+   "lessons": [
+    {
+     "call": 554,
+     "event": "204",
+     "first": "11882:0023f6",
+     "last": "11882:002505"
+    },
+    {
+     "call": 567,
+     "event": "3204",
+     "first": "11882:002584",
+     "last": "11882:0026b8"
+    },
+    {
+     "call": 573,
+     "event": "5204",
+     "first": "11882:00271c",
+     "last": "11882:002816"
+    }
+   ]
+  },
+  "tutorial/tu_battle_054.tm2": {
+   "id": 297,
+   "lessons": [
+    {
+     "call": 588,
+     "event": "205",
+     "first": "11882:00286d",
+     "last": "11882:002926"
+    },
+    {
+     "call": 601,
+     "event": "3205",
+     "first": "11882:002993",
+     "last": "11882:002a33"
+    },
+    {
+     "call": 607,
+     "event": "5205",
+     "first": "11882:002a9f",
+     "last": "11882:002b6c"
+    }
+   ]
+  },
+  "tutorial/tu_battle_009.tm2": {
+   "id": 256,
+   "lessons": [
+    {
+     "call": 724,
+     "event": "302",
+     "first": "11882:002da7",
+     "last": "11882:002f80"
+    },
+    {
+     "call": 737,
+     "event": "3302",
+     "first": "11882:002ff1",
+     "last": "11882:0031ba"
+    },
+    {
+     "call": 743,
+     "event": "5302",
+     "first": "11882:00322a",
+     "last": "11882:00342c"
+    }
+   ]
+  },
+  "tutorial/tu_battle_010.tm2": {
+   "id": 257,
+   "lessons": [
+    {
+     "call": 765,
+     "event": "303",
+     "first": "11882:00353b",
+     "last": "11882:0036e9"
+    },
+    {
+     "call": 778,
+     "event": "3303",
+     "first": "11882:003758",
+     "last": "11882:003901"
+    },
+    {
+     "call": 784,
+     "event": "5303",
+     "first": "11882:00396f",
+     "last": "11882:003ada"
+    }
+   ]
+  },
+  "tutorial/tu_battle_060.tm2": {
+   "id": 298,
+   "lessons": [
+    {
+     "call": 799,
+     "event": "5304",
+     "first": "11882:003b1a",
+     "last": "11882:003b6a"
+    }
+   ]
+  },
+  "tutorial/tu_battle_061.tm2": {
+   "id": 299,
+   "lessons": [
+    {
+     "call": 814,
+     "event": "5305",
+     "first": "11882:003baa",
+     "last": "11882:003c1f"
+    }
+   ]
+  },
+  "tutorial/tu_battle_062.tm2": {
+   "id": 300,
+   "lessons": [
+    {
+     "call": 829,
+     "event": "5306",
+     "first": "11882:003c65",
+     "last": "11882:003c94"
+    }
+   ]
+  },
+  "tutorial/tu_gakuen_027.tm2": {
+   "id": null,
+   "lessons": [
+    {
+     "call": 894,
+     "event": "304",
+     "first": "11882:003fd1",
+     "last": "11882:0041d2"
+    }
+   ]
+  },
+  "tutorial/tu_battle_011.tm2": {
+   "id": null,
+   "lessons": [
+    {
+     "call": 910,
+     "event": "305",
+     "first": "11882:004294",
+     "last": "11882:0045a6"
+    }
+   ]
+  },
+  "tutorial/tu_gakuen_028.tm2": {
+   "id": null,
+   "lessons": [
+    {
+     "call": 926,
+     "event": "306",
+     "first": "11882:004670",
+     "last": "11882:0047a6"
+    }
+   ]
+  },
+  "tutorial/tu_battle_012.tm2": {
+   "id": null,
+   "lessons": [
+    {
+     "call": 942,
+     "event": "307",
+     "first": "11882:00485e",
+     "last": "11882:004a5e"
+    }
+   ]
+  },
+  "tutorial/tu_battle_013.tm2": {
+   "id": null,
+   "lessons": [
+    {
+     "call": 958,
+     "event": "308",
+     "first": "11882:004b30",
+     "last": "11882:004ba4"
+    }
+   ]
+  },
+  "tutorial/tu_battle_014.tm2": {
+   "id": 258,
+   "lessons": [
+    {
+     "call": 1093,
+     "event": "402",
+     "first": "11882:004e55",
+     "last": "11882:0051ab"
+    },
+    {
+     "call": 1106,
+     "event": "3402",
+     "first": "11882:005220",
+     "last": "11882:00554b"
+    },
+    {
+     "call": 1112,
+     "event": "5402",
+     "first": "11882:0055bd",
+     "last": "11882:00592a"
+    }
+   ]
+  },
+  "tutorial/tu_battle_015.tm2": {
+   "id": 259,
+   "lessons": [
+    {
+     "call": 1134,
+     "event": "403",
+     "first": "11882:005a29",
+     "last": "11882:005a54"
+    },
+    {
+     "call": 1147,
+     "event": "3403",
+     "first": "11882:005ad1",
+     "last": "11882:005afc"
+    },
+    {
+     "call": 1153,
+     "event": "5403",
+     "first": "11882:005b74",
+     "last": "11882:005b9f"
+    },
+    {
+     "call": 1175,
+     "event": "404",
+     "first": "11882:005cac",
+     "last": "11882:005cc5"
+    },
+    {
+     "call": 1188,
+     "event": "3404",
+     "first": "11882:005d42",
+     "last": "11882:005d5b"
+    },
+    {
+     "call": 1194,
+     "event": "5404",
+     "first": "11882:005dd7",
+     "last": "11882:005dfa"
+    },
+    {
+     "call": 1216,
+     "event": "405",
+     "first": "11882:005f07",
+     "last": "11882:005f2c"
+    },
+    {
+     "call": 1229,
+     "event": "3405",
+     "first": "11882:005fa9",
+     "last": "11882:005fce"
+    },
+    {
+     "call": 1235,
+     "event": "5405",
+     "first": "11882:006046",
+     "last": "11882:006071"
+    },
+    {
+     "call": 1257,
+     "event": "406",
+     "first": "11882:00617e",
+     "last": "11882:0061a5"
+    },
+    {
+     "call": 1270,
+     "event": "3406",
+     "first": "11882:00621c",
+     "last": "11882:006243"
+    },
+    {
+     "call": 1276,
+     "event": "5406",
+     "first": "11882:0062b9",
+     "last": "11882:0062d6"
+    },
+    {
+     "call": 1298,
+     "event": "407",
+     "first": "11882:0063dd",
+     "last": "11882:006425"
+    },
+    {
+     "call": 1311,
+     "event": "3407",
+     "first": "11882:006486",
+     "last": "11882:0064ce"
+    },
+    {
+     "call": 1317,
+     "event": "5407",
+     "first": "11882:006528",
+     "last": "11882:006576"
+    },
+    {
+     "call": 1339,
+     "event": "408",
+     "first": "11882:006665",
+     "last": "11882:0066b5"
+    },
+    {
+     "call": 1352,
+     "event": "3408",
+     "first": "11882:006710",
+     "last": "11882:00675c"
+    },
+    {
+     "call": 1358,
+     "event": "5408",
+     "first": "11882:0067ba",
+     "last": "11882:00680e"
+    },
+    {
+     "call": 1380,
+     "event": "409",
+     "first": "11882:0068ff",
+     "last": "11882:00692c"
+    },
+    {
+     "call": 1393,
+     "event": "3409",
+     "first": "11882:0069ab",
+     "last": "11882:0069d8"
+    },
+    {
+     "call": 1399,
+     "event": "5409",
+     "first": "11882:006a52",
+     "last": "11882:006a75"
+    }
+   ]
+  },
+  "tutorial/tu_battle_016.tm2": {
+   "id": 260,
+   "lessons": [
+    {
+     "call": 1421,
+     "event": "410",
+     "first": "11882:006b84",
+     "last": "11882:006bb1"
+    },
+    {
+     "call": 1434,
+     "event": "3410",
+     "first": "11882:006c10",
+     "last": "11882:006c4a"
+    },
+    {
+     "call": 1440,
+     "event": "5410",
+     "first": "11882:006cc8",
+     "last": "11882:006d02"
+    }
+   ]
+  },
+  "tutorial/tu_battle_017.tm2": {
+   "id": 261,
+   "lessons": [
+    {
+     "call": 1566,
+     "event": "502",
+     "first": "11882:006fa4",
+     "last": "11882:007069"
+    },
+    {
+     "call": 1579,
+     "event": "3502",
+     "first": "11882:0070de",
+     "last": "11882:0071a5"
+    },
+    {
+     "call": 1585,
+     "event": "5502",
+     "first": "11882:007219",
+     "last": "11882:0072c7"
+    }
+   ]
+  },
+  "tutorial/tu_battle_018.tm2": {
+   "id": 262,
+   "lessons": [
+    {
+     "call": 1600,
+     "event": "552",
+     "first": "11882:007330",
+     "last": "11882:0075a9"
+    },
+    {
+     "call": 1613,
+     "event": "3552",
+     "first": "11882:007622",
+     "last": "11882:0078b0"
+    },
+    {
+     "call": 1619,
+     "event": "5552",
+     "first": "11882:00791c",
+     "last": "11882:007b7f"
+    }
+   ]
+  },
+  "tutorial/tu_battle_019.tm2": {
+   "id": 263,
+   "lessons": [
+    {
+     "call": 1641,
+     "event": "503",
+     "first": "11882:007c92",
+     "last": "11882:007fc9"
+    },
+    {
+     "call": 1654,
+     "event": "3503",
+     "first": "11882:008044",
+     "last": "11882:00834e"
+    },
+    {
+     "call": 1660,
+     "event": "5503",
+     "first": "11882:0083c0",
+     "last": "11882:008733"
+    }
+   ]
+  },
+  "tutorial/tu_battle_020.tm2": {
+   "id": 264,
+   "lessons": [
+    {
+     "call": 1682,
+     "event": "504",
+     "first": "11882:008854",
+     "last": "11882:0088bb"
+    },
+    {
+     "call": 1695,
+     "event": "3504",
+     "first": "11882:008932",
+     "last": "11882:00899b"
+    },
+    {
+     "call": 1701,
+     "event": "5504",
+     "first": "11882:008a11",
+     "last": "11882:008a86"
+    }
+   ]
+  },
+  "tutorial/tu_battle_021.tm2": {
+   "id": 265,
+   "lessons": [
+    {
+     "call": 1716,
+     "event": "554",
+     "first": "11882:008afb",
+     "last": "11882:008bea"
+    },
+    {
+     "call": 1729,
+     "event": "3554",
+     "first": "11882:008c5b",
+     "last": "11882:008d02"
+    },
+    {
+     "call": 1735,
+     "event": "5554",
+     "first": "11882:008d76",
+     "last": "11882:008e60"
+    }
+   ]
+  },
+  "tutorial/tu_battle_022.tm2": {
+   "id": 266,
+   "lessons": [
+    {
+     "call": 1757,
+     "event": "505",
+     "first": "11882:008f5f",
+     "last": "11882:0090f9"
+    },
+    {
+     "call": 1770,
+     "event": "3505",
+     "first": "11882:009170",
+     "last": "11882:00930e"
+    },
+    {
+     "call": 1776,
+     "event": "5505",
+     "first": "11882:009388",
+     "last": "11882:009472"
+    }
+   ]
+  },
+  "tutorial/tu_battle_023.tm2": {
+   "id": 267,
+   "lessons": [
+    {
+     "call": 1791,
+     "event": "555",
+     "first": "11882:0094e7",
+     "last": "11882:00959a"
+    },
+    {
+     "call": 1804,
+     "event": "3555",
+     "first": "11882:009615",
+     "last": "11882:0096d9"
+    },
+    {
+     "call": 1810,
+     "event": "5555",
+     "first": "11882:009733",
+     "last": "11882:0098e5"
+    }
+   ]
+  },
+  "tutorial/tu_battle_024.tm2": {
+   "id": 268,
+   "lessons": [
+    {
+     "call": 1832,
+     "event": "506",
+     "first": "11882:0099fe",
+     "last": "11882:009b51"
+    },
+    {
+     "call": 1845,
+     "event": "3506",
+     "first": "11882:009bbe",
+     "last": "11882:009cbb"
+    },
+    {
+     "call": 1851,
+     "event": "5506",
+     "first": "11882:009d2b",
+     "last": "11882:009e1d"
+    }
+   ]
+  },
+  "tutorial/tu_battle_025.tm2": {
+   "id": 269,
+   "lessons": [
+    {
+     "call": 1873,
+     "event": "507",
+     "first": "11882:009f2c",
+     "last": "11882:009fb7"
+    },
+    {
+     "call": 1886,
+     "event": "3507",
+     "first": "11882:00a034",
+     "last": "11882:00a0bf"
+    },
+    {
+     "call": 1892,
+     "event": "5507",
+     "first": "11882:00a13b",
+     "last": "11882:00a269"
+    }
+   ]
+  },
+  "tutorial/tu_battle_026.tm2": {
+   "id": 270,
+   "lessons": [
+    {
+     "call": 1907,
+     "event": "557",
+     "first": "11882:00a2e0",
+     "last": "11882:00a395"
+    },
+    {
+     "call": 1920,
+     "event": "3557",
+     "first": "11882:00a412",
+     "last": "11882:00a4df"
+    },
+    {
+     "call": 1926,
+     "event": "5557",
+     "first": "11882:00a553",
+     "last": "11882:00a620"
+    }
+   ]
+  },
+  "tutorial/tu_battle_027.tm2": {
+   "id": 271,
+   "lessons": [
+    {
+     "call": 1941,
+     "event": "558",
+     "first": "11882:00a693",
+     "last": "11882:00a788"
+    },
+    {
+     "call": 1954,
+     "event": "3558",
+     "first": "11882:00a7f7",
+     "last": "11882:00a8c0"
+    },
+    {
+     "call": 1960,
+     "event": "5558",
+     "first": "11882:00a93a",
+     "last": "11882:00a9f1"
+    }
+   ]
+  },
+  "tutorial/tu_battle_028.tm2": {
+   "id": 272,
+   "lessons": [
+    {
+     "call": 1975,
+     "event": "559",
+     "first": "11882:00aa54",
+     "last": "11882:00ae3d"
+    },
+    {
+     "call": 1988,
+     "event": "3559",
+     "first": "11882:00aea8",
+     "last": "11882:00b291"
+    },
+    {
+     "call": 1994,
+     "event": "5559",
+     "first": "11882:00b2fb",
+     "last": "11882:00b602"
+    }
+   ]
+  },
+  "tutorial/tu_battle_029.tm2": {
+   "id": 273,
+   "lessons": [
+    {
+     "call": 2009,
+     "event": "560",
+     "first": "11882:00b667",
+     "last": "11882:00b7c6"
+    },
+    {
+     "call": 2022,
+     "event": "3560",
+     "first": "11882:00b831",
+     "last": "11882:00b887"
+    },
+    {
+     "call": 2028,
+     "event": "5560",
+     "first": "11882:00b905",
+     "last": "11882:00b9a5"
+    }
+   ]
+  },
+  "tutorial/tu_battle_030.tm2": {
+   "id": 274,
+   "lessons": [
+    {
+     "call": 2043,
+     "event": "561",
+     "first": "11882:00b9fe",
+     "last": "11882:00bb30"
+    },
+    {
+     "call": 2056,
+     "event": "3561",
+     "first": "11882:00bbb3",
+     "last": "11882:00bc9b"
+    },
+    {
+     "call": 2062,
+     "event": "5561",
+     "first": "11882:00bd17",
+     "last": "11882:00bdc5"
+    }
+   ]
+  },
+  "tutorial/tu_battle_031.tm2": {
+   "id": 275,
+   "lessons": [
+    {
+     "call": 2077,
+     "event": "562",
+     "first": "11882:00be34",
+     "last": "11882:00bf4b"
+    },
+    {
+     "call": 2090,
+     "event": "3562",
+     "first": "11882:00bfb2",
+     "last": "11882:00c0b7"
+    },
+    {
+     "call": 2096,
+     "event": "5562",
+     "first": "11882:00c11d",
+     "last": "11882:00c22f"
+    }
+   ]
+  },
+  "tutorial/tu_battle_032.tm2": {
+   "id": 276,
+   "lessons": [
+    {
+     "call": 2118,
+     "event": "508",
+     "first": "11882:00c33a",
+     "last": "11882:00c563"
+    },
+    {
+     "call": 2131,
+     "event": "3508",
+     "first": "11882:00c5d2",
+     "last": "11882:00c7fa"
+    },
+    {
+     "call": 2137,
+     "event": "5508",
+     "first": "11882:00c868",
+     "last": "11882:00ca6b"
+    }
+   ]
+  },
+  "tutorial/tu_battle_033.tm2": {
+   "id": 277,
+   "lessons": [
+    {
+     "call": 2159,
+     "event": "509",
+     "first": "11882:00cb64",
+     "last": "11882:00cf58"
+    },
+    {
+     "call": 2172,
+     "event": "3509",
+     "first": "11882:00cfcb",
+     "last": "11882:00d3bf"
+    },
+    {
+     "call": 2178,
+     "event": "5509",
+     "first": "11882:00d431",
+     "last": "11882:00d7ce"
+    },
+    {
+     "call": 2694,
+     "event": "606",
+     "first": "11882:010397",
+     "last": "11882:010668"
+    },
+    {
+     "call": 2707,
+     "event": "3606",
+     "first": "11882:0106d3",
+     "last": "11882:0109a4"
+    },
+    {
+     "call": 2713,
+     "event": "5606",
+     "first": "11882:010a0e",
+     "last": "11882:010cce"
+    }
+   ]
+  },
+  "tutorial/tu_battle_034.tm2": {
+   "id": 278,
+   "lessons": [
+    {
+     "call": 2292,
+     "event": "652",
+     "first": "11882:00dcbb",
+     "last": "11882:00dce5"
+    },
+    {
+     "call": 2305,
+     "event": "3652",
+     "first": "11882:00dd64",
+     "last": "11882:00dd8e"
+    },
+    {
+     "call": 2311,
+     "event": "5652",
+     "first": "11882:00de10",
+     "last": "11882:00de44"
+    }
+   ],
+   "regions": [
+    [
+     155,
+     161,
+     66,
+     16,
+     "Targets Down"
+    ],
+    [
+     220,
+     208,
+     288,
+     71,
+     "Platoon Info"
+    ]
+   ]
+  },
+  "tutorial/tu_battle_035.tm2": {
+   "id": 279,
+   "lessons": [
+    {
+     "call": 2326,
+     "event": "653",
+     "first": "11882:00debf",
+     "last": "11882:00df37"
+    },
+    {
+     "call": 2339,
+     "event": "3653",
+     "first": "11882:00dfae",
+     "last": "11882:00e026"
+    },
+    {
+     "call": 2345,
+     "event": "5653",
+     "first": "11882:00e09c",
+     "last": "11882:00e0cb"
+    }
+   ]
+  },
+  "tutorial/tu_battle_036.tm2": {
+   "id": 280,
+   "lessons": [
+    {
+     "call": 2360,
+     "event": "654",
+     "first": "11882:00e138",
+     "last": "11882:00e201"
+    },
+    {
+     "call": 2373,
+     "event": "3654",
+     "first": "11882:00e280",
+     "last": "11882:00e349"
+    },
+    {
+     "call": 2379,
+     "event": "5654",
+     "first": "11882:00e3c7",
+     "last": "11882:00e48e"
+    }
+   ]
+  },
+  "tutorial/tu_battle_037.tm2": {
+   "id": 281,
+   "lessons": [
+    {
+     "call": 2394,
+     "event": "655",
+     "first": "11882:00e505",
+     "last": "11882:00e662"
+    },
+    {
+     "call": 2407,
+     "event": "3655",
+     "first": "11882:00e6c5",
+     "last": "11882:00e822"
+    },
+    {
+     "call": 2413,
+     "event": "5655",
+     "first": "11882:00e884",
+     "last": "11882:00e9ea"
+    }
+   ]
+  },
+  "tutorial/tu_battle_038.tm2": {
+   "id": 282,
+   "lessons": [
+    {
+     "call": 2428,
+     "event": "656",
+     "first": "11882:00ea43",
+     "last": "11882:00eaae"
+    },
+    {
+     "call": 2441,
+     "event": "3656",
+     "first": "11882:00eb27",
+     "last": "11882:00eb96"
+    },
+    {
+     "call": 2447,
+     "event": "5656",
+     "first": "11882:00ebf4",
+     "last": "11882:00ec6b"
+    }
+   ]
+  },
+  "tutorial/tu_battle_039.tm2": {
+   "id": 283,
+   "lessons": [
+    {
+     "call": 2469,
+     "event": "603",
+     "first": "11882:00ed80",
+     "last": "11882:00ee8a"
+    },
+    {
+     "call": 2482,
+     "event": "3603",
+     "first": "11882:00ef03",
+     "last": "11882:00efbe"
+    },
+    {
+     "call": 2488,
+     "event": "5603",
+     "first": "11882:00f030",
+     "last": "11882:00f11c"
+    }
+   ]
+  },
+  "tutorial/tu_battle_040.tm2": {
+   "id": 284,
+   "lessons": [
+    {
+     "call": 2503,
+     "event": "683",
+     "first": "11882:00f17b",
+     "last": "11882:00f359"
+    },
+    {
+     "call": 2516,
+     "event": "3683",
+     "first": "11882:00f3d6",
+     "last": "11882:00f56a"
+    },
+    {
+     "call": 2522,
+     "event": "5683",
+     "first": "11882:00f5cc",
+     "last": "11882:00f7ae"
+    }
+   ],
+   "regions": [
+    [
+     155,
+     161,
+     66,
+     16,
+     "Targets Down"
+    ],
+    [
+     224,
+     207,
+     156,
+     36,
+     "Type 97 assault rifle and knife"
+    ],
+    [
+     384,
+     208,
+     124,
+     71,
+     "Platoon Info"
+    ],
+    [
+     530,
+     163,
+     75,
+     34,
+     "Switch a soldier's weapon"
+    ]
+   ]
+  },
+  "tutorial/tu_battle_041.tm2": {
+   "id": 285,
+   "lessons": [
+    {
+     "call": 2544,
+     "event": "604",
+     "first": "11882:00f8c9",
+     "last": "11882:00f91d"
+    },
+    {
+     "call": 2557,
+     "event": "3604",
+     "first": "11882:00f988",
+     "last": "11882:00f9dc"
+    },
+    {
+     "call": 2563,
+     "event": "5604",
+     "first": "11882:00fa46",
+     "last": "11882:00fa9a"
+    }
+   ]
+  },
+  "tutorial/tu_battle_042.tm2": {
+   "id": 286,
+   "lessons": [
+    {
+     "call": 2585,
+     "event": "605",
+     "first": "11882:00fba5",
+     "last": "11882:00fc84"
+    },
+    {
+     "call": 2598,
+     "event": "3605",
+     "first": "11882:00fcf7",
+     "last": "11882:00fdd4"
+    },
+    {
+     "call": 2604,
+     "event": "5605",
+     "first": "11882:00fe46",
+     "last": "11882:00ff2e"
+    }
+   ]
+  },
+  "tutorial/tu_battle_043.tm2": {
+   "id": 287,
+   "lessons": [
+    {
+     "call": 2619,
+     "event": "695",
+     "first": "11882:00ff9d",
+     "last": "11882:00ffaa"
+    },
+    {
+     "call": 2632,
+     "event": "3695",
+     "first": "11882:01001d",
+     "last": "11882:01002a"
+    },
+    {
+     "call": 2638,
+     "event": "5695",
+     "first": "11882:01009c",
+     "last": "11882:0100bf"
+    },
+    {
+     "call": 3054,
+     "event": "800",
+     "first": "11882:0132d8",
+     "last": "11882:0132ff"
+    },
+    {
+     "call": 3067,
+     "event": "3800",
+     "first": "11882:01336c",
+     "last": "11882:01338d"
+    },
+    {
+     "call": 3073,
+     "event": "5800",
+     "first": "11882:0133f3",
+     "last": "11882:013414"
+    }
+   ],
+   "regions": [
+    [
+     145,
+     28,
+     115,
+     19,
+     "Main Menu"
+    ],
+    [
+     166,
+     67,
+     133,
+     63,
+     "Air Support levels"
+    ],
+    [
+     166,
+     132,
+     126,
+     40,
+     "All Follow and All Hold"
+    ],
+    [
+     388,
+     169,
+     66,
+     41,
+     "Clout cost and balance"
+    ],
+    [
+     239,
+     261,
+     165,
+     19,
+     "Select, confirm and back"
+    ]
+   ]
+  },
+  "tutorial/tu_battle_044.tm2": {
+   "id": 288,
+   "lessons": [
+    {
+     "call": 2653,
+     "event": "696",
+     "first": "11882:010118",
+     "last": "11882:010148"
+    },
+    {
+     "call": 2666,
+     "event": "3696",
+     "first": "11882:0101bb",
+     "last": "11882:0101eb"
+    },
+    {
+     "call": 2672,
+     "event": "5696",
+     "first": "11882:01025d",
+     "last": "11882:01028a"
+    },
+    {
+     "call": 3231,
+     "event": "901",
+     "first": "11882:013ef6",
+     "last": "11882:014019"
+    },
+    {
+     "call": 3244,
+     "event": "3901",
+     "first": "11882:01408e",
+     "last": "11882:0141b3"
+    },
+    {
+     "call": 3250,
+     "event": "5901",
+     "first": "11882:014227",
+     "last": "11882:01437b"
+    }
+   ],
+   "regions": [
+    [
+     144,
+     28,
+     80,
+     19,
+     "Options"
+    ],
+    [
+     166,
+     79,
+     123,
+     68,
+     "Sound, voice and text speed"
+    ],
+    [
+     353,
+     54,
+     46,
+     95,
+     "High and Normal"
+    ],
+    [
+     184,
+     157,
+     86,
+     52,
+     "Map, descend, switch view and select"
+    ],
+    [
+     299,
+     157,
+     85,
+     52,
+     "Attack, climb, Orders and Options"
+    ],
+    [
+     405,
+     157,
+     76,
+     52,
+     "Weapon, confirm, back or transform and menu"
+    ],
+    [
+     165,
+     211,
+     158,
+     34,
+     "Left stick"
+    ],
+    [
+     344,
+     211,
+     140,
+     34,
+     "Right stick and R3"
+    ],
+    [
+     240,
+     260,
+     164,
+     19,
+     "Select, change and back"
+    ]
+   ]
+  },
+  "tutorial/tu_battle_045.tm2": {
+   "id": null,
+   "lessons": [
+    {
+     "call": 2728,
+     "event": "610",
+     "first": "11882:010dd8",
+     "last": "11882:011008"
+    }
+   ]
+  },
+  "tutorial/tu_battle_046.tm2": {
+   "id": 289,
+   "lessons": [
+    {
+     "call": 2822,
+     "event": "702",
+     "first": "11882:01125c",
+     "last": "11882:01161c"
+    },
+    {
+     "call": 2835,
+     "event": "3702",
+     "first": "11882:01167d",
+     "last": "11882:01180c"
+    },
+    {
+     "call": 2841,
+     "event": "5702",
+     "first": "11882:01186c",
+     "last": "11882:011b47"
+    }
+   ]
+  },
+  "tutorial/tu_battle_047.tm2": {
+   "id": 290,
+   "lessons": [
+    {
+     "call": 2863,
+     "event": "703",
+     "first": "11882:011c5a",
+     "last": "11882:011dcc"
+    },
+    {
+     "call": 2876,
+     "event": "3703",
+     "first": "11882:011e49",
+     "last": "11882:011f54"
+    },
+    {
+     "call": 2882,
+     "event": "5703",
+     "first": "11882:011fba",
+     "last": "11882:0120d5"
+    }
+   ]
+  },
+  "tutorial/tu_battle_048.tm2": {
+   "id": 291,
+   "lessons": [
+    {
+     "call": 2904,
+     "event": "704",
+     "first": "11882:0121d2",
+     "last": "11882:0122dd"
+    },
+    {
+     "call": 2917,
+     "event": "3704",
+     "first": "11882:012354",
+     "last": "11882:012459"
+    },
+    {
+     "call": 2923,
+     "event": "5704",
+     "first": "11882:0124cf",
+     "last": "11882:0125f7"
+    }
+   ]
+  },
+  "tutorial/tu_battle_049.tm2": {
+   "id": 292,
+   "lessons": [
+    {
+     "call": 2945,
+     "event": "705",
+     "first": "11882:01271c",
+     "last": "11882:012816"
+    },
+    {
+     "call": 2958,
+     "event": "3705",
+     "first": "11882:01288d",
+     "last": "11882:01294b"
+    },
+    {
+     "call": 2964,
+     "event": "5705",
+     "first": "11882:0129c1",
+     "last": "11882:012a9d"
+    }
+   ]
+  },
+  "tutorial/tu_battle_050.tm2": {
+   "id": 293,
+   "lessons": [
+    {
+     "call": 2979,
+     "event": "755",
+     "first": "11882:012b10",
+     "last": "11882:012bcd"
+    },
+    {
+     "call": 2992,
+     "event": "3755",
+     "first": "11882:012c3a",
+     "last": "11882:012cf7"
+    },
+    {
+     "call": 2998,
+     "event": "5755",
+     "first": "11882:012d63",
+     "last": "11882:012db5"
+    }
+   ]
+  },
+  "tutorial/tu_battle_051.tm2": {
+   "id": 294,
+   "lessons": [
+    {
+     "call": 3013,
+     "event": "756",
+     "first": "11882:012e2e",
+     "last": "11882:012f0a"
+    },
+    {
+     "call": 3026,
+     "event": "3756",
+     "first": "11882:012f7d",
+     "last": "11882:013057"
+    },
+    {
+     "call": 3032,
+     "event": "5756",
+     "first": "11882:0130c9",
+     "last": "11882:0131bd"
+    }
+   ]
+  },
+  "tutorial/tu_battle_052.tm2": {
+   "id": 295,
+   "lessons": [
+    {
+     "call": 3149,
+     "event": "801",
+     "first": "11882:01351b",
+     "last": "11882:013622"
+    },
+    {
+     "call": 3162,
+     "event": "3801",
+     "first": "11882:01368d",
+     "last": "11882:013794"
+    },
+    {
+     "call": 3168,
+     "event": "5801",
+     "first": "11882:0137fe",
+     "last": "11882:0138f8"
+    }
+   ]
+  },
+  "tutorial/tu_battle_053.tm2": {
+   "id": 296,
+   "lessons": [
+    {
+     "call": 3190,
+     "event": "802",
+     "first": "11882:013a09",
+     "last": "11882:013add"
+    },
+    {
+     "call": 3203,
+     "event": "3802",
+     "first": "11882:013b4c",
+     "last": "11882:013bfd"
+    },
+    {
+     "call": 3209,
+     "event": "5802",
+     "first": "11882:013c69",
+     "last": "11882:013d42"
+    }
+   ]
+  }
+ }
+}

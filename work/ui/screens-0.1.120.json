@@ -1,0 +1,71 @@
+{
+ "version": "0.1.120",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Capture pixels in x, y, width, height order.",
+ "route": "Muted portable PCSX2 via PINE. Cold boot, Kurano, June 1 and opening dedication. Options is a temporary preview. Redirecting three opening slots played Ao's opening movie and did not verify the story sequences.",
+ "screens": [
+  {
+   "file": "20261222_113945_899941_v01120_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_114012_776131_v01120_cast.png",
+   "id": "cast",
+   "label": "Kurano",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_114032_633613_v01120_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_114043_516658_v01120_dedication.png",
+   "id": "dedication",
+   "label": "Opening dedication",
+   "rect": [
+    83,
+    144,
+    472,
+    164
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_114403_731390_v01120_lesson_288.png",
+   "id": "lesson_288",
+   "label": "Options illustration",
+   "rect": [
+    128,
+    19,
+    384,
+    288
+   ],
+   "kind": "preview"
+  }
+ ]
+}

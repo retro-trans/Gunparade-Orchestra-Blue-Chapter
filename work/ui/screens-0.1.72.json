@@ -1,0 +1,278 @@
+{
+ "version": "0.1.72",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height. Illustration rectangles enclose the translated labels. For individual cells in 640 by 448 texture space see lesson.json.",
+ "route": "Muted PCSX2 via PINE. New Game, no transfer, Stargazing, Kurano. Disposable copies of the dedication anchor show linked first pages. Live guide menus and the actual combat HUD are separate.",
+ "narrationRect": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261220_205747_502055_v0172_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_205820_856262_v0172_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_205915_070232_v0172_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_210200_973015_v0172_lesson_288.png",
+   "id": 288,
+   "path": "tutorial/tu_battle_044.tm2",
+   "label": "Options and Start",
+   "kind": "temporary illustration proof",
+   "first": "11882:010118",
+   "last": "11882:010127",
+   "rect": [
+    144,
+    30,
+    335,
+    268
+   ]
+  },
+  {
+   "file": "20261220_210217_484163_v0172_lesson_249.png",
+   "id": 249,
+   "path": "tutorial/tu_battle_002.tm2",
+   "label": "Briefing menu",
+   "kind": "temporary illustration proof",
+   "first": "11882:0005e8",
+   "last": "11882:00060b",
+   "rect": [
+    144,
+    30,
+    355,
+    268
+   ]
+  },
+  {
+   "file": "20261220_210228_396120_v0172_lesson_252.png",
+   "id": 252,
+   "path": "tutorial/tu_battle_005.tm2",
+   "label": "Major Victory",
+   "kind": "temporary illustration proof",
+   "first": "11882:0017ad",
+   "last": "11882:0017d6",
+   "rect": [
+    150,
+    79,
+    232,
+    178
+   ]
+  },
+  {
+   "file": "20261220_210239_277561_v0172_lesson_253.png",
+   "id": 253,
+   "path": "tutorial/tu_battle_006.tm2",
+   "label": "Platoon Leader Results",
+   "kind": "temporary illustration proof",
+   "first": "11882:001b51",
+   "last": "11882:001b91",
+   "rect": [
+    144,
+    30,
+    245,
+    268
+   ]
+  },
+  {
+   "file": "20261220_210248_680942_v0172_lesson_256.png",
+   "id": 256,
+   "path": "tutorial/tu_battle_009.tm2",
+   "label": "Wardress equipment",
+   "kind": "temporary illustration proof",
+   "first": "11882:002da7",
+   "last": "11882:002dd0",
+   "rect": [
+    139,
+    27,
+    356,
+    270
+   ]
+  },
+  {
+   "file": "20261220_210258_592120_v0172_lesson_258.png",
+   "id": 258,
+   "path": "tutorial/tu_battle_014.tm2",
+   "label": "Class and skills",
+   "kind": "temporary illustration proof",
+   "first": "11882:004e55",
+   "last": "11882:004e72",
+   "rect": [
+    144,
+    30,
+    349,
+    268
+   ]
+  },
+  {
+   "file": "20261220_210309_453463_v0172_lesson_260.png",
+   "id": 260,
+   "path": "tutorial/tu_battle_016.tm2",
+   "label": "Repair Rank",
+   "kind": "temporary illustration proof",
+   "first": "11882:006b84",
+   "last": "11882:006bb1",
+   "rect": [
+    32,
+    30,
+    407,
+    268
+   ]
+  },
+  {
+   "file": "20261220_210318_049352_v0172_lesson_261.png",
+   "id": 261,
+   "path": "tutorial/tu_battle_017.tm2",
+   "label": "Mission Info",
+   "kind": "temporary illustration proof",
+   "first": "11882:006fa4",
+   "last": "11882:006fa4",
+   "rect": [
+    18,
+    122,
+    488,
+    138
+   ]
+  },
+  {
+   "file": "20261220_210329_072744_v0172_lesson_275.png",
+   "id": 275,
+   "path": "tutorial/tu_battle_031.tm2",
+   "label": "Malfunction",
+   "kind": "temporary illustration proof",
+   "first": "11882:00be34",
+   "last": "11882:00be86",
+   "rect": [
+    154,
+    64,
+    459,
+    222
+   ]
+  },
+  {
+   "file": "20261220_210340_131355_v0172_lesson_281.png",
+   "id": 281,
+   "path": "tutorial/tu_battle_037.tm2",
+   "label": "Helicopter controls",
+   "kind": "temporary illustration proof",
+   "first": "11882:00e505",
+   "last": "11882:00e539",
+   "rect": [
+    154,
+    69,
+    352,
+    190
+   ]
+  },
+  {
+   "file": "20261220_210349_883293_v0172_lesson_282.png",
+   "id": 282,
+   "path": "tutorial/tu_battle_038.tm2",
+   "label": "Switch Weapon",
+   "kind": "temporary illustration proof",
+   "first": "11882:00ea43",
+   "last": "11882:00ea72",
+   "rect": [
+    154,
+    175,
+    463,
+    84
+   ]
+  },
+  {
+   "file": "20261220_210358_237904_v0172_lesson_289.png",
+   "id": 289,
+   "path": "tutorial/tu_battle_046.tm2",
+   "label": "Full Map and force gauges",
+   "kind": "temporary illustration proof",
+   "first": "11882:01125c",
+   "last": "11882:01125c",
+   "rect": [
+    21,
+    21,
+    606,
+    277
+   ]
+  },
+  {
+   "file": "20261220_210409_481798_v0172_lesson_293.png",
+   "id": 293,
+   "path": "tutorial/tu_battle_050.tm2",
+   "label": "Map Filter",
+   "kind": "temporary illustration proof",
+   "first": "11882:012b10",
+   "last": "11882:012b62",
+   "rect": [
+    21,
+    30,
+    460,
+    268
+   ]
+  },
+  {
+   "file": "20261220_210419_027270_v0172_lesson_297.png",
+   "id": 297,
+   "path": "tutorial/tu_battle_054.tm2",
+   "label": "Tide of War",
+   "kind": "temporary illustration proof",
+   "first": "11882:00286d",
+   "last": "11882:00286d",
+   "rect": [
+    144,
+    30,
+    339,
+    245
+   ]
+  },
+  {
+   "file": "20261220_210428_534711_v0172_lesson_300.png",
+   "id": 300,
+   "path": "tutorial/tu_battle_062.tm2",
+   "label": "Transform back",
+   "kind": "temporary illustration proof",
+   "first": "11882:003c65",
+   "last": "11882:003c65",
+   "rect": [
+    154,
+    175,
+    352,
+    84
+   ]
+  }
+ ]
+}

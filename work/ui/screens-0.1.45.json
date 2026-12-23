@@ -1,0 +1,237 @@
+{
+ "version": "0.1.45",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261216_070900_999654_v0145_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "80FC5347"
+  },
+  {
+   "file": "20261216_070922_082179_v0145_newgame.png",
+   "id": "transfer",
+   "prompt": [
+    48,
+    358,
+    262,
+    57
+   ],
+   "choices": [
+    448,
+    355,
+    112,
+    61
+   ]
+  },
+  {
+   "file": "20261216_070930_808328_v0145_story.png",
+   "id": "story",
+   "menu": [
+    48,
+    68,
+    356,
+    36
+   ],
+   "description": [
+    48,
+    361,
+    500,
+    56
+   ]
+  },
+  {
+   "file": "20261216_070936_759375_v0145_cast_item_382.png",
+   "id": "11929:013868",
+   "kind": "Temporary Japanese item key in cast heading",
+   "bounds": [
+    31,
+    22,
+    244,
+    24
+   ]
+  },
+  {
+   "file": "20261216_070947_811401_v0145_cast_item_469.png",
+   "id": "11929:017491",
+   "kind": "Temporary Japanese item key in cast heading",
+   "bounds": [
+    31,
+    22,
+    54,
+    24
+   ]
+  },
+  {
+   "file": "20261216_070952_142979_v0145_cast_item_285.png",
+   "id": "11929:00eff8",
+   "kind": "Temporary Japanese item key in cast heading",
+   "bounds": [
+    31,
+    22,
+    196,
+    24
+   ]
+  },
+  {
+   "file": "20261216_070958_701158_v0145_cast.png",
+   "id": "cast",
+   "heading": [
+    31,
+    22,
+    178,
+    24
+   ],
+   "name": [
+    178,
+    86,
+    245,
+    35
+   ],
+   "description": [
+    48,
+    332,
+    546,
+    80
+   ]
+  },
+  {
+   "file": "20261216_071006_145495_v0145_status.png",
+   "id": "status",
+   "traits": [
+    14,
+    103,
+    337,
+    195
+   ],
+   "stats": [
+    359,
+    103,
+    256,
+    320
+   ]
+  },
+  {
+   "file": "20261216_071023_516652_v0145_kurano_proof_11929_00213f_ea100a07_cf4724bf91.png",
+   "ids": [
+    "11929:00213f",
+    "11929:00249f",
+    "11929:002be3"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    230,
+    79
+   ]
+  },
+  {
+   "file": "20261216_071034_466196_v0145_kurano_proof_11929_004438_ea100a07_4964adc47d.png",
+   "ids": [
+    "11929:004438",
+    "11929:005cbe",
+    "11929:006823"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    236,
+    79
+   ]
+  },
+  {
+   "file": "20261216_071045_172393_v0145_kurano_proof_11929_008304_ea100a07_a4813fe3d4.png",
+   "ids": [
+    "11929:008304",
+    "11929:00a588",
+    "11929:00b0b4"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    224,
+    79
+   ]
+  },
+  {
+   "file": "20261216_071055_956033_v0145_kurano_proof_11929_00c66d_ea100a07_5927ad0c08.png",
+   "ids": [
+    "11929:00c66d",
+    "11929:00ce48",
+    "11929:00da47"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    224,
+    79
+   ]
+  },
+  {
+   "file": "20261216_071106_679027_v0145_kurano_proof_11929_00e520_ea100a07_eec710c961.png",
+   "ids": [
+    "11929:00e520",
+    "11929:00eff8",
+    "11929:01002f"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    216,
+    79
+   ]
+  },
+  {
+   "file": "20261216_071118_459596_v0145_kurano_proof_11929_013868_ea100a07_b54eb95016.png",
+   "ids": [
+    "11929:013868",
+    "11929:01541a",
+    "11929:016313"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    244,
+    79
+   ]
+  },
+  {
+   "file": "20261216_071131_061481_v0145_kurano_proof_11929_017491_ea100a07_fdd60410ce.png",
+   "ids": [
+    "11929:017491",
+    "11929:018011",
+    "11929:0182ad"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    230,
+    79
+   ]
+  }
+ ]
+}

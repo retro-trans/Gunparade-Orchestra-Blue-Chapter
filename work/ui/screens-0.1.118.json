@@ -1,0 +1,121 @@
+{
+ "version": "0.1.118",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Capture pixels in x, y, width, height order.",
+ "route": "Muted PCSX2 via PINE. Cold boot to Kurano, June 1, the dedication and the first narration page. The Options preview uses a disposable state.",
+ "screens": [
+  {
+   "file": "20261222_083533_755852_v01118_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_083557_246491_v01118_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_083620_496950_v01118_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_083630_923903_v01118_dedication.png",
+   "id": "dedication",
+   "label": "Opening dedication",
+   "rect": [
+    83,
+    144,
+    472,
+    164
+   ],
+   "kind": "gameplay",
+   "lines": [
+    {
+     "id": "11492:0003be",
+     "rect": [
+      221,
+      144,
+      197,
+      23
+     ]
+    },
+    {
+     "id": "11492:0003df",
+     "rect": [
+      83,
+      182,
+      472,
+      24
+     ]
+    },
+    {
+     "id": "11492:000413",
+     "rect": [
+      179,
+      246,
+      281,
+      24
+     ]
+    },
+    {
+     "id": "11492:00043a",
+     "rect": [
+      190,
+      285,
+      259,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "file": "20261222_083657_416615_v01118_startscene.png",
+   "id": "startscene",
+   "label": "Narration after the dedication",
+   "rect": [
+    30,
+    327,
+    580,
+    90
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261222_083717_535133_v01118_lesson_288.png",
+   "id": "lesson_288",
+   "label": "Options illustration",
+   "rect": [
+    128,
+    19,
+    384,
+    288
+   ],
+   "kind": "preview"
+  }
+ ]
+}

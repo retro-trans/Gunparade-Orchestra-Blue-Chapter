@@ -1,0 +1,192 @@
+[
+ {
+  "id": "ee:2929a8",
+  "jp": "特盛定食",
+  "en": "Jumbo Set Meal"
+ },
+ {
+  "id": "ee:2929b8",
+  "jp": "カレー",
+  "en": "Curry"
+ },
+ {
+  "id": "ee:2929c0",
+  "jp": "ラーメン",
+  "en": "Ramen"
+ },
+ {
+  "id": "ee:2929d0",
+  "jp": "うどん",
+  "en": "Udon"
+ },
+ {
+  "id": "ee:2929d8",
+  "jp": "牛丼",
+  "en": "Beef Bowl"
+ },
+ {
+  "id": "ee:2929e0",
+  "jp": "水",
+  "en": "Water"
+ },
+ {
+  "id": "ee:2929e8",
+  "jp": "海の幸焼きそば",
+  "en": "Seafood Yakisoba"
+ },
+ {
+  "id": "ee:2929f8",
+  "jp": "海の幸ピザ",
+  "en": "Seafood Pizza"
+ },
+ {
+  "id": "ee:292a08",
+  "jp": "海亀定食",
+  "en": "Sea Turtle Set Meal"
+ },
+ {
+  "id": "ee:292a20",
+  "jp": "海の幸スペシャル",
+  "en": "Seafood Special"
+ },
+ {
+  "id": "ee:292a40",
+  "jp": "ビターチョコパフェ",
+  "en": "Dark Choc. Parfait"
+ },
+ {
+  "id": "ee:292a60",
+  "jp": "シーフードスパゲティ",
+  "en": "Seafood Spaghetti"
+ },
+ {
+  "id": "ee:292a80",
+  "jp": "ビッグタートルピラフ",
+  "en": "Big Turtle Pilaf"
+ },
+ {
+  "id": "ee:292aa0",
+  "jp": "ＤＸカレーセット",
+  "en": "Deluxe Curry Set"
+ },
+ {
+  "id": "ee:292ab8",
+  "jp": "スマイル",
+  "en": "Smile"
+ },
+ {
+  "id": "ee:292ac8",
+  "jp": "日本料理",
+  "en": "Japanese Cuisine"
+ },
+ {
+  "id": "ee:292ad8",
+  "jp": "タイ料理",
+  "en": "Thai Cuisine"
+ },
+ {
+  "id": "ee:292ae8",
+  "jp": "フランス料理",
+  "en": "French Cuisine"
+ },
+ {
+  "id": "ee:292af8",
+  "jp": "インド料理",
+  "en": "Indian Cuisine"
+ },
+ {
+  "id": "ee:292b08",
+  "jp": "カナダ料理",
+  "en": "Canadian Cuisine"
+ },
+ {
+  "id": "ee:292b20",
+  "jp": "体力+100　気力+100",
+  "en": "Stamina +100 / Spirit +100"
+ },
+ {
+  "id": "ee:292b40",
+  "jp": "体力+35　気力+35",
+  "en": "Stamina +35 / Spirit +35"
+ },
+ {
+  "id": "ee:292b60",
+  "jp": "体力+30　気力+20",
+  "en": "Stamina +30 / Spirit +20"
+ },
+ {
+  "id": "ee:292b80",
+  "jp": "体力+20　気力+30",
+  "en": "Stamina +20 / Spirit +30"
+ },
+ {
+  "id": "ee:292ba0",
+  "jp": "体力+60　気力+60",
+  "en": "Stamina +60 / Spirit +60"
+ },
+ {
+  "id": "ee:292bb8",
+  "jp": "気力+1",
+  "en": "Spirit +1"
+ },
+ {
+  "id": "ee:292bc0",
+  "jp": "体力+50　気力+30",
+  "en": "Stamina +50 / Spirit +30"
+ },
+ {
+  "id": "ee:292be0",
+  "jp": "体力+70　気力+50",
+  "en": "Stamina +70 / Spirit +50"
+ },
+ {
+  "id": "ee:292c00",
+  "jp": "体力+80　気力+80",
+  "en": "Stamina +80 / Spirit +80"
+ },
+ {
+  "id": "ee:292c18",
+  "jp": "体力+0　気力+0",
+  "en": "Stamina +0 / Spirit +0"
+ },
+ {
+  "id": "ee:292c30",
+  "jp": "体力+15　気力+15　",
+  "en": "Stamina +15 / Spirit +15"
+ },
+ {
+  "id": "ee:292c50",
+  "jp": "体力+20　気力+20",
+  "en": "Stamina +20 / Spirit +20"
+ },
+ {
+  "id": "ee:292c70",
+  "jp": "体力+30　気力+30",
+  "en": "Stamina +30 / Spirit +30"
+ },
+ {
+  "id": "ee:292c90",
+  "jp": "体力+40　気力+40",
+  "en": "Stamina +40 / Spirit +40"
+ },
+ {
+  "id": "ee:292cb0",
+  "jp": "その笑顔、プライスレス",
+  "en": "That smile is priceless."
+ },
+ {
+  "id": "ee:292cd0",
+  "jp": "体力、気力全回復　士気+10",
+  "en": "Full Stamina and Spirit, Morale +10"
+ },
+ {
+  "id": "free:0cbb10",
+  "jp": "おばちゃん",
+  "en": "Lunch Lady"
+ },
+ {
+  "id": "free:0cbb30",
+  "jp": "おやじ",
+  "en": "Diner Owner"
+ }
+]

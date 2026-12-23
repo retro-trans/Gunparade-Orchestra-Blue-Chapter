@@ -1,0 +1,216 @@
+{
+ "version": "0.1.85",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live group karaoke events.",
+ "screens": [
+  {
+   "file": "20261221_005140_195771_v0185_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_005318_507172_v0185_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_005344_262088_v0185_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_005356_659077_v0185_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "pet",
+   "label": "The caller wants to sing",
+   "ids": [
+    "11864:0006f6",
+    "11864:000705"
+   ],
+   "file": "20261221_005520_336750_v0185_kurano_proof_11864_0006f6_ea100a07_62f7f1a3a6.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "crown",
+   "label": "A participant wins the crown",
+   "ids": [
+    "11864:009d3b"
+   ],
+   "file": "20261221_005557_418092_v0185_kurano_proof_11864_009d3b_ea100a07_9223b0e1c7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lap",
+   "label": "First dare result with two names",
+   "ids": [
+    "11864:009f98",
+    "11864:009fad"
+   ],
+   "file": "20261221_005610_313228_v0185_kurano_proof_11864_009f98_ea100a07_dc13c5cea9.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "count",
+   "label": "A break from combat",
+   "ids": [
+    "11864:034298",
+    "11864:0342bf",
+    "11864:0342de"
+   ],
+   "file": "20261221_005623_882200_v0185_kurano_proof_11864_034298_ea100a07_d1cbd20fdd.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "orders",
+   "label": "Kaen mobilizes the unit",
+   "ids": [
+    "11866:002360",
+    "11866:00237d",
+    "11866:0023aa"
+   ],
+   "file": "20261221_005637_912840_v0185_kurano_proof_11866_002360_ea100a07_50d0e81398.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "refusal",
+   "label": "The hesitant refusal",
+   "ids": [
+    "11866:00a8f5"
+   ],
+   "file": "20261221_005650_086847_v0185_kurano_proof_11866_00a8f5_ea100a07_08f51fb7e7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "nose",
+   "label": "Dare with a possessive name",
+   "ids": [
+    "11866:02f576",
+    "11866:02f58b"
+   ],
+   "file": "20261221_005703_505301_v0185_kurano_proof_11866_02f576_ea100a07_366f4d428f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "balloon",
+   "label": "Russian roulette with a balloon",
+   "ids": [
+    "11866:036469",
+    "11866:03648d"
+   ],
+   "file": "20261221_005716_305958_v0185_kurano_proof_11866_036469_ea100a07_2b4e27c014.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wish",
+   "label": "Atsushi wishes every gun were a toy",
+   "ids": [
+    "11866:0377b0",
+    "11866:0377cd",
+    "11866:0377f4"
+   ],
+   "file": "20261221_005730_083008_v0185_kurano_proof_11866_0377b0_ea100a07_0cdebfd6f5.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_005816_622982_v0185_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "version": "0.1.121",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels in x, y, width, height order.",
+ "route": "Muted PCSX2 via PINE, five 0.1.120 June 1 checkpoints with changed native bytes from the 0.1.121 ISO.",
+ "screens": [
+  {
+   "id": "notebook01",
+   "label": "Notebook found!",
+   "file": "20261223_182034_015356_qa121_notebook01.png",
+   "rect": [
+    40,
+    318,
+    245,
+    52
+   ]
+  },
+  {
+   "id": "nakayama07",
+   "label": "Nakayama",
+   "file": "20261223_182012_143381_qa121_nakayama07.png",
+   "rect": [
+    488,
+    73,
+    140,
+    40
+   ]
+  },
+  {
+   "id": "pages03",
+   "label": "Stats after L1",
+   "file": "20261223_181923_988335_qa121_pages03.png",
+   "rect": [
+    0,
+    427,
+    640,
+    45
+   ]
+  },
+  {
+   "id": "pages01",
+   "label": "Skills after R1",
+   "file": "20261223_181921_591160_qa121_pages01.png",
+   "rect": [
+    0,
+    427,
+    640,
+    45
+   ]
+  },
+  {
+   "id": "items02",
+   "label": "Game Cell",
+   "file": "20261223_181936_248223_qa121_items02.png",
+   "rect": [
+    0,
+    350,
+    640,
+    74
+   ]
+  },
+  {
+   "id": "items05",
+   "label": "His, Hers & Theirs",
+   "file": "20261223_181941_763551_qa121_items05.png",
+   "rect": [
+    0,
+    350,
+    640,
+    74
+   ]
+  },
+  {
+   "id": "recovery03",
+   "label": "Recovery and rank",
+   "file": "20261223_182054_361731_qa121_recovery03.png",
+   "rect": [
+    32,
+    92,
+    376,
+    173
+   ]
+  }
+ ]
+}

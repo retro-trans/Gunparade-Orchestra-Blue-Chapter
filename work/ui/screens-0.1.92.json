@@ -1,0 +1,424 @@
+{
+ "version": "0.1.92",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication, then the arrival and classroom introduction. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_031607_226051_v0192_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_031642_632180_v0192_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_031701_953250_v0192_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_031712_233477_v0192_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "intro",
+   "label": "Walk to school narration",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_031744_224053_v0192_intro.png"
+  },
+  {
+   "id": "stars",
+   "label": "Sixth generation",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_031810_808725_v0192_stars.png"
+  },
+  {
+   "id": "arrival",
+   "label": "211th Astronomy Team",
+   "rect": [
+    0,
+    120,
+    600,
+    180
+   ],
+   "kind": "gameplay",
+   "file": "20261221_031849_515948_v0192_arrival.png"
+  },
+  {
+   "id": "school",
+   "label": "Osako greeting in progress",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_031929_665920_v0192_school.png"
+  },
+  {
+   "id": "osako",
+   "label": "Osako greeting fully printed",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_031945_606165_v0192_osako.png"
+  },
+  {
+   "id": "meeting",
+   "label": "New arrivals",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032012_065761_v0192_meeting.png"
+  },
+  {
+   "id": "village",
+   "label": "Classroom introduction",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032048_496646_v0192_village.png"
+  },
+  {
+   "id": "class",
+   "label": "Branch school and observatory",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032132_374283_v0192_class.png"
+  },
+  {
+   "id": "briefing",
+   "label": "Changes to the island ferry crossing",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032224_687374_v0192_briefing.png"
+  },
+  {
+   "id": "orders",
+   "label": "Teammate autonomy",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032306_157004_v0192_orders.png"
+  },
+  {
+   "id": "morning",
+   "label": "Command duties",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032342_265979_v0192_morning.png"
+  },
+  {
+   "id": "roster",
+   "label": "Classroom map overlay",
+   "rect": [
+    300,
+    50,
+    300,
+    380
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032427_208182_v0192_roster.png"
+  },
+  {
+   "id": "map",
+   "label": "Classroom map and Next prompt",
+   "rect": [
+    280,
+    48,
+    320,
+    419
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032438_683910_v0192_map.png"
+  },
+  {
+   "id": "mapnext",
+   "label": "Map explanation",
+   "rect": [
+    30,
+    274,
+    580,
+    146
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032454_232944_v0192_mapnext.png"
+  },
+  {
+   "id": "guide",
+   "label": "Class subjects and Next prompt",
+   "rect": [
+    36,
+    325,
+    568,
+    145
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032528_235542_v0192_guide.png"
+  },
+  {
+   "id": "period",
+   "label": "End of lesson transition",
+   "rect": [
+    142,
+    52,
+    320,
+    428
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032559_932805_v0192_period.png"
+  },
+  {
+   "id": "periodtext",
+   "label": "Original results with padded Japanese labels",
+   "rect": [
+    68,
+    327,
+    462,
+    90
+   ],
+   "kind": "gameplay",
+   "file": "20261221_032617_263478_v0192_periodtext.png"
+  },
+  {
+   "id": "result_trial",
+   "kind": "temporary RAM proof",
+   "file": "20261221_032823_082982_v0192_result_trial.png",
+   "label": "Padded results translated in RAM only. The 0.1.92 disc still shows Japanese here.",
+   "rect": [
+    68,
+    327,
+    462,
+    90
+   ]
+  },
+  {
+   "id": "alert",
+   "label": "Unit loss with sample name",
+   "ids": [
+    "03182:000093"
+   ],
+   "file": "20261221_032843_807390_v0192_kurano_proof_03182_000093_ea100a07_e9d1b05f93.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "signal",
+   "label": "Hecatoncheir damage",
+   "ids": [
+    "03257:00125a"
+   ],
+   "file": "20261221_032855_728037_v0192_kurano_proof_03257_00125a_ea100a07_8084edb67a.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "duel",
+   "label": "Mock battle challenge",
+   "ids": [
+    "03184:0005f2"
+   ],
+   "file": "20261221_032908_737032_v0192_kurano_proof_03184_0005f2_ea100a07_036d9c5f6a.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "cry",
+   "label": "Names in a rescue",
+   "ids": [
+    "03187:001bab"
+   ],
+   "file": "20261221_032919_270407_v0192_kurano_proof_03187_001bab_ea100a07_19dda6d721.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "song",
+   "label": "Gunparade March refrain",
+   "ids": [
+    "03190:0020e8"
+   ],
+   "file": "20261221_032931_304513_v0192_kurano_proof_03190_0020e8_ea100a07_131c8b01fb.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "split",
+   "label": "Two-part challenge",
+   "ids": [
+    "03192:0020fd",
+    "03192:002153"
+   ],
+   "file": "20261221_032942_856097_v0192_kurano_proof_03192_0020fd_ea100a07_1448275b98.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "medic",
+   "label": "Medic and reduced durability",
+   "ids": [
+    "03258:000837",
+    "03258:0008a3"
+   ],
+   "file": "20261221_032954_942253_v0192_kurano_proof_03258_000837_ea100a07_3cfa59a4de.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "final",
+   "label": "Final target",
+   "ids": [
+    "03258:00247f"
+   ],
+   "file": "20261221_033006_381510_v0192_kurano_proof_03258_00247f_ea100a07_54bed78e89.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "delay",
+   "label": "Platoon arrival time",
+   "ids": [
+    "03258:002a36"
+   ],
+   "file": "20261221_033018_137776_v0192_kurano_proof_03258_002a36_ea100a07_a0f4f5ca5d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_033045_297897_v0192_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

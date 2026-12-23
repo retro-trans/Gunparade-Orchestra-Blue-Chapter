@@ -1,0 +1,116 @@
+{
+ "scope": "Supplemental cast labels. Use surnames like the six visitors. Retain the internal Japanese name in actor data. All readings are provisional. No personality, gender or given name is inferred.",
+ "references": [
+  "SCPS_151.10, actor table with 76-byte stride. See also OVL_BTL 0xDBDC0 and 0xDBE80, SC2_1N and D-06A.",
+  "https://w.atwiki.jp/gpo_white/pages/164.html"
+ ],
+ "groups": [
+  {
+   "from": "ee:28119c",
+   "to": "ee:281318",
+   "note": "Six candidates in the War Record script SC2_1N. The strategy guide lists the same group, without readings."
+  },
+  {
+   "from": "ee:281578",
+   "to": "ee:2816f4",
+   "note": "Six more characters shared with the battle overlay. Sawame also appears in the D-06A NPC declaration."
+  },
+  {
+   "from": "ee:281740",
+   "to": "ee:2818bc",
+   "note": "Six names in the executable roster. Player-facing use unconfirmed."
+  }
+ ],
+ "people": [
+  {
+   "id": "ee:28119c",
+   "jp": "桑木　秀一",
+   "en": "Kuwaki"
+  },
+  {
+   "id": "ee:2811e8",
+   "jp": "日浦　茂",
+   "en": "Hiura"
+  },
+  {
+   "id": "ee:281234",
+   "jp": "町屋　剛司",
+   "en": "Machiya"
+  },
+  {
+   "id": "ee:281280",
+   "jp": "本橋　恵美",
+   "en": "Motohashi"
+  },
+  {
+   "id": "ee:2812cc",
+   "jp": "市倉　知世",
+   "en": "Ichikura"
+  },
+  {
+   "id": "ee:281318",
+   "jp": "野呂　祥子",
+   "en": "Noro"
+  },
+  {
+   "id": "ee:281578",
+   "jp": "松苗　大悟",
+   "en": "Matsunae"
+  },
+  {
+   "id": "ee:2815c4",
+   "jp": "河相　武蔵",
+   "en": "Kawai"
+  },
+  {
+   "id": "ee:281610",
+   "jp": "沢目　六郎",
+   "en": "Sawame"
+  },
+  {
+   "id": "ee:28165c",
+   "jp": "長谷見　綾香",
+   "en": "Hasemi"
+  },
+  {
+   "id": "ee:2816a8",
+   "jp": "下岡　相子",
+   "en": "Shimooka"
+  },
+  {
+   "id": "ee:2816f4",
+   "jp": "浪岡　聖",
+   "en": "Namioka"
+  },
+  {
+   "id": "ee:281740",
+   "jp": "長根　志郎",
+   "en": "Nagane"
+  },
+  {
+   "id": "ee:28178c",
+   "jp": "筑波　雄介",
+   "en": "Tsukuba"
+  },
+  {
+   "id": "ee:2817d8",
+   "jp": "植岡　和也",
+   "en": "Ueoka"
+  },
+  {
+   "id": "ee:281824",
+   "jp": "須郷　法子",
+   "en": "Sugo"
+  },
+  {
+   "id": "ee:281870",
+   "jp": "横倉　久美子",
+   "en": "Yokokura"
+  },
+  {
+   "id": "ee:2818bc",
+   "jp": "粟根　明日香",
+   "en": "Awane"
+  }
+ ]
+}

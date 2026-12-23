@@ -1,0 +1,218 @@
+{
+ "version": "0.1.86",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live Sunday outings.",
+ "screens": [
+  {
+   "file": "20261221_011356_579121_v0186_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_011438_245967_v0186_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_011457_882592_v0186_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_011509_036237_v0186_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "meeting",
+   "label": "Absent member at the meeting place",
+   "ids": [
+    "11845:00004b"
+   ],
+   "file": "20261221_011526_619391_v0186_kurano_proof_11845_00004b_ea100a07_d4918c3598.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "garden",
+   "label": "Tsujino names the destination",
+   "ids": [
+    "11845:001ca9",
+    "11845:001cb2"
+   ],
+   "file": "20261221_011538_291780_v0186_kurano_proof_11845_001ca9_ea100a07_0ec3c0c133.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "turkey",
+   "label": "Ryuzoji asks about the bowling rule",
+   "ids": [
+    "11845:002db7",
+    "11845:002dd8",
+    "11845:002df5"
+   ],
+   "file": "20261221_011554_155860_v0186_kurano_proof_11845_002db7_ea100a07_5105a3b66a.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "telescope",
+   "label": "Kurano reviews a vintage telescope",
+   "ids": [
+    "11845:00b3d3",
+    "11845:00b3f0",
+    "11845:00b403"
+   ],
+   "file": "20261221_011607_161591_v0186_kurano_proof_11845_00b3d3_ea100a07_4f90220e56.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "park",
+   "label": "Friends disown an enthusiastic singer",
+   "ids": [
+    "11845:015b77",
+    "11845:015b85",
+    "11845:015ba0"
+   ],
+   "file": "20261221_011622_655278_v0186_kurano_proof_11845_015b77_ea100a07_7c72de4c6d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "visitor",
+   "label": "Visitor invitation",
+   "ids": [
+    "11773:01e765",
+    "11773:01e774"
+   ],
+   "file": "20261221_011637_997233_v0186_kurano_proof_11773_01e765_ea100a07_51460cd7e1.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "scipio",
+   "label": "Scipio suggests going out",
+   "ids": [
+    "11773:01f40e",
+    "11773:01f41f",
+    "11773:01f436"
+   ],
+   "file": "20261221_011652_160304_v0186_kurano_proof_11773_01f40e_ea100a07_b453db64cd.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "decline",
+   "label": "Player refusal",
+   "ids": [
+    "11773:023980"
+   ],
+   "file": "20261221_011707_695988_v0186_kurano_proof_11773_023980_ea100a07_9d91d6d14a.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "tears",
+   "label": "Visitor leaves in tears",
+   "ids": [
+    "11773:02490e",
+    "11773:02491c",
+    "11773:024937"
+   ],
+   "file": "20261221_011719_253743_v0186_kurano_proof_11773_02490e_ea100a07_36a3463ede.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_011737_724159_v0186_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

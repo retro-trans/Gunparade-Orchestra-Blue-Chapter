@@ -1,0 +1,902 @@
+[
+ {
+  "row": "n000",
+  "surname": "Kosaki",
+  "given": "Takayoshi",
+  "reading": [
+   "コサキ",
+   "タカヨシ"
+  ]
+ },
+ {
+  "row": "n001",
+  "surname": "Kiji",
+  "given": "Toshinari",
+  "reading": [
+   "キジ",
+   "トシナリ"
+  ]
+ },
+ {
+  "row": "n002",
+  "surname": "Moriwaki",
+  "given": "Iseo",
+  "reading": [
+   "モリワキ",
+   "イセオ"
+  ]
+ },
+ {
+  "row": "n003",
+  "surname": "Aki",
+  "given": "Hisatoshi",
+  "reading": [
+   "アキ",
+   "ヒサトシ"
+  ]
+ },
+ {
+  "row": "n004",
+  "surname": "Okuro",
+  "given": "Koki",
+  "reading": [
+   "オオクロ",
+   "コウキ"
+  ]
+ },
+ {
+  "row": "n005",
+  "surname": "Horibe",
+  "given": "Nobusuke",
+  "reading": [
+   "ホリベ",
+   "ノブスケ"
+  ]
+ },
+ {
+  "row": "n006",
+  "surname": "Dezaki",
+  "given": "Shigeaki",
+  "reading": [
+   "デザキ",
+   "シゲアキ"
+  ]
+ },
+ {
+  "row": "n007",
+  "surname": "Kuga",
+  "given": "Shunichi",
+  "reading": [
+   "クガ",
+   "シュンイチ"
+  ]
+ },
+ {
+  "row": "n008",
+  "surname": "Nagoya",
+  "given": "Umito",
+  "reading": [
+   "ナゴヤ",
+   "ウミト"
+  ]
+ },
+ {
+  "row": "n009",
+  "surname": "Sugenuma",
+  "given": "Takatsuka",
+  "reading": [
+   "スゲヌマ",
+   "タカツカ"
+  ]
+ },
+ {
+  "row": "n010",
+  "surname": "Tamai",
+  "given": "Katsuaki",
+  "reading": [
+   "タマイ",
+   "カツアキ"
+  ]
+ },
+ {
+  "row": "n011",
+  "surname": "Katsumura",
+  "given": "Kanji",
+  "reading": [
+   "カツムラ",
+   "カンジ"
+  ]
+ },
+ {
+  "row": "n012",
+  "surname": "Akiha",
+  "given": "Uichi",
+  "reading": [
+   "アキハ",
+   "ウイチ"
+  ]
+ },
+ {
+  "row": "n013",
+  "surname": "Tanino",
+  "given": "Akimasa",
+  "reading": [
+   "タニノ",
+   "アキマサ"
+  ]
+ },
+ {
+  "row": "n014",
+  "surname": "Tamano",
+  "given": "Akiyoshi",
+  "reading": [
+   "タマノ",
+   "アキヨシ"
+  ]
+ },
+ {
+  "row": "n015",
+  "surname": "Sumita",
+  "given": "Hideki",
+  "reading": [
+   "スミタ",
+   "ヒデキ"
+  ]
+ },
+ {
+  "row": "n016",
+  "surname": "Iwakuma",
+  "given": "Toshiaki",
+  "reading": [
+   "イワクマ",
+   "トシアキ"
+  ]
+ },
+ {
+  "row": "n017",
+  "surname": "Saiki",
+  "given": "Tomoo",
+  "reading": [
+   "サイキ",
+   "トモオ"
+  ]
+ },
+ {
+  "row": "n018",
+  "surname": "Kumabe",
+  "given": "Sojo",
+  "reading": [
+   "クマベ",
+   "ソウジョウ"
+  ]
+ },
+ {
+  "row": "n019",
+  "surname": "Marumo",
+  "given": "Ukichiro",
+  "reading": [
+   "マルモ",
+   "ウキチロウ"
+  ]
+ },
+ {
+  "row": "n020",
+  "surname": "Fukaura",
+  "given": "Shunsuke",
+  "reading": [
+   "フカウラ",
+   "シュンスケ"
+  ]
+ },
+ {
+  "row": "n021",
+  "surname": "Toyozawa",
+  "given": "Takamitsu",
+  "reading": [
+   "トヨザワ",
+   "タカミツ"
+  ]
+ },
+ {
+  "row": "n022",
+  "surname": "Honshio",
+  "given": "Shigehiro",
+  "reading": [
+   "ホンシオ",
+   "シゲヒロ"
+  ]
+ },
+ {
+  "row": "n023",
+  "surname": "Mizunoya",
+  "given": "Shintaro",
+  "reading": [
+   "ミズノヤ",
+   "シンタロウ"
+  ]
+ },
+ {
+  "row": "n024",
+  "surname": "Yahata",
+  "given": "Hideaki",
+  "reading": [
+   "ヤハタ",
+   "ヒデアキ"
+  ]
+ },
+ {
+  "row": "n025",
+  "surname": "Kimori",
+  "given": "Hirotaka",
+  "reading": [
+   "キモリ",
+   "ヒロタカ"
+  ]
+ },
+ {
+  "row": "n026",
+  "surname": "Aido",
+  "given": "Naoki",
+  "reading": [
+   "アイド",
+   "ナオキ"
+  ]
+ },
+ {
+  "row": "n027",
+  "surname": "Omizo",
+  "given": "Sakae",
+  "reading": [
+   "オオミゾ",
+   "サカエ"
+  ]
+ },
+ {
+  "row": "n028",
+  "surname": "Kawakatsu",
+  "given": "Tokifusa",
+  "reading": [
+   "カワカツ",
+   "トキフサ"
+  ]
+ },
+ {
+  "row": "n029",
+  "surname": "Terazawa",
+  "given": "Toshitsugu",
+  "reading": [
+   "テラザワ",
+   "トシツグ"
+  ]
+ },
+ {
+  "row": "n030",
+  "surname": "Igawa",
+  "given": "Tetsuhiro",
+  "reading": [
+   "イガワ",
+   "テツヒロ"
+  ]
+ },
+ {
+  "row": "n031",
+  "surname": "Akita",
+  "given": "Naokazu",
+  "reading": [
+   "アキタ",
+   "ナオカズ"
+  ]
+ },
+ {
+  "row": "n032",
+  "surname": "Akagawa",
+  "given": "Koichi",
+  "reading": [
+   "アカガワ",
+   "コウイチ"
+  ]
+ },
+ {
+  "row": "n033",
+  "surname": "Tsukushi",
+  "given": "Masaaki",
+  "reading": [
+   "ツクシ",
+   "マサアキ"
+  ]
+ },
+ {
+  "row": "n034",
+  "surname": "Nukui",
+  "given": "Taichi",
+  "reading": [
+   "ヌクイ",
+   "タイチ"
+  ]
+ },
+ {
+  "row": "n035",
+  "surname": "Fuji",
+  "given": "Shojiro",
+  "reading": [
+   "フジ",
+   "ショウジロウ"
+  ]
+ },
+ {
+  "row": "n036",
+  "surname": "Nohara",
+  "given": "Nobuyoshi",
+  "reading": [
+   "ノハラ",
+   "ノブヨシ"
+  ]
+ },
+ {
+  "row": "n037",
+  "surname": "Nagatoro",
+  "given": "Hidenobu",
+  "reading": [
+   "ナガトロ",
+   "ヒデノブ"
+  ]
+ },
+ {
+  "row": "n038",
+  "surname": "Aribara",
+  "given": "Orisaku",
+  "reading": [
+   "アリバラ",
+   "オリサク"
+  ]
+ },
+ {
+  "row": "n039",
+  "surname": "Hirokami",
+  "given": "Arimichi",
+  "reading": [
+   "ヒロカミ",
+   "アリミチ"
+  ]
+ },
+ {
+  "row": "n040",
+  "surname": "Araoka",
+  "given": "Naohiro",
+  "reading": [
+   "アラオカ",
+   "ナオヒロ"
+  ]
+ },
+ {
+  "row": "n041",
+  "surname": "Suhara",
+  "given": "Akiteru",
+  "reading": [
+   "スハラ",
+   "アキテル"
+  ]
+ },
+ {
+  "row": "n042",
+  "surname": "Mayama",
+  "given": "Nobuaki",
+  "reading": [
+   "マヤマ",
+   "ノブアキ"
+  ]
+ },
+ {
+  "row": "n043",
+  "surname": "Katsuzawa",
+  "given": "Hikojiro",
+  "reading": [
+   "カツザワ",
+   "ヒコジロウ"
+  ]
+ },
+ {
+  "row": "n044",
+  "surname": "Uchikoshi",
+  "given": "Eiichiro",
+  "reading": [
+   "ウチコシ",
+   "エイイチロウ"
+  ]
+ },
+ {
+  "row": "n045",
+  "surname": "Karasumaru",
+  "given": "Shunsaku",
+  "reading": [
+   "カラスマル",
+   "シュンサク"
+  ]
+ },
+ {
+  "row": "n046",
+  "surname": "Kita",
+  "given": "Junji",
+  "reading": [
+   "キタ",
+   "ジュンジ"
+  ]
+ },
+ {
+  "row": "n047",
+  "surname": "Aiki",
+  "given": "Tomoyoshi",
+  "reading": [
+   "アイキ",
+   "トモヨシ"
+  ]
+ },
+ {
+  "row": "n048",
+  "surname": "Takashina",
+  "given": "Nobuo",
+  "reading": [
+   "タカシナ",
+   "ノブオ"
+  ]
+ },
+ {
+  "row": "n049",
+  "surname": "Kasai",
+  "given": "Ushizo",
+  "reading": [
+   "カサイ",
+   "ウシゾウ"
+  ]
+ },
+ {
+  "row": "n050",
+  "surname": "Iyo",
+  "given": "Mikako",
+  "reading": [
+   "イヨ",
+   "ミカコ"
+  ]
+ },
+ {
+  "row": "n051",
+  "surname": "Akafuji",
+  "given": "Toyo",
+  "reading": [
+   "アカフジ",
+   "トヨ"
+  ]
+ },
+ {
+  "row": "n052",
+  "surname": "Arajima",
+  "given": "Akiyo",
+  "reading": [
+   "アラジマ",
+   "アキヨ"
+  ]
+ },
+ {
+  "row": "n053",
+  "surname": "Terahara",
+  "given": "Kie",
+  "reading": [
+   "テラハラ",
+   "キエ"
+  ]
+ },
+ {
+  "row": "n054",
+  "surname": "Ajigata",
+  "given": "Sayoko",
+  "reading": [
+   "アジガタ",
+   "サヨコ"
+  ]
+ },
+ {
+  "row": "n055",
+  "surname": "Tamaki",
+  "given": "Hiroe",
+  "reading": [
+   "タマキ",
+   "ヒロエ"
+  ]
+ },
+ {
+  "row": "n056",
+  "surname": "Sakamoto",
+  "given": "Makiko",
+  "reading": [
+   "サカモト",
+   "マキコ"
+  ]
+ },
+ {
+  "row": "n057",
+  "surname": "Sawabe",
+  "given": "Naeko",
+  "reading": [
+   "サワベ",
+   "ナエコ"
+  ]
+ },
+ {
+  "row": "n058",
+  "surname": "Ishigaki",
+  "given": "Umiko",
+  "reading": [
+   "イシガキ",
+   "ウミコ"
+  ]
+ },
+ {
+  "row": "n059",
+  "surname": "Inokawa",
+  "given": "Mieko",
+  "reading": [
+   "イノカワ",
+   "ミエコ"
+  ]
+ },
+ {
+  "row": "n060",
+  "surname": "Akajiro",
+  "given": "Ayami",
+  "reading": [
+   "アカジロ",
+   "アヤミ"
+  ]
+ },
+ {
+  "row": "n061",
+  "surname": "Masaki",
+  "given": "Kagura",
+  "reading": [
+   "マサキ",
+   "カグラ"
+  ]
+ },
+ {
+  "row": "n062",
+  "surname": "Odai",
+  "given": "Utae",
+  "reading": [
+   "オダイ",
+   "ウタエ"
+  ]
+ },
+ {
+  "row": "n063",
+  "surname": "Tomiya",
+  "given": "Hanayo",
+  "reading": [
+   "トミヤ",
+   "ハナヨ"
+  ]
+ },
+ {
+  "row": "n064",
+  "surname": "Kawakita",
+  "given": "Airi",
+  "reading": [
+   "カワキタ",
+   "アイリ"
+  ]
+ },
+ {
+  "row": "n065",
+  "surname": "Adachi",
+  "given": "Emi",
+  "reading": [
+   "アダチ",
+   "エミ"
+  ]
+ },
+ {
+  "row": "n066",
+  "surname": "Ishiro",
+  "given": "Yasuko",
+  "reading": [
+   "イシロ",
+   "ヤスコ"
+  ]
+ },
+ {
+  "row": "n067",
+  "surname": "Yamasaki",
+  "given": "Ikumi",
+  "reading": [
+   "ヤマサキ",
+   "イクミ"
+  ]
+ },
+ {
+  "row": "n068",
+  "surname": "Maruta",
+  "given": "Chisa",
+  "reading": [
+   "マルタ",
+   "チサ"
+  ]
+ },
+ {
+  "row": "n069",
+  "surname": "Tago",
+  "given": "Umie",
+  "reading": [
+   "タゴウ",
+   "ウミエ"
+  ]
+ },
+ {
+  "row": "n070",
+  "surname": "Yabunouchi",
+  "given": "Toyomi",
+  "reading": [
+   "ヤブノウチ",
+   "トヨミ"
+  ]
+ },
+ {
+  "row": "n071",
+  "surname": "Kamekura",
+  "given": "Komae",
+  "reading": [
+   "カメクラ",
+   "コマエ"
+  ]
+ },
+ {
+  "row": "n072",
+  "surname": "Hamaura",
+  "given": "Motoe",
+  "reading": [
+   "ハマウラ",
+   "モトエ"
+  ]
+ },
+ {
+  "row": "n073",
+  "surname": "Akaiwa",
+  "given": "Aru",
+  "reading": [
+   "アカイワ",
+   "アル"
+  ]
+ },
+ {
+  "row": "n074",
+  "surname": "Aizaki",
+  "given": "Emika",
+  "reading": [
+   "アイザキ",
+   "エミカ"
+  ]
+ },
+ {
+  "row": "n075",
+  "surname": "Ishiihara",
+  "given": "Reina",
+  "reading": [
+   "イシイハラ",
+   "レイナ"
+  ]
+ },
+ {
+  "row": "n076",
+  "surname": "Masano",
+  "given": "Mitsuyo",
+  "reading": [
+   "マサノ",
+   "ミツヨ"
+  ]
+ },
+ {
+  "row": "n077",
+  "surname": "Inagi",
+  "given": "Nozomi",
+  "reading": [
+   "イナギ",
+   "ノゾミ"
+  ]
+ },
+ {
+  "row": "n078",
+  "surname": "Asamori",
+  "given": "Tamiko",
+  "reading": [
+   "アサモリ",
+   "タミコ"
+  ]
+ },
+ {
+  "row": "n079",
+  "surname": "Okagawa",
+  "given": "Miyuki",
+  "reading": [
+   "オカガワ",
+   "ミユキ"
+  ]
+ },
+ {
+  "row": "n080",
+  "surname": "Inashiro",
+  "given": "Minatsuki",
+  "reading": [
+   "イナシロ",
+   "ミナツキ"
+  ]
+ },
+ {
+  "row": "n081",
+  "surname": "Kurisawa",
+  "given": "Mitsuki",
+  "reading": [
+   "クリサワ",
+   "ミツキ"
+  ]
+ },
+ {
+  "row": "n082",
+  "surname": "Ashibe",
+  "given": "Ari",
+  "reading": [
+   "アシベ",
+   "アリ"
+  ]
+ },
+ {
+  "row": "n083",
+  "surname": "Kakuno",
+  "given": "Fumie",
+  "reading": [
+   "カクノ",
+   "フミエ"
+  ]
+ },
+ {
+  "row": "n084",
+  "surname": "Yamagoshi",
+  "given": "Anna",
+  "reading": [
+   "ヤマゴシ",
+   "アンナ"
+  ]
+ },
+ {
+  "row": "n085",
+  "surname": "Kaito",
+  "given": "Arisa",
+  "reading": [
+   "カイトウ",
+   "アリサ"
+  ]
+ },
+ {
+  "row": "n086",
+  "surname": "Tsuchimoto",
+  "given": "Hiroko",
+  "reading": [
+   "ツチモト",
+   "ヒロコ"
+  ]
+ },
+ {
+  "row": "n087",
+  "surname": "Kawajima",
+  "given": "Tsuboka",
+  "reading": [
+   "カワジマ",
+   "ツボカ"
+  ]
+ },
+ {
+  "row": "n088",
+  "surname": "Taiwa",
+  "given": "Mariko",
+  "reading": [
+   "タイワ",
+   "マリコ"
+  ]
+ },
+ {
+  "row": "n089",
+  "surname": "Hosoi",
+  "given": "Yoshie",
+  "reading": [
+   "ホソイ",
+   "ヨシエ"
+  ]
+ },
+ {
+  "row": "n090",
+  "surname": "Osuga",
+  "given": "Mina",
+  "reading": [
+   "オオスガ",
+   "ミナ"
+  ]
+ },
+ {
+  "row": "n091",
+  "surname": "Sakomizu",
+  "given": "Tetsuko",
+  "reading": [
+   "サコミズ",
+   "テツコ"
+  ]
+ },
+ {
+  "row": "n092",
+  "surname": "Enami",
+  "given": "Miyuki",
+  "reading": [
+   "エナミ",
+   "ミユキ"
+  ]
+ },
+ {
+  "row": "n093",
+  "surname": "Hoshina",
+  "given": "Yae",
+  "reading": [
+   "ホシナ",
+   "ヤエ"
+  ]
+ },
+ {
+  "row": "n094",
+  "surname": "Ichizawa",
+  "given": "Eiru",
+  "reading": [
+   "イチザワ",
+   "エイル"
+  ]
+ },
+ {
+  "row": "n095",
+  "surname": "Aoi",
+  "given": "Toyoko",
+  "reading": [
+   "アオイ",
+   "トヨコ"
+  ]
+ },
+ {
+  "row": "n096",
+  "surname": "Kiyooka",
+  "given": "Natsu",
+  "reading": [
+   "キヨオカ",
+   "ナツ"
+  ]
+ },
+ {
+  "row": "n097",
+  "surname": "Sobajima",
+  "given": "Misuzu",
+  "reading": [
+   "ソバジマ",
+   "ミスズ"
+  ]
+ },
+ {
+  "row": "n098",
+  "surname": "Anpuku",
+  "given": "Eriko",
+  "reading": [
+   "アンプク",
+   "エリコ"
+  ]
+ },
+ {
+  "row": "n099",
+  "surname": "Itoya",
+  "given": "Eiko",
+  "reading": [
+   "イトヤ",
+   "エイコ"
+  ]
+ }
+]

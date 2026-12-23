@@ -1,0 +1,168 @@
+{
+ "version": "0.1.6",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate x, y, width, height in capture pixels.",
+ "modes": {
+  "boot": "Cold boot",
+  "storyTest": "0.1.6 title state with story menu field 2, then controller input",
+  "proof": "Rows placed in 0.1.4 narration, with sample substitutions. No mission logic."
+ },
+ "areas": {
+  "title": {
+   "choices": [48, 68, 192, 78],
+   "japaneseLogo": [162, 283, 246, 29]
+  },
+  "transfer": {
+   "question": [48, 354, 353, 65],
+   "choices": [448, 354, 114, 65]
+  },
+  "stories": {
+   "choices": [48, 68, 356, 121],
+   "description": [47, 354, 546, 66]
+  },
+  "cast": {
+   "names": [172, 85, 252, 209],
+   "bio": [47, 326, 546, 91]
+  },
+  "confirm": {
+   "summary": [48, 68, 462, 109],
+   "question": [48, 354, 515, 66]
+  },
+  "date": {
+   "date": [99, 216, 334, 48]
+  },
+  "prologue": {
+   "text": [47, 154, 546, 145]
+  },
+  "proof": {
+   "text": [47, 326, 546, 91]
+  }
+ },
+ "screens": [
+  {
+   "id": "title",
+   "file": "20261215_214549_646720_v016_title.png",
+   "mode": "boot",
+   "layout": "title"
+  },
+  {
+   "id": "transfer",
+   "file": "20261215_214735_970536_v016_transfer.png",
+   "mode": "storyTest",
+   "layout": "transfer"
+  },
+  {
+   "id": "stories",
+   "file": "20261215_214744_129729_v016_stories.png",
+   "mode": "storyTest",
+   "layout": "stories"
+  },
+  {
+   "id": "romcom",
+   "file": "20261215_214752_343644_v016_romcom.png",
+   "mode": "storyTest",
+   "layout": "stories"
+  },
+  {
+   "id": "war_record",
+   "file": "20261215_214756_338851_v016_war_record.png",
+   "mode": "storyTest",
+   "layout": "stories"
+  },
+  {
+   "id": "romcom_cast",
+   "file": "20261215_214801_329388_v016_romcom_cast.png",
+   "mode": "storyTest",
+   "layout": "cast"
+  },
+  {
+   "id": "cast_two",
+   "file": "20261215_214810_457365_v016_cast_two.png",
+   "mode": "storyTest",
+   "layout": "cast"
+  },
+  {
+   "id": "confirm",
+   "file": "20261215_214818_869307_v016_confirm.png",
+   "mode": "storyTest",
+   "layout": "confirm"
+  },
+  {
+   "id": "romcom_opening",
+   "file": "20261215_214843_068578_v016_romcom_opening.png",
+   "mode": "storyTest",
+   "layout": "date"
+  },
+  {
+   "id": "romcom_prologue_full",
+   "file": "20261215_214858_721225_v016_romcom_prologue_full.png",
+   "mode": "storyTest",
+   "layout": "prologue"
+  },
+  {
+   "id": "romcom_walk",
+   "file": "20261215_214906_946371_v016_romcom_walk.png",
+   "mode": "storyTest",
+   "layout": "prologue"
+  },
+  {
+   "id": "kurano_proof_11102_001a1f",
+   "file": "20261215_214928_334281_v016_kurano_proof_11102_001a1f_ea100a07_2fbd60027c.png",
+   "mode": "proof",
+   "layout": "proof",
+   "rows": [
+    "11102:001a1f",
+    "11102:001a38"
+   ],
+   "samples": {
+    "%001A": "A Genju to Defeat",
+    "%001B": "Higashihara"
+   }
+  },
+  {
+   "id": "kurano_proof_11104_000233",
+   "file": "20261215_214938_647141_v016_kurano_proof_11104_000233_ea100a07_f6d2e452ef.png",
+   "mode": "proof",
+   "layout": "proof",
+   "rows": [
+    "11104:000233",
+    "11104:00024e",
+    "11104:000260"
+   ],
+   "samples": {
+    "%001B": "Higashihara",
+    "%001T": "120"
+   },
+   "valueX": [
+    161,
+    149,
+    146
+   ]
+  },
+  {
+   "id": "kurano_proof_11108_00134c",
+   "file": "20261215_214949_200081_v016_kurano_proof_11108_00134c_ea100a07_5ad56789fb.png",
+   "mode": "proof",
+   "layout": "proof",
+   "rows": [
+    "11108:00134c",
+    "11108:00136f",
+    "11108:001390"
+   ]
+  },
+  {
+   "id": "kurano_proof_11123_00300e",
+   "file": "20261215_215000_488749_v016_kurano_proof_11123_00300e_ea100a07_fb6b1d3f10.png",
+   "mode": "proof",
+   "layout": "proof",
+   "rows": [
+    "11123:00300e",
+    "11123:003039",
+    "11123:00304e"
+   ]
+  }
+ ]
+}

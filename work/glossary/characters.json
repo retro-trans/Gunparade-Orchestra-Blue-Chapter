@@ -1,0 +1,1798 @@
+[
+ {
+  "id": 0,
+  "jp": "石田　咲良",
+  "en": "Sara Ishida",
+  "gender": "female",
+  "profile": "A prodigy since childhood. Despite her vanity, she's a fine commander. She's been given command of a company on a trial basis.",
+  "address": {
+   "石田さん": "Ishida-san",
+   "石田": "Ishida",
+   "サラ": "Sara",
+   "さらちゃん": "Sara-chan",
+   "咲良": "Sara",
+   "さらちん": "Sara-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000459",
+   "CALLNAME.BIN column 0",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:000026"
+  ],
+  "game_age": 15,
+  "game_name": "石田　咲良",
+  "code_name": "sara"
+ },
+ {
+  "id": 1,
+  "jp": "横山　亜美",
+  "en": "Ami Yokoyama",
+  "gender": "female",
+  "profile": "This reliable but old-fashioned trailblazer loves to say, 'I'll knock you flat!' She knows love inside out unless it's aimed at her.",
+  "address": {
+   "亜美": "Ami",
+   "横山さん": "Yokoyama-san",
+   "横山": "Yokoyama",
+   "横山女史": "Ms. Yokoyama",
+   "アミ": "Ami",
+   "あみちゃん": "Ami-chan",
+   "あーみん": "Amin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0004ed",
+   "CALLNAME.BIN column 1",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:0007b3"
+  ],
+  "game_age": 16,
+  "game_name": "横山　亜美",
+  "code_name": "ami"
+ },
+ {
+  "id": 2,
+  "jp": "小島　航",
+  "en": "Ko Kojima",
+  "gender": "male",
+  "profile": "Raised by an eccentric older brother. He has an extreme sense of justice and shuts people out.",
+  "address": {
+   "小島": "Kojima",
+   "小島君": "Kojima-kun",
+   "小島さん": "Kojima-san",
+   "コウ": "Ko",
+   "弟": "little brother",
+   "こーちゃん": "Ko-chan",
+   "航": "Ko",
+   "こーちん": "Ko-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000581",
+   "CALLNAME.BIN column 2",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:000e7c"
+  ],
+  "game_age": 17,
+  "game_name": "小島　航",
+  "code_name": "kou"
+ },
+ {
+  "id": 3,
+  "jp": "村田　彩華",
+  "en": "Saika Murata",
+  "gender": "female",
+  "profile": "Once a promising child, now quite ordinary. The unit's eldest, always looking after everyone.",
+  "address": {
+   "村田さん": "Murata-san",
+   "村田": "Murata",
+   "彩華先輩": "Saika-senpai",
+   "サイカ": "Saika",
+   "さいちゃん": "Sai-chan",
+   "彩華": "Saika",
+   "さいかちん": "Saika-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0005e1",
+   "CALLNAME.BIN column 3",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:0015d2"
+  ],
+  "game_age": 21,
+  "game_name": "村田　彩華",
+  "code_name": "aya"
+ },
+ {
+  "id": 4,
+  "jp": "竹内　優斗",
+  "en": "Yuto Takeuchi",
+  "gender": "male",
+  "profile": "A gifted pilot with a reputation for being kindhearted and a little too easy to fool.",
+  "address": {
+   "竹内": "Takeuchi",
+   "竹内君": "Takeuchi-kun",
+   "竹内さん": "Takeuchi-san",
+   "ユウト": "Yuto",
+   "ゆうちゃん": "Yu-chan",
+   "優斗": "Yuto",
+   "ゆうちん": "Yu-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000644",
+   "CALLNAME.BIN column 4",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:001ca8"
+  ],
+  "game_age": 18,
+  "game_name": "竹内　優斗",
+  "code_name": "take"
+ },
+ {
+  "id": 5,
+  "jp": "谷口　竜馬",
+  "en": "Ryoma Taniguchi",
+  "gender": "male",
+  "profile": "He can be a real stickler for the rules. He's solidly built and quite good at judo.",
+  "address": {
+   "竜馬": "Ryoma",
+   "谷口さん": "Taniguchi-san",
+   "谷口君": "Taniguchi-kun",
+   "谷口": "Taniguchi",
+   "リョーマ": "Ryoma",
+   "りょーちゃん": "Ryo-chan",
+   "りょーちん": "Ryo-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0006a0",
+   "CALLNAME.BIN column 5",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:0023cc"
+  ],
+  "game_age": 17,
+  "game_name": "谷口　竜馬",
+  "code_name": "ryoma"
+ },
+ {
+  "id": 6,
+  "jp": "鈴木　真央",
+  "en": "Maho Suzuki",
+  "gender": "female",
+  "profile": "There's something uncanny about this girl. Her life is full of mysteries.",
+  "address": {
+   "鈴木": "Suzuki",
+   "鈴木さん": "Suzuki-san",
+   "マホ": "Maho",
+   "まほちゃん": "Maho-chan",
+   "真央": "Maho",
+   "まほちん": "Maho-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0006fe",
+   "CALLNAME.BIN column 6",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:002a88"
+  ],
+  "game_age": 15,
+  "game_name": "鈴木　真央",
+  "code_name": "maho"
+ },
+ {
+  "id": 7,
+  "jp": "佐藤　尚也",
+  "en": "Naoya Sato",
+  "gender": "male",
+  "profile": "He vowed to bear any hardship to protect Maho Suzuki. An ordinary life was never an option.",
+  "address": {
+   "佐藤": "Sato",
+   "佐藤君": "Sato-kun",
+   "佐藤さん": "Sato-san",
+   "ナオヤ": "Naoya",
+   "さとちゃん": "Sato-chan",
+   "尚也": "Naoya",
+   "さとさと": "Sato-Sato"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00074a",
+   "CALLNAME.BIN column 7",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:0031c0"
+  ],
+  "game_age": 13,
+  "game_name": "佐藤　尚也",
+  "code_name": "sato"
+ },
+ {
+  "id": 8,
+  "jp": "渡部　愛梨沙",
+  "en": "Arisa Watanabe",
+  "gender": "female",
+  "profile": "She's sweet on Naoya Sato. People think she's rough around the edges, maybe because she's done judo since childhood.",
+  "address": {
+   "渡部": "Watanabe",
+   "渡部さん": "Watanabe-san",
+   "アリサ": "Arisa",
+   "ありさちゃん": "Arisa-chan",
+   "愛梨沙": "Arisa",
+   "ありちん": "Ari-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0007b6",
+   "CALLNAME.BIN column 8",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:003839"
+  ],
+  "game_age": 13,
+  "game_name": "渡部　愛梨沙",
+  "code_name": "arisa"
+ },
+ {
+  "id": 9,
+  "jp": "野口　直也",
+  "en": "Michiya Noguchi",
+  "gender": "male",
+  "profile": "An ordinary guy who hardly stands out. He does have a habit of lying.",
+  "address": {
+   "野口": "Noguchi",
+   "野口さん": "Noguchi-san",
+   "野口君": "Noguchi-kun",
+   "ミチヤ": "Michiya",
+   "みっちゃん": "Micchan",
+   "直也": "Michiya",
+   "みーくん": "Mi-kun"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000833",
+   "CALLNAME.BIN column 9",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:003f3d"
+  ],
+  "game_age": 18,
+  "game_name": "野口　直也",
+  "code_name": "nogu"
+ },
+ {
+  "id": 10,
+  "jp": "山口　葉月",
+  "en": "Hazuki Yamaguchi",
+  "gender": "female",
+  "profile": "She takes very good care of others. She talks fast and forgets things easily.",
+  "address": {
+   "葉月": "Hazuki",
+   "葉月さん": "Hazuki-san",
+   "山口さん": "Yamaguchi-san",
+   "山口": "Yamaguchi",
+   "ハヅキ": "Hazuki",
+   "はーちゃん": "Ha-chan",
+   "はーちん": "Ha-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00088d",
+   "CALLNAME.BIN column 10",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:004678"
+  ],
+  "game_age": 16,
+  "game_name": "山口　葉月",
+  "code_name": "hazu"
+ },
+ {
+  "id": 11,
+  "jp": "岩崎　仲俊",
+  "en": "Nakatoshi Iwasaki",
+  "gender": "male",
+  "profile": "A born freeloader with a gift for writing. He turns out one fine piece of prose after another.",
+  "address": {
+   "岩崎": "Iwasaki",
+   "岩崎君": "Iwasaki-kun",
+   "俊君": "Toshi-kun",
+   "岩崎さん": "Iwasaki-san",
+   "ナカトシ": "Nakatoshi",
+   "なかちゃん": "Naka-chan",
+   "仲俊": "Nakatoshi",
+   "なっきー": "Nakki"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0008db",
+   "CALLNAME.BIN column 11",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:004d07"
+  ],
+  "game_age": 16,
+  "game_name": "岩崎　仲俊",
+  "code_name": "iwa"
+ },
+ {
+  "id": 12,
+  "jp": "工藤　百華",
+  "en": "Momoka Kudo",
+  "gender": "female",
+  "profile": "A beauty admired by many men. She has an alluring air of mystery.",
+  "address": {
+   "工藤": "Kudo",
+   "工藤さん": "Kudo-san",
+   "モモカ": "Momoka",
+   "ももちゃん": "Momo-chan",
+   "百華": "Momoka",
+   "ももちん": "Momo-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000929",
+   "CALLNAME.BIN column 12",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:005347"
+  ],
+  "game_age": 16,
+  "game_name": "工藤　百華",
+  "code_name": "momo"
+ },
+ {
+  "id": 13,
+  "jp": "菅原　乃恵留",
+  "en": "Noel Sugawara",
+  "gender": "female",
+  "profile": "A gifted student and athlete. She suffers from anemia.",
+  "address": {
+   "菅原": "Sugawara",
+   "菅原さん": "Sugawara-san",
+   "のえる姉さん": "Sis Noel",
+   "ノエル": "Noel",
+   "のえちゃん": "Noe-chan",
+   "乃恵留": "Noel",
+   "のえちん": "Noe-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000983",
+   "CALLNAME.BIN column 13",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:0059f0"
+  ],
+  "game_age": 15,
+  "game_name": "菅原　乃恵留",
+  "code_name": "noel"
+ },
+ {
+  "id": 14,
+  "jp": "吉田　遥",
+  "en": "Haruka Yoshida",
+  "gender": "female",
+  "profile": "She loves games but is terrified of boys. Her instincts are excellent.",
+  "address": {
+   "吉田": "Yoshida",
+   "吉田さん": "Yoshida-san",
+   "遥ちゃん": "Haruka-chan",
+   "ハル": "Haru",
+   "ハルカ": "Haruka",
+   "はるちゃん": "Haru-chan",
+   "遥": "Haruka",
+   "はるちん": "Haru-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0009c2",
+   "CALLNAME.BIN column 14",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:0060df"
+  ],
+  "game_age": 14,
+  "game_name": "吉田　遥",
+  "code_name": "haruka"
+ },
+ {
+  "id": 15,
+  "jp": "上田　虎雄",
+  "en": "Torao Ueda",
+  "gender": "male",
+  "profile": "A timid boy who hates conflict. He often talks to himself as if someone were answering.",
+  "address": {
+   "上田君": "Ueda-kun",
+   "上田": "Ueda",
+   "トラ": "Tora",
+   "トラオ": "Torao",
+   "トラちゃん": "Tora-chan",
+   "虎雄": "Torao",
+   "上田さん": "Ueda-san",
+   "トラトラ": "Tora-Tora"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000a08",
+   "CALLNAME.BIN column 15",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR000.DBX 11022:00687e"
+  ],
+  "game_age": 16,
+  "game_name": "上田　虎雄",
+  "code_name": "torao"
+ },
+ {
+  "id": 16,
+  "jp": "小島　空",
+  "en": "Sora Kojima",
+  "gender": "male",
+  "profile": "Ko's eccentric older brother and a teacher who went under military command with his students. Kindhearted, with a fondness for cute things.",
+  "address": {
+   "空先生": "Sora-sensei",
+   "兄さん": "big brother",
+   "小島先生": "Kojima-sensei",
+   "先生": "Sensei",
+   "ソラ": "Sora",
+   "そらせんせー": "Sora-sensei",
+   "空": "Sora",
+   "そらせんせ": "Sora-sensei"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000a62",
+   "CALLNAME.BIN column 16",
+   "https://www.b-ch.com/titles/438/",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR000.DBX 11022:006fbf"
+  ],
+  "game_age": 24,
+  "game_name": "小島　空",
+  "code_name": "sora"
+ },
+ {
+  "id": 17,
+  "jp": "ペンギン",
+  "en": "Penguin",
+  "gender": "male",
+  "profile": "A hard-boiled traveler back from Paris. An unbribable former private detective from Yokohama with a knack for one-liners.",
+  "address": {
+   "ペンギン": "Penguin",
+   "ペンちゃん": "Pen-chan",
+   "ペン太郎": "Pentaro"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000a7e",
+   "CALLNAME.BIN column 17",
+   "https://www.b-ch.com/titles/438/",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR000.DBX 11022:007a63"
+  ],
+  "game_age": 3200,
+  "game_name": "ハードボイルドペンギン",
+  "code_name": "pen"
+ },
+ {
+  "id": 18,
+  "jp": "瀬戸口　隆之",
+  "en": "Takayuki Setoguchi",
+  "gender": "male",
+  "profile": "Transferred from the Kyushu front. He acts far too flippant for a hero.",
+  "address": {
+   "瀬戸口": "Setoguchi",
+   "瀬戸口君": "Setoguchi-kun",
+   "タカユキ": "Takayuki",
+   "たかちゃん": "Taka-chan",
+   "隆之": "Takayuki",
+   "たかちん": "Taka-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000a9a",
+   "CALLNAME.BIN column 18",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR000.DBX 11022:00844d"
+  ],
+  "game_age": 17,
+  "game_name": "瀬戸口　隆之",
+  "code_name": "seto"
+ },
+ {
+  "id": 19,
+  "jp": "壬生屋　未央",
+  "en": "Mio Mibuya",
+  "gender": "female",
+  "profile": "Transferred from the Kyushu front. A skilled martial artist and a bit of a neat freak.",
+  "address": {
+   "壬生屋": "Mibuya",
+   "壬生屋さん": "Mibuya-san",
+   "ミオ": "Mio",
+   "みおちゃん": "Mio-chan",
+   "未央": "Mio",
+   "みおちん": "Mio-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000afd",
+   "CALLNAME.BIN column 19",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR000.DBX 11022:008bf8"
+  ],
+  "game_age": 16,
+  "game_name": "壬生屋　未央",
+  "code_name": "mibuya"
+ },
+ {
+  "id": 20,
+  "jp": "東原　希望",
+  "en": "Nozomi Higashihara",
+  "gender": "female",
+  "profile": "Transferred from the Kyushu front. Small and frail, but exceptional at synchronizing.",
+  "address": {
+   "東原": "Higashihara",
+   "東原さん": "Higashihara-san",
+   "希望": "Nozomi",
+   "ノゾミ": "Nozomi",
+   "希望ちゃん": "Nozomi-chan",
+   "のぞみちん": "Nozomi-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000b64",
+   "CALLNAME.BIN column 20",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "https://nazomoe.pun.jp/mw/index.php?title=東原ののみ",
+   "CHR000.DBX 11022:00936e"
+  ],
+  "nickname": "Nonomi",
+  "game_age": 10,
+  "game_name": "東原　希望",
+  "code_name": "nozomi"
+ },
+ {
+  "id": 21,
+  "jp": "青の厚志",
+  "en": "Atsushi the Blue",
+  "gender": "male",
+  "profile": "Transferred from the Kyushu front. He played a key role in the victory there.",
+  "address": {
+   "青": "Blue",
+   "大将": "Boss",
+   "あっちゃん": "Acchan",
+   "青さん": "Blue-san",
+   "厚志": "Atsushi",
+   "青君": "Blue-kun",
+   "青ちん": "Blue-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000bc4",
+   "CALLNAME.BIN column 21",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR000.DBX 11022:009bed"
+  ],
+  "game_age": 15,
+  "game_name": "青の厚志",
+  "code_name": "atusi"
+ },
+ {
+  "id": 22,
+  "jp": "源　健司",
+  "en": "Kenji Gen",
+  "gender": "male",
+  "profile": "The baddest delinquent of his generation. Tough, purehearted and loyal to the bone. A real man's man. You want a fight? Bring it!",
+  "address": {
+   "源": "Gen",
+   "源君": "Gen-kun",
+   "ケンジ": "Kenji",
+   "げんちゃん": "Gen-chan",
+   "ゲン": "Gen",
+   "おまえ": "you",
+   "健司くん": "Kenji-kun",
+   "ゲンさん": "Gen-san",
+   "健司さん": "Kenji-san",
+   "源さん": "Gen-san",
+   "けんじちん": "Kenji-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000c79",
+   "CALLNAME.BIN column 22",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:000026"
+  ],
+  "game_age": 17,
+  "game_name": "源　健司",
+  "code_name": "gen"
+ },
+ {
+  "id": 23,
+  "jp": "金城　美姫",
+  "en": "Miki Kinjo",
+  "gender": "female",
+  "profile": "She idolizes her grandfather, a brave soldier. Her stunning legs and seductive footwork bring down enemies and admirers alike.",
+  "address": {
+   "金城": "Kinjo",
+   "金城さん": "Kinjo-san",
+   "ミキ": "Miki",
+   "みきちゃん": "Miki-chan",
+   "ミキさん": "Miki-san",
+   "金城の姉御": "Big Sis Kinjo",
+   "美姫": "Miki",
+   "みきちん": "Miki-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000cf3",
+   "CALLNAME.BIN column 23",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:00098f"
+  ],
+  "game_age": 16,
+  "game_name": "金城　美姫",
+  "code_name": "miki"
+ },
+ {
+  "id": 24,
+  "jp": "竜造寺　紫苑",
+  "en": "Shion Ryuzoji",
+  "gender": "male",
+  "profile": "A politician's son and heir. Kindhearted and deeply fair, he hates the special treatment he gets.",
+  "address": {
+   "竜造寺": "Ryuzoji",
+   "竜造寺君": "Ryuzoji-kun",
+   "シオン": "Shion",
+   "しおんちゃん": "Shion-chan",
+   "紫苑": "Shion",
+   "紫苑さん": "Shion-san",
+   "竜造寺くん": "Ryuzoji-kun",
+   "竜造寺さん": "Ryuzoji-san",
+   "しおんちん": "Shion-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000d6d",
+   "CALLNAME.BIN column 24",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:0012f0"
+  ],
+  "game_age": 17,
+  "game_name": "竜造寺　紫苑",
+  "code_name": "sion"
+ },
+ {
+  "id": 25,
+  "jp": "スキピオ",
+  "en": "Scipio",
+  "gender": "male",
+  "profile": "A proud cat with regal manners and a softer side. He takes an interest in insects and feeds a puppy.",
+  "address": {
+   "スキピオ": "Scipio",
+   "スキピオちゃん": "Scipio-chan",
+   "スキピオ猫": "Scipio the Cat"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0013c1",
+   "CALLNAME.BIN column 25",
+   "https://w.atwiki.jp/gpo_green/pages/43.html",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR001.DBX 11023:001ca3"
+  ],
+  "game_age": 1500,
+  "game_name": "スキピオ・ヌマ・ブフリコラ",
+  "code_name": "neko"
+ },
+ {
+  "id": 26,
+  "jp": "柱　空歌",
+  "en": "Kuka Hashira",
+  "gender": "female",
+  "profile": "A sheltered young lady of means. She tries hard to be a soldier, but knows so little of the world that people call her ditzy.",
+  "address": {
+   "柱": "Hashira",
+   "柱さん": "Hashira-san",
+   "クウカ": "Kuka",
+   "くうかちゃん": "Kuka-chan",
+   "空歌": "Kuka",
+   "くうかちん": "Kuka-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000de2",
+   "CALLNAME.BIN column 26",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:002720"
+  ],
+  "game_age": 16,
+  "game_name": "柱　空歌",
+  "code_name": "hasira"
+ },
+ {
+  "id": 27,
+  "jp": "深澤　正俊",
+  "en": "Masatoshi Fukazawa",
+  "gender": "male",
+  "profile": "A boy who lives entirely inside his head. One hundred percent pure, uncut geek. He's also a superb mechanic.",
+  "address": {
+   "深澤": "Fukazawa",
+   "深澤君": "Fukazawa-kun",
+   "マサトシ": "Masatoshi",
+   "まさちゃん": "Masa-chan",
+   "深澤くん": "Fukazawa-kun",
+   "正俊": "Masatoshi",
+   "まーちん": "Ma-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000e58",
+   "CALLNAME.BIN column 27",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:003168"
+  ],
+  "game_age": 15,
+  "game_name": "深澤　正俊",
+  "code_name": "fuka"
+ },
+ {
+  "id": 28,
+  "jp": "國分　政昭",
+  "en": "Masaaki Kokubu",
+  "gender": "male",
+  "profile": "A shrewd, easygoing guy who worries he acts a little too much like an old man. A master of shogi and Go... or so they say.",
+  "address": {
+   "國分": "Kokubu",
+   "國分さん": "Kokubu-san",
+   "マサアキ": "Masaaki",
+   "こくちゃん": "Koku-chan",
+   "國分名人": "Master Kokubu",
+   "國ちゃん": "Kuni-chan",
+   "政昭": "Masaaki",
+   "國分君": "Kokubu-kun",
+   "こくちん": "Koku-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000ede",
+   "CALLNAME.BIN column 28",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:003a81"
+  ],
+  "game_age": 18,
+  "game_name": "國分　政昭",
+  "code_name": "koku"
+ },
+ {
+  "id": 29,
+  "jp": "先内　剣",
+  "en": "Ken Sakunai",
+  "gender": "male",
+  "profile": "Such a fine soldier you'd never guess he's blind. He's oddly mature for his age, with little of the exuberance of youth.",
+  "address": {
+   "先内": "Sakunai",
+   "先内君": "Sakunai-kun",
+   "ケン": "Ken",
+   "けんちゃん": "Ken-chan",
+   "先内さん": "Sakunai-san",
+   "剣さん": "Ken-san",
+   "剣": "Ken",
+   "けんちん": "Ken-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000f66",
+   "CALLNAME.BIN column 29",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:004365"
+  ],
+  "game_age": 16,
+  "game_name": "先内　剣",
+  "code_name": "ken"
+ },
+ {
+  "id": 30,
+  "jp": "荒木　雪子",
+  "en": "Yukiko Araki",
+  "gender": "female",
+  "profile": "A quiet girl so timid she puts herself down. She finds purpose in life by taking devoted care of others.",
+  "address": {
+   "荒木": "Araki",
+   "荒木さん": "Araki-san",
+   "ユキコ": "Yukiko",
+   "ゆっこちゃん": "Yukko-chan",
+   "雪子": "Yukiko",
+   "雪子タン": "Yukiko-tan",
+   "ゆっこちん": "Yukko-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:000fe0",
+   "CALLNAME.BIN column 30",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:004c6d"
+  ],
+  "game_age": 16,
+  "game_name": "荒木　雪子",
+  "code_name": "araki"
+ },
+ {
+  "id": 31,
+  "jp": "斎藤　奈津子",
+  "en": "Natsuko Saito",
+  "gender": "female",
+  "profile": "The platoon's walking disaster zone. Bright and bubbly, she makes one potentially lethal, megaton blunder after another.",
+  "address": {
+   "斎藤": "Saito",
+   "斎藤さん": "Saito-san",
+   "ナツコ": "Natsuko",
+   "なっこちゃん": "Nakko-chan",
+   "奈津子さん": "Natsuko-san",
+   "奈津子": "Natsuko",
+   "なっちん": "Nacchin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001066",
+   "CALLNAME.BIN column 31",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:00561d"
+  ],
+  "game_age": 17,
+  "game_name": "斎藤　奈津子",
+  "code_name": "natu"
+ },
+ {
+  "id": 32,
+  "jp": "芝村　英吏",
+  "en": "Eiri Shibamura",
+  "gender": "male",
+  "profile": "The platoon's finest strategist. He tries to be the very model of a Shibamura.",
+  "address": {
+   "英吏": "Eiri",
+   "英吏さん": "Eiri-san",
+   "エイリ": "Eiri",
+   "えいりちゃん": "Eiri-chan",
+   "英吏くん": "Eiri-kun",
+   "芝村": "Shibamura",
+   "英吏君": "Eiri-kun",
+   "えいりちん": "Eiri-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0010db",
+   "CALLNAME.BIN column 32",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:005f77"
+  ],
+  "game_age": 15,
+  "game_name": "芝村　英吏",
+  "code_name": "eiri"
+ },
+ {
+  "id": 33,
+  "jp": "紅・エステル・ヴァラ",
+  "en": "Huang Estelle Vara",
+  "gender": "female",
+  "profile": "A girl from the mainland. Her limited Japanese makes it difficult for her to get her thoughts across.",
+  "address": {
+   "紅": "Huang",
+   "紅さん": "Huang-san",
+   "ホアン": "Huang",
+   "ほあんちゃん": "Huang-chan",
+   "ほあんちん": "Huang-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001139",
+   "CALLNAME.BIN column 33",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:006953"
+  ],
+  "game_age": 16,
+  "game_name": "紅・エステル・ヴァラ",
+  "code_name": "hoan"
+ },
+ {
+  "id": 34,
+  "jp": "牧原　倖",
+  "en": "Yuki Makihara",
+  "gender": "male",
+  "profile": "A boy from the lab who lives in a fairy tale. He was once a child genius with a brilliant future ahead of him.",
+  "address": {
+   "倖": "Yuki",
+   "倖君": "Yuki-kun",
+   "ユキ": "Yuki",
+   "ゆきちゃん": "Yuki-chan",
+   "ユキきゅん": "Yuki-kyun",
+   "牧原倖": "Yuki Makihara",
+   "牧原兄": "older Makihara",
+   "ユキさん": "Yuki-san",
+   "ゆきちん": "Yuki-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0011b0",
+   "CALLNAME.BIN column 34",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:007281"
+  ],
+  "game_age": 15,
+  "game_name": "牧原　倖",
+  "code_name": "yuki"
+ },
+ {
+  "id": 35,
+  "jp": "牧原　輝春",
+  "en": "Hikaru Makihara",
+  "gender": "female",
+  "profile": "Yuki Makihara's younger twin sister. It pains her to see how much he's changed, but she bravely does her best to protect him.",
+  "address": {
+   "輝春": "Hikaru",
+   "輝春さん": "Hikaru-san",
+   "ヒカル": "Hikaru",
+   "ひかるちゃん": "Hikaru-chan",
+   "ひかるさん": "Hikaru-san",
+   "牧原妹": "younger Makihara",
+   "牧原輝春": "Hikaru Makihara",
+   "輝春ちゃん": "Hikaru-chan",
+   "ひかるちん": "Hikaru-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00122c",
+   "CALLNAME.BIN column 35",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:007c3f"
+  ],
+  "game_age": 15,
+  "game_name": "牧原　輝春",
+  "code_name": "hikaru"
+ },
+ {
+  "id": 36,
+  "jp": "結城　火焔",
+  "en": "Kaen Yuki",
+  "gender": "female",
+  "profile": "Her burning sense of justice just went BOOM! Friendship fires her up! Evil's going down!",
+  "address": {
+   "結城": "Yuki",
+   "結城さん": "Yuki-san",
+   "カエン": "Kaen",
+   "かえんちゃん": "Kaen-chan",
+   "結城火焔": "Kaen Yuki",
+   "火焔": "Kaen",
+   "かえんちん": "Kaen-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0012aa",
+   "CALLNAME.BIN column 36",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:0085a4"
+  ],
+  "game_age": 15,
+  "game_name": "結城　火焔",
+  "code_name": "kaen"
+ },
+ {
+  "id": 37,
+  "jp": "神海　那美",
+  "en": "Nami Komi",
+  "gender": "female",
+  "profile": "A cute medic in glasses. She cares for everyone and reaches out to anyone who's hurt.",
+  "address": {
+   "神海": "Komi",
+   "神海さん": "Komi-san",
+   "ナミ": "Nami",
+   "なみちゃん": "Nami-chan",
+   "那美": "Nami",
+   "なみちん": "Nami-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00132c",
+   "CALLNAME.BIN column 37",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "CHR001.DBX 11023:008ed7"
+  ],
+  "game_age": 17,
+  "game_name": "神海　那美",
+  "code_name": "nami"
+ },
+ {
+  "id": 38,
+  "jp": "伯爵",
+  "en": "Count",
+  "gender": "female",
+  "profile": "The unit's stern, aloof sponsor. A countess known in the game by the title Count.",
+  "address": {
+   "伯爵": "Count",
+   "はくしゃく": "Count",
+   "透子様": "Toko-sama"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00138c",
+   "CALLNAME.BIN column 38",
+   "https://www.b-ch.com/titles/438/",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR001.DBX 11023:0097dd"
+  ],
+  "game_age": 28,
+  "game_name": "伯爵",
+  "code_name": "haku"
+ },
+ {
+  "id": 39,
+  "jp": "風間　東二",
+  "en": "Toji Kazama",
+  "gender": "male",
+  "profile": "A veteran sergeant and instructor. Protective of his troops and respected by them. He has been looking for the right time to retire.",
+  "address": {
+   "風間": "Kazama",
+   "風間さん": "Kazama-san",
+   "トウジ": "Toji",
+   "おじいちゃん": "Grandpa",
+   "風間のじじぃ": "old fart Kazama",
+   "風間のじいさん": "Old Man Kazama",
+   "風間のおじいちゃん": "Grandpa Kazama"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0013a5",
+   "CALLNAME.BIN column 39",
+   "https://www.b-ch.com/titles/438/",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR001.DBX 11023:00a118"
+  ],
+  "game_age": 51,
+  "game_name": "風間　東二",
+  "code_name": "touji"
+ },
+ {
+  "id": 40,
+  "jp": "善行　忠孝",
+  "en": "Tadataka Zengyo",
+  "gender": "male",
+  "profile": "He looks like a nobody, but this brilliant commander once held the Kumamoto front together.",
+  "address": {
+   "善行": "Zengyo",
+   "善行さん": "Zengyo-san",
+   "タダタカ": "Tadataka",
+   "ただたかちゃん": "Tadataka-chan",
+   "善行君": "Zengyo-kun",
+   "ただちん": "Tada-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0013dd",
+   "CALLNAME.BIN column 40",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "https://w.atwiki.jp/sakaki-gunparade/pages/12.html",
+   "CHR001.DBX 11023:00a9f9"
+  ],
+  "game_age": 25,
+  "game_name": "善行　忠孝",
+  "code_name": "zen"
+ },
+ {
+  "id": 41,
+  "jp": "石津　萌",
+  "en": "Moe Ishizu",
+  "gender": "female",
+  "profile": "A medic who worked behind the scenes in Kumamoto. She looks gloomy at first, but she's actually very upbeat and easy to like.",
+  "address": {
+   "石津": "Ishizu",
+   "石津さん": "Ishizu-san",
+   "モエ": "Moe",
+   "もえちゃん": "Moe-chan",
+   "萌": "Moe",
+   "萌りん": "Moe-rin",
+   "もえちん": "Moe-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001442",
+   "CALLNAME.BIN column 41",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR001.DBX 11023:00b2ec"
+  ],
+  "game_age": 16,
+  "game_name": "石津　萌",
+  "code_name": "moe"
+ },
+ {
+  "id": 42,
+  "jp": "滝川　陽平",
+  "en": "Yohei Takigawa",
+  "gender": "male",
+  "profile": "A superb pilot who made his name as an ace in Kumamoto. Straightforward, carefree and just the right amount of silly.",
+  "address": {
+   "滝川": "Takigawa",
+   "滝川君": "Takigawa-kun",
+   "ヨウヘイ": "Yohei",
+   "よーへいちゃん": "Yohei-chan",
+   "滝川陽平": "Yohei Takigawa",
+   "陽平": "Yohei",
+   "滝川さん": "Takigawa-san",
+   "タッキー": "Takky",
+   "よーへいちん": "Yohei-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0014b8",
+   "CALLNAME.BIN column 42",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR001.DBX 11023:00bb79"
+  ],
+  "game_age": 15,
+  "game_name": "滝川　陽平",
+  "code_name": "taki"
+ },
+ {
+  "id": 43,
+  "jp": "芝村　舞",
+  "en": "Mai Shibamura",
+  "gender": "female",
+  "profile": "Priestess-queen of the digital realm. Princess to Atsushi the Blue and a super ace.",
+  "address": {
+   "芝村": "Shibamura",
+   "芝村さん": "Shibamura-san",
+   "マイ": "Mai",
+   "まいちゃん": "Mai-chan",
+   "舞": "Mai",
+   "芝村舞": "Mai Shibamura",
+   "舞ちゃん": "Mai-chan",
+   "舞さん": "Mai-san",
+   "まいちん": "Mai-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00152a",
+   "CALLNAME.BIN column 43",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR001.DBX 11023:00c458"
+  ],
+  "game_age": 15,
+  "game_name": "芝村　舞",
+  "code_name": "mai"
+ },
+ {
+  "id": 44,
+  "jp": "佐久間　誠司",
+  "en": "Seiji Sakuma",
+  "gender": "male",
+  "profile": "A pleasure seeker, liar and teller of tall tales. He has a foul mouth and no manners, but deep down he's honest, decent and pure of heart.",
+  "address": {
+   "佐久間": "Sakuma",
+   "佐久間君": "Sakuma-kun",
+   "セイジ": "Seiji",
+   "せいちゃん": "Sei-chan",
+   "誠司": "Seiji",
+   "バカザル": "stupid monkey",
+   "さるちん": "Saru-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001e83",
+   "CALLNAME.BIN column 44",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:000026"
+  ],
+  "game_age": 17,
+  "game_name": "佐久間　誠司",
+  "code_name": "seiji"
+ },
+ {
+  "id": 45,
+  "jp": "田島　順一",
+  "en": "Junichi Tajima",
+  "gender": "male",
+  "profile": "A mysterious boy with superhuman abilities that let him shine in battle. He's a bit of a show-off and a cynic.",
+  "address": {
+   "田島": "Tajima",
+   "田島君": "Tajima-kun",
+   "ジュンイチ": "Junichi",
+   "じゅんちゃん": "Jun-chan",
+   "順一": "Junichi",
+   "じゅんちん": "Jun-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001f0e",
+   "CALLNAME.BIN column 45",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:000823"
+  ],
+  "game_age": 17,
+  "game_name": "田島　順一",
+  "code_name": "taji"
+ },
+ {
+  "id": 46,
+  "jp": "蔵野　みずほ",
+  "en": "Mizuho Kurano",
+  "gender": "female",
+  "profile": "She loves astronomy. Her mind wanders the stars as she waits for her prince to arrive. She's a first-rate marksman.",
+  "address": {
+   "蔵野": "Kurano",
+   "蔵野さん": "Kurano-san",
+   "ミズホ": "Mizuho",
+   "みずほちゃん": "Mizuho-chan",
+   "みずほ": "Mizuho",
+   "みずほちん": "Mizuho-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001d84",
+   "CALLNAME.BIN column 46",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:0010ed"
+  ],
+  "game_age": 15,
+  "game_name": "蔵野　みずほ",
+  "code_name": "mizu"
+ },
+ {
+  "id": 47,
+  "jp": "武田　裕和",
+  "en": "Hirokazu Takeda",
+  "gender": "male",
+  "profile": "A soldier who lives for martial arts and cooking. A true warrior, he trains body and mind through discipline and restraint.",
+  "address": {
+   "武田": "Takeda",
+   "武田君": "Takeda-kun",
+   "ヒロカズ": "Hirokazu",
+   "ひろちゃん": "Hiro-chan",
+   "裕和": "Hirokazu",
+   "武田くん": "Takeda-kun",
+   "ひろちん": "Hiro-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002302",
+   "CALLNAME.BIN column 47",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:001967"
+  ],
+  "game_age": 16,
+  "game_name": "武田　裕和",
+  "code_name": "takeda"
+ },
+ {
+  "id": 48,
+  "jp": "辻野　友美",
+  "en": "Tomomi Tsujino",
+  "gender": "female",
+  "profile": "An athletic island girl who loves running. She races all over the island, determined to stay cheerful in these bleak days of war.",
+  "address": {
+   "辻野": "Tsujino",
+   "辻野さん": "Tsujino-san",
+   "トモミ": "Tomomi",
+   "ともちゃん": "Tomo-chan",
+   "友美": "Tomomi",
+   "ともちん": "Tomo-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001f86",
+   "CALLNAME.BIN column 48",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:00216a"
+  ],
+  "game_age": 14,
+  "game_name": "辻野　友美",
+  "code_name": "tomo"
+ },
+ {
+  "id": 49,
+  "jp": "鈴木　俊郎",
+  "en": "Toshiro Suzuki",
+  "gender": "male",
+  "profile": "A stout boy with apple-red cheeks. He hunts for fine food, lives for fine food and is prepared to die for fine food.",
+  "address": {
+   "鈴木": "Suzuki",
+   "鈴木君": "Suzuki-kun",
+   "トシロウ": "Toshiro",
+   "としちゃん": "Toshi-chan",
+   "俊郎": "Toshiro",
+   "としちん": "Toshi-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0025ec",
+   "CALLNAME.BIN column 49",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:002971"
+  ],
+  "game_age": 16,
+  "game_name": "鈴木　俊郎",
+  "code_name": "toshi"
+ },
+ {
+  "id": 50,
+  "jp": "松尾　健太郎",
+  "en": "Kentaro Matsuo",
+  "gender": "male",
+  "profile": "A lazy boy who dreams of being the world's strongest. He hates effort but firmly believes it'll all work out. A born optimist.",
+  "address": {
+   "松尾": "Matsuo",
+   "松尾君": "Matsuo-kun",
+   "ケンタロウ": "Kentaro",
+   "けんたろちゃん": "Kentaro-chan",
+   "健太郎": "Kentaro",
+   "松尾くん": "Matsuo-kun",
+   "けんたちん": "Kenta-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0023e6",
+   "CALLNAME.BIN column 50",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:003166"
+  ],
+  "game_age": 14,
+  "game_name": "松尾　健太郎",
+  "code_name": "matuo"
+ },
+ {
+  "id": 51,
+  "jp": "田上　由加里",
+  "en": "Yukari Tanoue",
+  "gender": "female",
+  "profile": "Serious, studious and hard to please. She sees her father in the telescope and pours her heart into making the observations a success.",
+  "address": {
+   "田上": "Tanoue",
+   "田上さん": "Tanoue-san",
+   "ユカリ": "Yukari",
+   "ゆかりちゃん": "Yukari-chan",
+   "由加里": "Yukari",
+   "ゆかりちん": "Yukari-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002215",
+   "CALLNAME.BIN column 51",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "https://www.b-ch.com/titles/438/",
+   "CHR002.DBX 11024:0039de"
+  ],
+  "game_age": 16,
+  "game_name": "田上　由加里",
+  "code_name": "yuka"
+ },
+ {
+  "id": 52,
+  "jp": "飛子室　アズサ",
+  "en": "Azusa Hikomuro",
+  "gender": "female",
+  "profile": "A lonely girl who's shut everyone out. She tries to drift through life as invisible as the air itself.",
+  "address": {
+   "飛子室": "Hikomuro",
+   "飛子室さん": "Hikomuro-san",
+   "アズサ": "Azusa",
+   "あずさちゃん": "Azusa-chan",
+   "アズサちゃん": "Azusa-chan",
+   "あずちん": "Azu-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00228c",
+   "CALLNAME.BIN column 52",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:00423d"
+  ],
+  "game_age": 16,
+  "game_name": "飛子室　アズサ",
+  "code_name": "azu"
+ },
+ {
+  "id": 53,
+  "jp": "小野　真義",
+  "en": "Masayoshi Ono",
+  "gender": "male",
+  "profile": "A cheerful crybaby nicknamed Maggie. He's at that age where he wants to seem grown up. He collects anything with frogs on it.",
+  "address": {
+   "小野": "Ono",
+   "小野君": "Ono-kun",
+   "マサヨシ": "Masayoshi",
+   "まーちゃん": "Ma-chan",
+   "真義": "Masayoshi",
+   "マギー": "Maggie",
+   "まさちん": "Masa-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0020aa",
+   "CALLNAME.BIN column 53",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:004a5e"
+  ],
+  "game_age": 14,
+  "game_name": "小野　真義",
+  "code_name": "ono"
+ },
+ {
+  "id": 54,
+  "jp": "古関　里美",
+  "en": "Satomi Kozeki",
+  "gender": "female",
+  "profile": "A giant of a girl with a girlish heart. She loves ribbons, ringlets and everyone in her platoon. She's Masayoshi Ono's self-appointed guardian.",
+  "address": {
+   "古関": "Kozeki",
+   "古関さん": "Kozeki-san",
+   "サトミ": "Satomi",
+   "さとみちゃん": "Satomi-chan",
+   "里美": "Satomi",
+   "里美ちゃん": "Satomi-chan",
+   "さとみちん": "Satomi-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002012",
+   "CALLNAME.BIN column 54",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:005189"
+  ],
+  "game_age": 17,
+  "game_name": "古関　里美",
+  "code_name": "koze"
+ },
+ {
+  "id": 55,
+  "jp": "石塚　弘",
+  "en": "Hiroshi Ishizuka",
+  "gender": "male",
+  "profile": "An honorable soldier from the navy. He questions the need for a stargazing unit, but works hard to do his duty all the same.",
+  "address": {
+   "石塚": "Ishizuka",
+   "石塚君": "Ishizuka-kun",
+   "ヒロシ": "Hiroshi",
+   "ひろしちゃん": "Hiroshi-chan",
+   "弘": "Hiroshi",
+   "石塚さん": "Ishizuka-san",
+   "ひろしちん": "Hiroshi-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:001e01",
+   "CALLNAME.BIN column 55",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:005999"
+  ],
+  "game_age": 16,
+  "game_name": "石塚　弘",
+  "code_name": "hiro"
+ },
+ {
+  "id": 56,
+  "jp": "山本　えりす",
+  "en": "Eris Yamamoto",
+  "gender": "female",
+  "profile": "A girl of American descent. Clingy, selfish and moody. In a word, a brat.",
+  "address": {
+   "山本": "Yamamoto",
+   "山本さん": "Yamamoto-san",
+   "エリス": "Eris",
+   "えりすちゃん": "Eris-chan",
+   "えりす": "Eris",
+   "えりすさん": "Eris-san",
+   "えりすちん": "Eris-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002371",
+   "CALLNAME.BIN column 56",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:006100"
+  ],
+  "game_age": 14,
+  "game_name": "山本　えりす",
+  "code_name": "erisu"
+ },
+ {
+  "id": 57,
+  "jp": "大塚　浩二",
+  "en": "Koji Otsuka",
+  "gender": "male",
+  "profile": "A man of few words who works in air traffic control. He's also an athlete who loves baseball with all his heart.",
+  "address": {
+   "大塚": "Otsuka",
+   "大塚君": "Otsuka-kun",
+   "コウジ": "Koji",
+   "こうじちゃん": "Koji-chan",
+   "浩二": "Koji",
+   "こうちん": "Ko-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002128",
+   "CALLNAME.BIN column 57",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:0067fe"
+  ],
+  "game_age": 17,
+  "game_name": "大塚　浩二",
+  "code_name": "kouji"
+ },
+ {
+  "id": 58,
+  "jp": "中山　千恵",
+  "en": "Chie Nakayama",
+  "gender": "female",
+  "profile": "Sweet-faced, freckled and always cheerful. Sometimes she seems to know more than she lets on.",
+  "address": {
+   "中山": "Nakayama",
+   "中山さん": "Nakayama-san",
+   "チエ": "Chie",
+   "ちえちゃん": "Chie-chan",
+   "千恵": "Chie",
+   "ちえちん": "Chie-chin",
+   "千恵ぞー": "Chiezo",
+   "ちえぞー": "Chiezo"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0024ff",
+   "CALLNAME.BIN column 58",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:006ff2",
+   "https://nazomoe.pun.jp/mw/index.php?title=中山千恵"
+  ],
+  "game_age": 15,
+  "game_name": "中山　千恵",
+  "code_name": "chie"
+ },
+ {
+  "id": 59,
+  "jp": "篠山　瀬利恵",
+  "en": "Serie Shinoyama",
+  "gender": "female",
+  "profile": "A stunning redhead with a keen interest in love. Maybe that's what comes of growing up with a good-for-nothing dad and a charming mom.",
+  "address": {
+   "篠山": "Shinoyama",
+   "篠山さん": "Shinoyama-san",
+   "セリエ": "Serie",
+   "せりえちゃん": "Serie-chan",
+   "瀬利恵": "Serie",
+   "せりえちん": "Serie-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00256f",
+   "CALLNAME.BIN column 59",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:00786f"
+  ],
+  "game_age": 16,
+  "game_name": "篠山　瀬利恵",
+  "code_name": "serie"
+ },
+ {
+  "id": 60,
+  "jp": "永野　英太郎",
+  "en": "Eitaro Nagano",
+  "gender": "male",
+  "profile": "'Regulations are everything.' Mr. By-the-Book won't budge an inch. He follows every rule to the point of absurdity.",
+  "address": {
+   "永野": "Nagano",
+   "永野君": "Nagano-kun",
+   "エイタロウ": "Eitaro",
+   "えーたろちゃん": "Eitaro-chan",
+   "英太郎": "Eitaro",
+   "えいたろちん": "Eitaro-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00218c",
+   "CALLNAME.BIN column 60",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:008089"
+  ],
+  "game_age": 17,
+  "game_name": "永野　英太郎",
+  "code_name": "naga"
+ },
+ {
+  "id": 61,
+  "jp": "嶋　丈晴",
+  "en": "Takeharu Shima",
+  "gender": "male",
+  "profile": "A saint and a god among mechanics, and a genius at designing weapons. Nobody can fathom his boundless curiosity or his odd way of speaking.",
+  "address": {
+   "嶋": "Shima",
+   "嶋君": "Shima-kun",
+   "タケハル": "Takeharu",
+   "しませんせー": "Shima-sensei",
+   "丈晴": "Takeharu",
+   "嶋先生": "Shima-sensei",
+   "嶋ちゃん": "Shima-chan",
+   "嶋くん": "Shima-kun",
+   "嶋丈晴": "Takeharu Shima",
+   "しませんせ": "Shima-sensei"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002477",
+   "CALLNAME.BIN column 61",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "D-04.TXT",
+   "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+   "CHR002.DBX 11024:008808"
+  ],
+  "game_age": 16,
+  "game_name": "嶋　丈晴",
+  "code_name": "sima"
+ },
+ {
+  "id": 62,
+  "jp": "シマシマ",
+  "en": "Shimashima",
+  "gender": "male",
+  "profile": "The island's squirrel mascot. Curious about people and willing to trade Cash for Clout or the reverse.",
+  "address": {
+   "シマシマ": "Shimashima"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002695",
+   "CALLNAME.BIN column 62",
+   "https://w.atwiki.jp/storytellermirror/pages/184.html",
+   "SCPS-15110 12136 and 12693",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:008f98"
+  ],
+  "game_age": 500,
+  "game_name": "シマシマ",
+  "code_name": "risu"
+ },
+ {
+  "id": 63,
+  "jp": "都　綾子",
+  "en": "Ayako Miyako",
+  "gender": "female",
+  "profile": "The island's school doctor. Cool and collected, she takes admirers in stride. She feels deep remorse over her work at a military lab.",
+  "address": {
+   "都先生": "Miyako-sensei",
+   "アヤコ": "Ayako",
+   "あやこせんせー": "Ayako-sensei",
+   "都": "Miyako",
+   "女先生": "Miss",
+   "綾子先生": "Ayako-sensei",
+   "あやこせんせ": "Ayako-sensei"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002679",
+   "CALLNAME.BIN column 63",
+   "https://www.b-ch.com/titles/438/",
+   "SCPS-15110 12506, 12521 and 12526",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:0097d5"
+  ],
+  "game_age": 29,
+  "game_name": "都　綾子",
+  "code_name": "miya"
+ },
+ {
+  "id": 64,
+  "jp": "大迫　太平",
+  "en": "Taihei Osako",
+  "gender": "male",
+  "profile": "An athletic teacher who covers every subject at the island school. Sometimes his students teach him. He has a soft spot for Miyako.",
+  "address": {
+   "大迫先生": "Osako-sensei",
+   "タイヘイ": "Taihei",
+   "たいへいせんせー": "Taihei-sensei",
+   "大迫": "Osako",
+   "男先生": "Sir",
+   "たいへーせんせ": "Taihei-sensei"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00265c",
+   "CALLNAME.BIN column 64",
+   "https://www.b-ch.com/titles/438/",
+   "SCPS-15110 12507 and 12527",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:009f8c"
+  ],
+  "game_age": 30,
+  "game_name": "大迫　太平",
+  "code_name": "oosa"
+ },
+ {
+  "id": 65,
+  "jp": "若宮　康光",
+  "en": "Yasumitsu Wakamiya",
+  "gender": "male",
+  "profile": "A distinguished tank escort on the Kumamoto front. His impressive physique inspires uncanny confidence.",
+  "address": {
+   "若宮": "Wakamiya",
+   "若宮君": "Wakamiya-kun",
+   "ヤスミツ": "Yasumitsu",
+   "やすちゃん": "Yasu-chan",
+   "康光": "Yasumitsu",
+   "やすちん": "Yasu-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0026b1",
+   "CALLNAME.BIN column 65",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:00a719"
+  ],
+  "game_age": 17,
+  "game_name": "若宮　康光",
+  "code_name": "waka"
+ },
+ {
+  "id": 66,
+  "jp": "原　素子",
+  "en": "Motoko Hara",
+  "gender": "female",
+  "profile": "A mechanic who held up the Kumamoto front with her own slender arms. A hard-working 'queen' who never stops polishing her feminine charms.",
+  "address": {
+   "原": "Hara",
+   "原さん": "Hara-san",
+   "モトコ": "Motoko",
+   "モトちゃん": "Moto-chan",
+   "素子": "Motoko",
+   "原先輩": "Hara-senpai",
+   "もとこちん": "Motoko-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:00271c",
+   "CALLNAME.BIN column 66",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:00aee8"
+  ],
+  "game_age": 19,
+  "game_name": "原　素子",
+  "code_name": "hara"
+ },
+ {
+  "id": 67,
+  "jp": "森　精華",
+  "en": "Seika Mori",
+  "gender": "female",
+  "profile": "Motoko Hara's right hand in the workshop and Daisuke Akane's older stepsister. Hardworking and spirited, she used to struggle socially.",
+  "address": {
+   "森": "Mori",
+   "森さん": "Mori-san",
+   "セイカ": "Seika",
+   "せいかちゃん": "Seika-chan",
+   "もりりん": "Moririn",
+   "精華": "Seika",
+   "姉さん": "Sis",
+   "せいかちん": "Seika-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:0027aa",
+   "CALLNAME.BIN column 67",
+   "SCPS-15110 GT_MORI_001 12574:00009a",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:00b6c9"
+  ],
+  "game_age": 17,
+  "game_name": "森　精華",
+  "code_name": "mori"
+ },
+ {
+  "id": 68,
+  "jp": "茜　大介",
+  "en": "Daisuke Akane",
+  "gender": "male",
+  "profile": "A cunning strategist who survived Kumamoto. He'll do anything to get his way. He once swore revenge on the Shibamura clan.",
+  "address": {
+   "茜": "Akane",
+   "茜君": "Akane-kun",
+   "ダイスケ": "Daisuke",
+   "だいちゃん": "Dai-chan",
+   "大介": "Daisuke",
+   "あかねちん": "Akane-chin"
+  },
+  "source": [
+   "TITLEMESS.AQA 13548:002838",
+   "CALLNAME.BIN column 68",
+   "https://w.atwiki.jp/gpo-blue/pages/6.html",
+   "CHR002.DBX 11024:00bec9"
+  ],
+  "game_age": 14,
+  "game_name": "茜　大介",
+  "code_name": "aka"
+ }
+]

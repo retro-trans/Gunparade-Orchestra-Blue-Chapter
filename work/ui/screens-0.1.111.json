@@ -1,0 +1,111 @@
+{
+ "version": "0.1.111",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. The Options replay uses the preceding inventory state with the new ISO fields. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_064605_917616_v01111_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_064629_928944_v01111_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_064649_182390_v01111_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_064659_540007_v01111_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "options_normal",
+   "kind": "temporary Options menu replay",
+   "rect": [
+    47,
+    64,
+    515,
+    172
+   ],
+   "label": "Three volume values and Normal text speed",
+   "file": "20261221_064715_182993_v01111_options_normal.png"
+  },
+  {
+   "id": "options_instant",
+   "kind": "temporary Options menu replay",
+   "rect": [
+    47,
+    64,
+    515,
+    172
+   ],
+   "label": "Instant text speed between arrows",
+   "file": "20261221_064717_594492_v01111_options_instant.png"
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_064743_280717_v01111_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

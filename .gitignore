@@ -1,0 +1,15 @@
+/*.iso
+/*.zip
+/work/source/
+/work/emulator/
+/work/output/
+/work/translation/**
+!/work/translation/**/
+!/work/translation/**/*.en.json
+/incoming/
+__pycache__/
+*.pyc
+
+/work/ui/*.jpg
+/work/ui/*.png
+/work/ui/*.html

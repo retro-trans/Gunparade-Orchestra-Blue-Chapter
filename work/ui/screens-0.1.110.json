@@ -1,0 +1,429 @@
+{
+ "version": "0.1.110",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication, then the classroom. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_063122_787390_v01110_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_063146_740101_v01110_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_063205_958755_v01110_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_063216_259645_v01110_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "sea",
+   "label": "Village Center and first morning HUD",
+   "rect": [
+    387,
+    15,
+    253,
+    44
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063308_600951_v01110_sea.png"
+  },
+  {
+   "id": "school",
+   "label": "Osako greets Kurano",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063332_606478_v01110_school.png"
+  },
+  {
+   "id": "intro",
+   "label": "Command assignment",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063442_349743_v01110_intro.png"
+  },
+  {
+   "id": "room",
+   "label": "Osako on keeping the unit alive",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063500_979723_v01110_room.png"
+  },
+  {
+   "id": "guide",
+   "label": "Campus map button instruction",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063532_171119_v01110_guide.png"
+  },
+  {
+   "id": "results",
+   "label": "English results after four morning classes",
+   "rect": [
+    31,
+    288,
+    500,
+    138
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063555_570272_v01110_results.png"
+  },
+  {
+   "id": "bell",
+   "label": "Osako nickname",
+   "rect": [
+    30,
+    322,
+    580,
+    98
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063625_061265_v01110_bell.png"
+  },
+  {
+   "id": "lecture",
+   "label": "Osako intervenes",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063700_006934_v01110_lecture.png"
+  },
+  {
+   "id": "after",
+   "label": "Conversation after class",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063722_249793_v01110_after.png"
+  },
+  {
+   "id": "free",
+   "label": "Swimming and beach volleyball",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063804_339533_v01110_free.png"
+  },
+  {
+   "id": "next",
+   "label": "Classroom HUD",
+   "rect": [
+    0,
+    350,
+    640,
+    118
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063814_076498_v01110_next.png"
+  },
+  {
+   "id": "campus",
+   "label": "Map opens with Classroom selected",
+   "rect": [
+    20,
+    14,
+    579,
+    406
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063821_828621_v01110_campus.png"
+  },
+  {
+   "id": "home",
+   "label": "Map wraps to Home",
+   "rect": [
+    20,
+    14,
+    579,
+    406
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063833_387797_v01110_home.png"
+  },
+  {
+   "id": "diner",
+   "label": "Akebono Diner preview",
+   "rect": [
+    20,
+    14,
+    579,
+    406
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063837_799973_v01110_diner.png"
+  },
+  {
+   "id": "traits",
+   "label": "Spaced trait labels beside values",
+   "rect": [
+    14,
+    101,
+    341,
+    199
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063845_895602_v01110_traits.png"
+  },
+  {
+   "id": "bag",
+   "label": "Inventory and R1 footer spacing",
+   "rect": [
+    0,
+    350,
+    640,
+    116
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063851_099804_v01110_bag.png"
+  },
+  {
+   "id": "stamina",
+   "label": "Stamina help",
+   "rect": [
+    308,
+    130,
+    314,
+    295
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063910_247831_v01110_stamina.png"
+  },
+  {
+   "id": "options",
+   "label": "Current Options labels run into values",
+   "rect": [
+    47,
+    66,
+    516,
+    174
+   ],
+   "kind": "gameplay",
+   "file": "20261221_063921_772533_v01110_options.png"
+  },
+  {
+   "id": "tempoptions",
+   "kind": "temporary Options proof",
+   "rect": [
+    47,
+    66,
+    516,
+    174
+   ],
+   "label": "High and Normal values between arrows",
+   "file": "20261221_064014_638228_v01110_tempoptions.png"
+  },
+  {
+   "id": "tempinstant",
+   "kind": "temporary Options proof",
+   "rect": [
+    47,
+    66,
+    516,
+    174
+   ],
+   "label": "Text Speed changed to Instant",
+   "file": "20261221_064023_229463_v01110_tempinstant.png"
+  },
+  {
+   "id": "activity0",
+   "label": "Inventory and movement",
+   "ids": [
+    "free:0c7e20",
+    "free:0c83d8",
+    "free:0c83e0"
+   ],
+   "file": "20261221_064037_889808_v01110_kurano_proof_free_0c7e20_ea100a07_daab14070f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "activity1",
+   "label": "Activities",
+   "ids": [
+    "free:0c83f8",
+    "free:0c8400",
+    "free:0c8410"
+   ],
+   "file": "20261221_064048_192830_v01110_kurano_proof_free_0c83f8_ea100a07_640740c5ba.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "activity2",
+   "label": "Appointments and work",
+   "ids": [
+    "free:0c8760",
+    "free:0c8840",
+    "free:0c88d0"
+   ],
+   "file": "20261221_064058_831141_v01110_kurano_proof_free_0c8760_ea100a07_79244fd1af.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "activity3",
+   "label": "Requisitions and employment",
+   "ids": [
+    "free:0c8968",
+    "free:0c89b0",
+    "free:0c8b60"
+   ],
+   "file": "20261221_064109_876408_v01110_kurano_proof_free_0c8968_ea100a07_e8d2101640.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "activity4",
+   "label": "Emotions",
+   "ids": [
+    "free:0c8b80",
+    "free:0c8ba0",
+    "free:0c8bb0"
+   ],
+   "file": "20261221_064120_267496_v01110_kurano_proof_free_0c8b80_ea100a07_f1c76e36f7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "activity5",
+   "label": "School day",
+   "ids": [
+    "free:0c8e60",
+    "free:0c8eb0",
+    "free:0ccca0"
+   ],
+   "file": "20261221_064131_004492_v01110_kurano_proof_free_0c8e60_ea100a07_0e772d4289.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_064149_814724_v01110_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

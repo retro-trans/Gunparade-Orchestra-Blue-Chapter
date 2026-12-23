@@ -1,0 +1,253 @@
+{
+  "note": "5EB and 5EC share a visitor pool. Use family names in dialogue and speaker labels. All readings are provisional. The 004 and 005 codes identify the two introductions. Keep the original names for cast selection. In 5FD the five accessories are also inventory keys.",
+  "references": [
+    "https://w.atwiki.jp/gpo-blue/pages/45.html",
+    "https://w.atwiki.jp/gpo_white/pages/164.html"
+  ],
+  "people": [
+    {
+      "id": "ee:2ab8e0",
+      "jp": "油川　寛太",
+      "en": "Aburakawa",
+      "provisional_full": "Kanta Aburakawa",
+      "form": "004"
+    },
+    {
+      "id": "ee:2ab8f0",
+      "jp": "国原　幸樹",
+      "en": "Kunihara",
+      "provisional_full": "Koki Kunihara",
+      "form": "004"
+    },
+    {
+      "id": "ee:2ab900",
+      "jp": "矢部　岩雄",
+      "en": "Yabe",
+      "provisional_full": "Iwao Yabe",
+      "form": "004"
+    },
+    {
+      "id": "ee:2ab910",
+      "jp": "類家　弓美",
+      "en": "Ruike",
+      "provisional_full": "Yumi Ruike",
+      "form": "005"
+    },
+    {
+      "id": "ee:2ab920",
+      "jp": "砂本　茶々子",
+      "en": "Sunamoto",
+      "provisional_full": "Chachako Sunamoto",
+      "form": "005"
+    },
+    {
+      "id": "ee:2ab930",
+      "jp": "峰岸　佳代",
+      "en": "Minegishi",
+      "provisional_full": "Kayo Minegishi",
+      "form": "005"
+    }
+  ],
+  "items": [
+    {
+      "id": "11929:004ab5",
+      "jp": "呪いの指輪",
+      "en": "Cursed Ring"
+    },
+    {
+      "id": "11929:004d3b",
+      "jp": "禍禍しい宝石",
+      "en": "Sinister Gem"
+    },
+    {
+      "id": "11929:006117",
+      "jp": "ドクロのピアス",
+      "en": "Skull Earring"
+    },
+    {
+      "id": "11929:00621e",
+      "jp": "とげ付きブレスレット",
+      "en": "Spiked Bracelet"
+    },
+    {
+      "id": "11929:00df2d",
+      "jp": "ドクロネックレス",
+      "en": "Skull Necklace"
+    }
+  ],
+  "lost": [
+    {
+      "id": "11929:0049e1",
+      "jp": "安っぽい指輪",
+      "en": "Cheap Ring"
+    },
+    {
+      "id": "11929:004ba2",
+      "jp": "イヤリング",
+      "en": "Earring"
+    },
+    {
+      "id": "11929:004c6d",
+      "jp": "紫水晶",
+      "en": "Amethyst"
+    }
+  ],
+  "faction": [
+    {
+      "id": "ee:281908",
+      "jp": "スペンサー",
+      "en": "Spencer"
+    },
+    {
+      "id": "ee:281954",
+      "jp": "ガードナー",
+      "en": "Gardner"
+    },
+    {
+      "id": "ee:2819a0",
+      "jp": "バートン",
+      "en": "Barton"
+    },
+    {
+      "id": "ee:2819ec",
+      "jp": "メイヤー",
+      "en": "Meyer"
+    },
+    {
+      "id": "ee:281a38",
+      "jp": "ミラー",
+      "en": "Miller"
+    },
+    {
+      "id": "ee:281a84",
+      "jp": "ターナー",
+      "en": "Turner"
+    }
+  ],
+  "school": [
+    {
+      "id": "ee:291948",
+      "jp": "校門",
+      "en": "School Gate"
+    },
+    {
+      "id": "ee:291a58",
+      "jp": "校舎裏",
+      "en": "Behind School"
+    }
+  ],
+  "clover": [
+    {
+      "id": "11929:00a81c",
+      "jp": "四葉のクローバー",
+      "en": "Four-Leaf Clover"
+    }
+  ],
+  "spirit": [
+    {
+      "id": "free:0d09f8",
+      "jp": "小神族",
+      "en": "Lesser Deity"
+    }
+  ],
+  "faction_note": "5IBA selects one Genju Coexistence Faction antagonist from these surnames. The speaker is confrontational. Roles are from SC3_5IBA.BIN. Gender and nicknames are unknown. Spellings are provisional, particularly Meyer.",
+  "errands": [
+    {
+      "id": "11929:0056da",
+      "jp": "アイドルの色紙",
+      "en": "Idol Autograph"
+    },
+    {
+      "id": "11929:00d1a6",
+      "jp": "白衣",
+      "en": "Lab Coat"
+    },
+    {
+      "id": "11929:005151",
+      "jp": "金の延べ棒",
+      "en": "Gold Bar"
+    },
+    {
+      "id": "11929:00cc8c",
+      "jp": "チャイナドレス",
+      "en": "Qipao"
+    }
+  ],
+  "supplies": [
+    {
+      "id": "11929:004e11",
+      "jp": "洗濯洗剤",
+      "en": "Laundry Detergent"
+    },
+    {
+      "id": "11929:007b7a",
+      "jp": "特製弁当",
+      "en": "Special Bento"
+    },
+    {
+      "id": "11929:000601",
+      "jp": "裏やきそばパン",
+      "en": "Secret Yakisoba Bun"
+    },
+    {
+      "id": "11929:00a165",
+      "jp": "生肉",
+      "en": "Raw Meat"
+    },
+    {
+      "id": "11929:000354",
+      "jp": "合格祈願のお守り",
+      "en": "Exam Charm"
+    }
+  ],
+  "cookies": [
+    {"id":"11929:001b1f","jp":"特製クッキー","en":"Special Cookies"},
+    {"id":"11929:00fc34","jp":"クッキー","en":"Cookies"}
+  ],
+  "crafts": [
+    {"id":"11929:00711a","jp":"テレポートパス","en":"Teleport Pass"},
+    {"id":"11929:007212","jp":"テレパスセル","en":"Telepathy Cell"},
+    {"id":"11929:007308","jp":"ネットワークセル","en":"Network Cell"},
+    {"id":"11929:007404","jp":"自動情報収集セル","en":"Auto Intel Cell"},
+    {"id":"11929:007520","jp":"ウィルスセル","en":"Virus Cell"},
+    {"id":"11929:00763e","jp":"電子妖精","en":"Cyber Fairy"},
+    {"id":"11929:00774c","jp":"ゲームセル","en":"Game Cell"},
+    {"id":"11929:007825","jp":"カロリー計算セル","en":"Calorie Counter Cell"},
+    {"id":"11929:007902","jp":"表計算セル","en":"Spreadsheet Cell"},
+    {"id":"11929:0079d9","jp":"バーチャルペット","en":"Virtual Pet"},
+    {"id":"11929:007aab","jp":"ブレイン・ハレルヤ","en":"Brain Hallelujah"},
+    {"id":"11929:001d00","jp":"ハートチョコ","en":"Heart Chocolate"},
+    {"id":"11929:001dfa","jp":"特製チョコ","en":"Special Chocolate"},
+    {"id":"11929:001ef5","jp":"いびつなチョコ","en":"Misshapen Chocolate"},
+    {"id":"11929:004114","jp":"すごい絵","en":"Amazing Painting"},
+    {"id":"11929:0041d5","jp":"下手な絵","en":"Poor Painting"},
+    {"id":"11929:00fd1b","jp":"普通の絵","en":"Ordinary Painting"},
+    {"id":"11929:0064e0","jp":"トカゲの尻尾","en":"Lizard Tail"},
+    {"id":"11929:0065b1","jp":"ムカデの黒焼き","en":"Charred Centipede"},
+    {"id":"11929:006684","jp":"カエルの目玉","en":"Frog Eye"},
+    {"id":"11929:00a8fa","jp":"タロットカード","en":"Tarot Cards"},
+    {"id":"11929:00a9d6","jp":"トランプ","en":"Playing Cards"},
+    {"id":"11929:00ab82","jp":"黄色の種","en":"Yellow Seeds"},
+    {"id":"11929:00ac67","jp":"白い種","en":"White Seeds"},
+    {"id":"11929:00ad4a","jp":"赤い種","en":"Red Seeds"},
+    {"id":"11929:00ae2d","jp":"紫の種","en":"Purple Seeds"},
+    {"id":"11929:00af10","jp":"黒の種","en":"Black Seeds"}
+  ],
+  "war": [
+    {"id":"11929:003e54","jp":"ちょっとＨなビデオ","en":"Racy Video"},
+    {"id":"11929:000c7f","jp":"アイスクリーム","en":"Ice Cream"},
+    {"id":"11929:00c333","jp":"うちわ","en":"Hand Fan"},
+    {"id":"11929:00c051","jp":"扇風機","en":"Electric Fan"},
+    {"id":"11929:001a41","jp":"地獄クッキー","en":"Hell Cookies"},
+    {"id":"ee:2a62a0","jp":"民間人","en":"Civilian"},
+    {"id":"free:0cba38","jp":"女子高生","en":"Schoolgirl"},
+    {"id":"11531:000365","jp":"大隊長","en":"Battalion Commander"}
+  ],
+  "roles": [
+    {
+      "id": "ee:292328",
+      "jp": "上官",
+      "en": "Superior"
+    }
+  ]
+}

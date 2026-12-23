@@ -1,0 +1,254 @@
+{
+ "version": "0.1.103",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_052419_986787_v01103_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_052446_345043_v01103_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_052505_757093_v01103_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_052516_048810_v01103_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "map",
+   "label": "Battlefields",
+   "ids": [
+    "ee:2b10f8",
+    "ee:2b1148",
+    "ee:2b1178"
+   ],
+   "file": "20261221_052538_689523_v01103_kurano_proof_ee_2b10f8_ea100a07_33bfc89818.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "type",
+   "label": "Mission types",
+   "ids": [
+    "ee:2b11d0",
+    "ee:2b11f8",
+    "ee:2b1280"
+   ],
+   "file": "20261221_052550_006672_v01103_kurano_proof_ee_2b11d0_ea100a07_230802e496.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "win",
+   "label": "Combat results",
+   "ids": [
+    "ee:2b3e20",
+    "ee:2b3e90",
+    "ee:2b3f08"
+   ],
+   "file": "20261221_052600_251877_v01103_kurano_proof_ee_2b3e20_ea100a07_fb1d38827b.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "weapons",
+   "label": "Equipment disposal",
+   "ids": [
+    "ee:2b4340"
+   ],
+   "file": "20261221_052611_428097_v01103_kurano_proof_ee_2b4340_ea100a07_f9ac0503b6.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "drive",
+   "label": "Tanker class",
+   "ids": [
+    "ee:2bc520",
+    "ee:2bc540",
+    "ee:2bc560"
+   ],
+   "file": "20261221_052623_241836_v01103_kurano_proof_ee_2bc520_ea100a07_c15cbd16e7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "sniper",
+   "label": "Sniper class",
+   "ids": [
+    "ee:2bc6a0",
+    "ee:2bc5a0",
+    "ee:2bc6c0"
+   ],
+   "file": "20261221_052635_128369_v01103_kurano_proof_ee_2bc6a0_ea100a07_011579b576.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "gunner",
+   "label": "Gunner class",
+   "ids": [
+    "ee:2bc6e0",
+    "ee:2bc700",
+    "ee:2bc720"
+   ],
+   "file": "20261221_052647_386142_v01103_kurano_proof_ee_2bc6e0_ea100a07_3cec4b44ff.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "medic",
+   "label": "Medic class",
+   "ids": [
+    "ee:2bc740",
+    "ee:2bc760",
+    "ee:2bc780"
+   ],
+   "file": "20261221_052658_939388_v01103_kurano_proof_ee_2bc740_ea100a07_5ada771eaf.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wardress",
+   "label": "Available equipment",
+   "ids": [
+    "ee:2bcef0",
+    "ee:2bcf20",
+    "ee:2bcf90"
+   ],
+   "file": "20261221_052711_393991_v01103_kurano_proof_ee_2bcef0_ea100a07_33d45aec25.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "scrap",
+   "label": "Scrap prompt",
+   "ids": [
+    "ee:2bbf10",
+    "ee:2bbf30"
+   ],
+   "file": "20261221_052722_317761_v01103_kurano_proof_ee_2bbf10_ea100a07_6483e9aef5.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_052745_614040_v01103_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

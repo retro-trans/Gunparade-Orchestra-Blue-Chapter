@@ -1,0 +1,222 @@
+{
+ "version": "0.1.99",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_044727_940002_v0199_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_044801_019758_v0199_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_044820_268381_v0199_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_044830_545539_v0199_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "kanako",
+   "label": "Otsuka and Kanako",
+   "ids": [
+    "03248:001471"
+   ],
+   "file": "20261221_044850_532965_v0199_kurano_proof_03248_001471_ea100a07_5fa80e0320.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "human",
+   "label": "The price of being human",
+   "ids": [
+    "03249:0040c0"
+   ],
+   "file": "20261221_044903_015489_v0199_kurano_proof_03249_0040c0_ea100a07_16b87e8e73.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "parents",
+   "label": "Maman and Dad",
+   "ids": [
+    "03250:001636"
+   ],
+   "file": "20261221_044915_119453_v0199_kurano_proof_03250_001636_ea100a07_b096a8009c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "rules",
+   "label": "Rules of the battlefield",
+   "ids": [
+    "03251:0022a5"
+   ],
+   "file": "20261221_044926_846587_v0199_kurano_proof_03251_0022a5_ea100a07_189e04091d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wonder",
+   "label": "Shima's sense of wonder",
+   "ids": [
+    "03252:0017a6"
+   ],
+   "file": "20261221_044939_165884_v0199_kurano_proof_03252_0017a6_ea100a07_e4860a76f1.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "prayers",
+   "label": "Wakamiya's prayer",
+   "ids": [
+    "03253:002361"
+   ],
+   "file": "20261221_044950_789515_v0199_kurano_proof_03253_002361_ea100a07_12cee47f08.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "kiss",
+   "label": "Hara's victory kiss",
+   "ids": [
+    "03254:000437"
+   ],
+   "file": "20261221_045002_681473_v0199_kurano_proof_03254_000437_ea100a07_d27b36533f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "maintenance",
+   "label": "Mori on equipment testing",
+   "ids": [
+    "03255:002beb"
+   ],
+   "file": "20261221_045015_598622_v0199_kurano_proof_03255_002beb_ea100a07_904f0df9a4.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "dedicated",
+   "label": "Akane's dedication",
+   "ids": [
+    "03256:0013ea"
+   ],
+   "file": "20261221_045028_482423_v0199_kurano_proof_03256_0013ea_ea100a07_5b6a9451da.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_045049_068899_v0199_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

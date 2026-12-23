@@ -1,0 +1,202 @@
+{
+ "version": "0.1.75",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live lunch or bowling gameplay.",
+ "screens": [
+  {
+   "file": "20261220_215423_920359_v0175_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_215501_813896_v0175_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_215521_289567_v0175_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_215531_865569_v0175_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "invitation",
+   "label": "Kudo corrects herself",
+   "ids": [
+    "11809:000a8a",
+    "11809:000aa1"
+   ],
+   "file": "20261220_215551_120263_v0175_kurano_proof_11809_000a8a_ea100a07_86397d640e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "water",
+   "label": "Longest lunch reply",
+   "ids": [
+    "11809:008a2f",
+    "11809:008a4e"
+   ],
+   "file": "20261220_215602_807829_v0175_kurano_proof_11809_008a2f_ea100a07_fd0e89994c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "meal",
+   "label": "Food selection help",
+   "ids": [
+    "11906:01f6d5"
+   ],
+   "file": "20261220_215614_336341_v0175_kurano_proof_11906_01f6d5_ea100a07_a84a884a6e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "food",
+   "label": "Unused food message with test item",
+   "ids": [
+    "11809:009451"
+   ],
+   "file": "20261220_215625_567977_v0175_kurano_proof_11809_009451_ea100a07_d1fdb6d631.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "caller",
+   "label": "Animal invitation",
+   "ids": [
+    "11868:000597",
+    "11868:0005a6"
+   ],
+   "file": "20261220_215637_065315_v0175_kurano_proof_11868_000597_ea100a07_6ce2406634.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "mission",
+   "label": "Kaen gives an order",
+   "ids": [
+    "11868:001698",
+    "11868:0016b7",
+    "11868:0016e6"
+   ],
+   "file": "20261220_215650_336988_v0175_kurano_proof_11868_001698_ea100a07_e29cf96462.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "pool",
+   "label": "Pool bar joke",
+   "ids": [
+    "11868:004772",
+    "11868:004797",
+    "11868:0047ba"
+   ],
+   "file": "20261220_215702_703972_v0175_kurano_proof_11868_004772_ea100a07_64d4861b01.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "spare",
+   "label": "Longest bowling result",
+   "ids": [
+    "11868:005722"
+   ],
+   "file": "20261220_215714_069500_v0175_kurano_proof_11868_005722_ea100a07_27c1396f28.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "return",
+   "label": "Reaction of the bowling partner",
+   "ids": [
+    "11868:007a22",
+    "11868:007a30"
+   ],
+   "file": "20261220_215725_428852_v0175_kurano_proof_11868_007a22_ea100a07_d5774a255d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  }
+ ]
+}

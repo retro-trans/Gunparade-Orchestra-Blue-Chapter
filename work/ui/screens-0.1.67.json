@@ -1,0 +1,102 @@
+{
+ "version": "0.1.67",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2, PINE. Cold boot to title. Remaining frames are temporary opening window proofs with sample names and a sample topic. They do not show the live topic menu.",
+ "screens": [
+  {
+   "file": "20261220_191500_861577_v0167_title.png",
+   "id": "title",
+   "ids": [],
+   "kind": "gameplay",
+   "label": "Cold boot title menu",
+   "rect": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261220_191524_495846_v0167_kurano_proof_11729_000f2d_ea100a07_01b9d4aa31.png",
+   "id": "cat",
+   "ids": [
+    "11729:000f2d",
+    "11729:000f3e"
+   ],
+   "kind": "layout proof",
+   "label": "Cat voice and long subject",
+   "rect": [
+    48,
+    333,
+    345,
+    79
+   ]
+  },
+  {
+   "file": "20261220_191536_559246_v0167_kurano_proof_11763_001639_ea100a07_64ccaf8c12.png",
+   "id": "chat",
+   "ids": [
+    "11763:001639",
+    "11763:001658"
+   ],
+   "kind": "layout proof",
+   "label": "Scipio and lively conversation",
+   "rect": [
+    48,
+    333,
+    376,
+    79
+   ]
+  },
+  {
+   "file": "20261220_191547_792626_v0167_kurano_proof_11763_000f1d_ea100a07_7a0f64f27e.png",
+   "id": "note",
+   "ids": [
+    "11763:000f1d",
+    "11763:000f32"
+   ],
+   "kind": "layout proof",
+   "label": "Music note after the subject",
+   "rect": [
+    48,
+    333,
+    292,
+    51
+   ]
+  },
+  {
+   "file": "20261220_191618_423408_v0167_kurano_proof_11763_002e13_ea100a07_c851b21fa7.png",
+   "id": "wide",
+   "ids": [
+    "11763:002e13"
+   ],
+   "kind": "layout proof",
+   "label": "Wide speaker sample",
+   "rect": [
+    48,
+    333,
+    492,
+    24
+   ]
+  },
+  {
+   "file": "20261220_191630_033385_v0167_kurano_proof_11906_00245c_ea100a07_5dd01941bd.png",
+   "id": "help",
+   "ids": [
+    "11906:00245c"
+   ],
+   "kind": "layout proof",
+   "label": "How to unlock topics",
+   "rect": [
+    48,
+    333,
+    409,
+    51
+   ]
+  }
+ ]
+}

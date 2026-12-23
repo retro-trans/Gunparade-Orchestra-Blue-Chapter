@@ -1,0 +1,124 @@
+{
+ "version": "0.1.25",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261216_025021_826083_v0125_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "EE3736B9"
+  },
+  {
+   "file": "20261216_025040_687448_v0125_kurano_proof_12016_001a07_ea100a07_5b6af77bab.png",
+   "ids": [
+    "12016:001a07",
+    "12016:001a2e",
+    "12016:001a57"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    431,
+    79
+   ],
+   "button": "L1",
+   "icon": [
+    356,
+    362,
+    44,
+    19
+   ]
+  },
+  {
+   "file": "20261216_025051_964592_v0125_kurano_proof_12014_0002d5_ea100a07_cf3c1c2e30.png",
+   "ids": [
+    "12014:0002d5",
+    "12014:0002f8",
+    "12014:00031b"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    328,
+    79
+   ]
+  },
+  {
+   "file": "20261216_025103_497937_v0125_kurano_proof_12014_001b80_ea100a07_ecdb8f34bb.png",
+   "ids": [
+    "12014:001b80",
+    "12014:001b91",
+    "12014:001bb0"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    470,
+    79
+   ]
+  },
+  {
+   "file": "20261216_025114_770840_v0125_kurano_proof_12015_000d99_ea100a07_12d36aeda7.png",
+   "ids": [
+    "12015:000d99",
+    "12015:000dc8"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    474,
+    51
+   ]
+  },
+  {
+   "file": "20261216_025126_905326_v0125_kurano_proof_12015_001168_ea100a07_40e9da599c.png",
+   "ids": [
+    "12015:001168",
+    "12015:001189",
+    "12015:0011b8"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    422,
+    79
+   ]
+  },
+  {
+   "file": "20261216_025137_431482_v0125_kurano_proof_12016_0021bc_ea100a07_86226da1ee.png",
+   "ids": [
+    "12016:0021bc",
+    "12016:0021eb"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    471,
+    51
+   ]
+  }
+ ]
+}

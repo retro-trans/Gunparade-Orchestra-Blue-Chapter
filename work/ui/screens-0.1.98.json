@@ -1,0 +1,222 @@
+{
+ "version": "0.1.98",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_043653_431274_v0198_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_043733_603009_v0198_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_043753_117402_v0198_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_043803_379671_v0198_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "friends",
+   "label": "A friend for Radiance",
+   "ids": [
+    "03239:0013e3"
+   ],
+   "file": "20261221_043829_751460_v0198_kurano_proof_03239_0013e3_ea100a07_0a666cd0a2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "pudding",
+   "label": "Suzuki's celebration",
+   "ids": [
+    "03240:0003ed"
+   ],
+   "file": "20261221_043842_584487_v0198_kurano_proof_03240_0003ed_ea100a07_69cfa5ebd3.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "betrayal",
+   "label": "Matsuo and the traitor",
+   "ids": [
+    "03241:004387"
+   ],
+   "file": "20261221_043855_180275_v0198_kurano_proof_03241_004387_ea100a07_ae04e7e3b0.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "mutter",
+   "label": "Tanoue's aside",
+   "ids": [
+    "03242:002197"
+   ],
+   "file": "20261221_043906_987853_v0198_kurano_proof_03242_002197_ea100a07_1453955106.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "twice",
+   "label": "The repeated name",
+   "ids": [
+    "03243:001ce2"
+   ],
+   "file": "20261221_043918_871295_v0198_kurano_proof_03243_001ce2_ea100a07_95db581e48.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "brain",
+   "label": "Counting the lives aboard",
+   "ids": [
+    "03244:001473"
+   ],
+   "file": "20261221_043931_366769_v0198_kurano_proof_03244_001473_ea100a07_e549b11dab.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "scarecrow",
+   "label": "A suggested unit name",
+   "ids": [
+    "03245:0009fb"
+   ],
+   "file": "20261221_043944_096892_v0198_kurano_proof_03245_0009fb_ea100a07_80820eee0f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "team",
+   "label": "A victory for the team",
+   "ids": [
+    "03246:00172d"
+   ],
+   "file": "20261221_043956_856865_v0198_kurano_proof_03246_00172d_ea100a07_28d7e15eac.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "past",
+   "label": "Two uses of the traitor's name",
+   "ids": [
+    "03247:004079"
+   ],
+   "file": "20261221_044009_709369_v0198_kurano_proof_03247_004079_ea100a07_000652ca19.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_044028_587279_v0198_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

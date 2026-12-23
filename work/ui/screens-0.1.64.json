@@ -1,0 +1,151 @@
+{
+ "version": "0.1.64",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Title captured from a cold boot in muted PCSX2. The other captures use sample substitutions and 0.1.64 fonts in the temporary 0.1.4 narration window. Event timing and live name bindings are untested.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261220_181141_190384_v0164_title.png",
+   "id": "title",
+   "rect": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "label": "New Game and Continue"
+  },
+  {
+   "file": "20261220_181204_701091_v0164_kurano_proof_11844_0053a9_ea100a07_5036495fbe.png",
+   "id": "11844_0053a9",
+   "label": "Learn a skill from an instructor",
+   "kind": "layout proof",
+   "rows": [
+    "11844:0053a9",
+    "11844:0053d0"
+   ],
+   "rect": [
+    48,
+    333,
+    336,
+    78
+   ]
+  },
+  {
+   "file": "20261220_181215_472982_v0164_kurano_proof_11844_005320_ea100a07_e3df834cfb.png",
+   "id": "11844_005320",
+   "label": "Skill level increases",
+   "kind": "layout proof",
+   "rows": [
+    "11844:005320",
+    "11844:005342"
+   ],
+   "rect": [
+    48,
+    333,
+    350,
+    50
+   ]
+  },
+  {
+   "file": "20261220_181226_636380_v0164_kurano_proof_11844_000511_ea100a07_2c631d46dd.png",
+   "id": "11844_000511",
+   "label": "Invitation to practice skills",
+   "kind": "layout proof",
+   "rows": [
+    "11844:000511"
+   ],
+   "rect": [
+    48,
+    333,
+    408,
+    50
+   ]
+  },
+  {
+   "file": "20261220_181237_298481_v0164_kurano_proof_11811_0023fd_ea100a07_a0f8b3baae.png",
+   "id": "11811_0023fd",
+   "label": "Study together",
+   "kind": "layout proof",
+   "rows": [
+    "11811:0023fd"
+   ],
+   "rect": [
+    48,
+    333,
+    236,
+    50
+   ]
+  },
+  {
+   "file": "20261220_181247_858275_v0164_kurano_proof_11813_0023a3_ea100a07_0aa8c40eb8.png",
+   "id": "11813_0023a3",
+   "label": "Train together",
+   "kind": "layout proof",
+   "rows": [
+    "11813:0023a3"
+   ],
+   "rect": [
+    48,
+    333,
+    225,
+    50
+   ]
+  },
+  {
+   "file": "20261220_181258_570781_v0164_kurano_proof_11869_00162e_ea100a07_d993794762.png",
+   "id": "11869_00162e",
+   "label": "Group bowling invitation",
+   "kind": "layout proof",
+   "rows": [
+    "11869:00162e"
+   ],
+   "rect": [
+    48,
+    333,
+    266,
+    50
+   ]
+  },
+  {
+   "file": "20261220_181310_620449_v0164_kurano_proof_11869_00e73e_ea100a07_8b1df3e758.png",
+   "id": "11869_00e73e",
+   "label": "Busy character misses the call",
+   "kind": "layout proof",
+   "rows": [
+    "11869:00e73e",
+    "11869:00e760"
+   ],
+   "rect": [
+    48,
+    333,
+    418,
+    78
+   ]
+  },
+  {
+   "file": "20261220_181321_181320_v0164_kurano_proof_11869_005af2_ea100a07_27c1396f28.png",
+   "id": "11869_005af2",
+   "label": "Bowling result at maximum measured width",
+   "kind": "layout proof",
+   "rows": [
+    "11869:005af2"
+   ],
+   "rect": [
+    48,
+    333,
+    472,
+    23
+   ]
+  }
+ ]
+}

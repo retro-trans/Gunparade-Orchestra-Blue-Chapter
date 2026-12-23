@@ -1,0 +1,23 @@
+{
+ "03182:000040": "<unit> destroyed!",
+ "03182:000093": "<fullname> killed in action!",
+ "03182:0000ea": "Enemy reinforcements here!",
+ "03182:00013f": "Artillery support begins!",
+ "03182:000192": "Artillery support ends.",
+ "03182:0001fb": "Air support begins!",
+ "03182:00024e": "Air support ends.",
+ "03182:0002b7": "All units, withdraw!",
+ "03182:00030c": "Enemy withdrawing!",
+ "03182:00035d": "20 percent of enemy forces destroyed!",
+ "03182:0003b1": "Friendly forces hit!",
+ "03182:000407": "40 percent of us broke through!",
+ "03182:000461": "60 percent of us broke through!",
+ "03182:0004bb": "80 percent of us broke through!",
+ "03182:000515": "20 percent of strongholds lost!",
+ "03182:00056f": "40 percent of strongholds lost!",
+ "03182:0005c9": "60 percent of strongholds lost!",
+ "03182:000623": "Civilians rescued so far - <num>!",
+ "03182:000680": "All civilians rescued!",
+ "03182:0006de": "20 percent of the enemy broke through!",
+ "03182:000736": "40 percent of the enemy broke through!"
+}

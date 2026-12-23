@@ -1,0 +1,21 @@
+{
+ "飼育担当者": "Handler",
+ "攻撃範囲": "Attack Area",
+ "命中率補正": "Accuracy Mod",
+ "命中修正": "Aim Mod",
+ "装甲厚": "Thickness",
+ "悪路走破性": "Off-Road",
+ "兵科制限": "Class Limit",
+ "装備不可": "Locked",
+ "終了時刻": "End Time",
+ "普通": "Normal",
+ "怠慢": "Lazy",
+ "悲壮": "Grim",
+ "緊迫": "Tense",
+ "陽気": "Cheery",
+ "夢中": "Rapt",
+ "真剣": "Serious",
+ "高揚": "Elated",
+ "遠泳大会告知": "Distance Swim Notice",
+ "総合兵科ランク": "Overall Class Rank"
+}

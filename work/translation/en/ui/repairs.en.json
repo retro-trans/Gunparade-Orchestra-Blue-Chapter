@@ -1,0 +1,68 @@
+{
+ "1": [
+  "Tank",
+  "Air",
+  "Inf.",
+  "Scout",
+  "Snipe",
+  "Arty.",
+  "Medic"
+ ],
+ "5": [
+  "Tank",
+  "Air",
+  "Inf.",
+  "Scout",
+  "Snipe",
+  "Arty.",
+  "Medic"
+ ],
+ "7": [
+  "Arms",
+  "Arms Info",
+  "Classes",
+  "Status",
+  "Class",
+  "Skill Req.",
+  "Durability",
+  "Modifiers",
+  "State",
+  "Pilot",
+  "Ammo",
+  "Load",
+  "Hangar Stock",
+  "OK",
+  "Back",
+  "Edit",
+  "Info",
+  "Scrap",
+  "Select",
+  "Unequip",
+  "Pick Weapon",
+  "Load Ammo",
+  "Exit"
+ ],
+ "11": [
+  "Cost",
+  "Clout"
+ ],
+ "12": [
+  "Rank",
+  "Rank",
+  "Rank",
+  "Rank",
+  "Rank",
+  "Rank",
+  "Rank"
+ ],
+ "14": [
+  "Short",
+  "Stay",
+  "Mid",
+  "Stay",
+  "Long",
+  "Stay",
+  "Killed",
+  "Vacant"
+ ]
+}

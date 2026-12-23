@@ -1,0 +1,158 @@
+{
+ "version": "0.1.2",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate x, y, width, height in capture pixels from top left. Proofs use a copy of the 0.1.1 narration window under the same renderer.",
+ "screens": [
+  {
+   "id": "fiction",
+   "file": "20261215_203854_281824_v012_cold.png",
+   "regions": {
+    "disclaimer_jp": [
+     165,
+     207,
+     310,
+     74
+    ]
+   },
+   "asset": "13428 FICTION.TM2"
+  },
+  {
+   "id": "boot",
+   "file": "20261215_203919_078991_v012_title.png",
+   "regions": {
+    "boot": [
+     31,
+     25,
+     340,
+     430
+    ]
+   }
+  },
+  {
+   "id": "title",
+   "file": "20261215_204109_946072_v012_mainscreen.png",
+   "regions": {
+    "new_game": [
+     48,
+     68,
+     192,
+     36
+    ],
+    "continue": [
+     48,
+     111,
+     192,
+     36
+    ],
+    "logo_jp": [
+     158,
+     72,
+     462,
+     323
+    ],
+    "legend_jp": [
+     231,
+     433,
+     174,
+     31
+    ]
+   }
+  },
+  {
+   "id": "12260:0052bd",
+   "rows": [
+    "12260:0052bd",
+    "12260:0052da",
+    "12260:0052f9"
+   ],
+   "file": "20261215_204125_406387_v012_kurano_proof_12260_0052bd_7d69a23a2d.png",
+   "proof": true,
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ],
+    "ink": [
+     47,
+     334,
+     349,
+     78
+    ]
+   }
+  },
+  {
+   "id": "12259:0071cd",
+   "rows": [
+    "12259:0071cd",
+    "12259:0072ba",
+    "12259:0072d5"
+   ],
+   "file": "20261215_204136_337241_v012_kurano_proof_12259_0071cd_7257602a4c.png",
+   "proof": true,
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ],
+    "ink": [
+     47,
+     334,
+     366,
+     78
+    ]
+   }
+  },
+  {
+   "id": "12259:000648",
+   "rows": [
+    "12259:000648",
+    "12259:000683",
+    "12259:0006a0"
+   ],
+   "file": "20261215_204147_581416_v012_kurano_proof_12259_000648_558d20a3f5.png",
+   "proof": true,
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ],
+    "ink": [
+     47,
+     334,
+     477,
+     78
+    ]
+   }
+  }
+ ],
+ "layouts": [
+  {
+   "id": "help_win",
+   "asset": "10977 STATUS.DBX",
+   "source": "Layout definition in 640 by 448 game coordinates. Live padding and text layout unverified.",
+   "regions": {
+    "frame": [
+     10,
+     124,
+     310,
+     272
+    ],
+    "center": [
+     26,
+     140,
+     278,
+     240
+    ]
+   }
+  }
+ ]
+}

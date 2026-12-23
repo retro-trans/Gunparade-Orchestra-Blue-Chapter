@@ -1,0 +1,107 @@
+{
+ "scope": "SCPS-15110, CS130TXT.BIN. English localization spellings. Unless the disc supplies readings or a reference is given, minor character and place names are provisional.",
+ "Sea Parade March": {
+  "names": {
+   "暮里愛実": "Aimi Kuresato",
+   "暮里愛美": "Aimi Kuresato",
+   "鴨居カンナ": "Kanna Kamoi",
+   "室井円": "Madoka Muroi",
+   "室井静": "Shizuka Muroi",
+   "善行忠孝": "Tadataka Zengyo",
+   "高城試練": "Shiren Takagi",
+   "輝子": "Teruko",
+   "四羽": "Yotsuba",
+   "ウーラガン": "Uragan",
+   "スキピオ": "Scipio",
+   "攻藍": "Korai",
+   "味のれん": "Aji Noren",
+   "フテーノヤーカラ": "Futenoyakara"
+  },
+  "terms": {
+   "デッドエンド": "Dead End",
+   "絢爛舞踏": "Gorgeous Tango",
+   "火の国の宝剣": "Jewel Sword of the Land of Fire",
+   "精霊手": "Spirit Hand",
+   "あしきゆめ": "nightmares",
+   "上級万翼長": "Major",
+   "提督": "Admiral"
+  },
+  "notes": "Gorgeous Tango is the alias in the TV serial. Use Glorious Dance Medal for the award. Zengyo corrects the children's nickname Admiral. Futenoyakara is a dish.",
+  "reading_reference": "https://nazomoe.pun.jp/mw/index.php?title=%E3%82%B7%E3%83%BC%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89%E3%83%BB%E3%83%9E%E3%83%BC%E3%83%81"
+ },
+ "Silent Odyssey": {
+  "names": {
+   "エウドッシア": "Eudoxia",
+   "日本月": "Lunar Japan",
+   "シンドラ": "Sindra",
+   "ホー": "Ho",
+   "ツツミ": "Tsutsumi",
+   "火祭静間": "Shizuma Himatsuri",
+   "セレブレット": "Celebret",
+   "シャナ": "Shana",
+   "マンガ": "Manga",
+   "ヤーチー": "Yachi",
+   "シン": "Shin"
+  },
+  "terms": {
+   "レトロ・ライフ": "Retro-Life",
+   "ガーディアン・エンジェル": "Guardian Angel",
+   "蛇乙女": "serpent maiden",
+   "水妖": "water sprite",
+   "ウンディーネ": "undine"
+  },
+  "notes": "Lunar Japan is a localization of Nihon Tsuki. Retain the names Shana and Manga at their respective appearances. The source does not explain the change. General is the short form of Sindra's rank in dialogue.",
+  "place_reference": "https://nazomoe.pun.jp/mw/index.php?title=%E3%82%A8%E3%82%A6%E3%83%89%E3%83%83%E3%82%B7%E3%82%A2"
+ },
+ "The Tale of Phlogiston": {
+  "names": {
+   "エルナドー": "Elnado",
+   "セイケール": "Seikel",
+   "リドー": "Lido",
+   "カン": "Kan",
+   "ハルサ": "Halsa",
+   "サバー": "Sabar",
+   "チス": "Chis",
+   "ダーフェール": "Darferre",
+   "ゴルバル": "Golbar",
+   "モエル": "Moel",
+   "シャンブール隙道": "Chambour Pass",
+   "ニドー空洞": "Nido Cavern",
+   "黒い森": "Black Forest",
+   "フェール": "Ferre",
+   "エンリヨン": "Enriyon",
+   "バール": "Baal",
+   "セイナン家": "House Seinan",
+   "サイナン家": "House Sainan",
+   "シンナン家": "House Shinnan"
+  },
+  "terms": {
+   "撃機": "war machine",
+   "撃族": "warrior clan",
+   "娘子軍": "Maiden Corps",
+   "金黒将軍": "Gold and Black General",
+   "軍師": "strategist"
+  },
+  "notes": "Keep the source's printed English subtitle STORY OF FROGISTON below the translated title. Kan writes a diary. Lido remembers serving Elnado. The machine and the clan share the name Ferre."
+ },
+ "Warrior Hearts in Love": {
+  "names": {
+   "黄桜左近": "Sakon Kizakura",
+   "池辺早紀": "Saki Ikebe",
+   "司馬菊乃": "Kikuno Shiba",
+   "ミヒャエル・グリューネシルト": "Michael Gruneschild",
+   "相模与力": "Yoriki Sagami",
+   "綾華": "Ayaka",
+   "不動桜": "Fudozakura",
+   "冴原": "Saehara",
+   "御田": "Mita"
+  },
+  "terms": {
+   "物": "Thing",
+   "語り": "Teller",
+   "物の怪": "ghost",
+   "邪剣": "heretic's sword"
+  },
+  "notes": "Things and Tellers preserve the separate parts of the title pun on monogatari. The lettering in the game font is ASCII. The two vows use the source's phonetic spellings and their meanings."
+ }
+}

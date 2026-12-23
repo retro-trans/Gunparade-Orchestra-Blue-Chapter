@@ -1,0 +1,113 @@
+{
+ "version": "0.1.8",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261215_221303_714550_v018_title.png",
+   "id": "title",
+   "mode": "Cold boot",
+   "choices": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261215_221315_149369_v018_kurano_proof_11155_006822_ea100a07_8b75a5bef8.png",
+   "id": "departure",
+   "mode": "proof",
+   "rows": [
+    "11155:006822",
+    "11155:00683f"
+   ],
+   "samples": {
+    "%001D": "Masatoshi Fukazawa",
+    "%001C": "Yasumitsu Wakamiya"
+   },
+   "approximateRightEdge": 509
+  },
+  {
+   "file": "20261215_221326_442557_v018_kurano_proof_11155_006105_ea100a07_1a400113d0.png",
+   "id": "confrontation",
+   "mode": "proof",
+   "rows": [
+    "11155:006105",
+    "11155:006118",
+    "11155:00612d"
+   ],
+   "samples": {
+    "%001D": "Masatoshi Fukazawa",
+    "%001A": "Yasumitsu Wakamiya"
+   },
+   "approximateRightEdge": 515
+  },
+  {
+   "file": "20261215_221337_856700_v018_kurano_proof_11163_001846_ea100a07_3c0b83e559.png",
+   "id": "suitor",
+   "mode": "proof",
+   "rows": [
+    "11163:001846",
+    "11163:00185f",
+    "11163:001870"
+   ],
+   "samples": {
+    "%001B": "Higashihara",
+    "%001C": "Shinoyama"
+   },
+   "approximateRightEdge": 443
+  },
+  {
+   "file": "20261215_221347_113829_v018_kurano_proof_11168_000ce6_ea100a07_1f889ac96b.png",
+   "id": "scipio",
+   "mode": "proof",
+   "rows": [
+    "11168:000ce6",
+    "11168:000cf1"
+   ],
+   "samples": {
+    "%348A": "Scipio",
+    "%348B": "Higashihara"
+   },
+   "approximateRightEdge": 398
+  },
+  {
+   "file": "20261215_221356_344079_v018_kurano_proof_11168_001257_ea100a07_99a56ee6a0.png",
+   "id": "setoguchi",
+   "mode": "proof",
+   "rows": [
+    "11168:001257"
+   ],
+   "samples": {
+    "%348C": "Higashihara"
+   },
+   "approximateRightEdge": 450
+  },
+  {
+   "file": "20261215_221407_065660_v018_kurano_proof_11185_0004b8_ea100a07_fb042a5077.png",
+   "id": "affection",
+   "mode": "proof",
+   "rows": [
+    "11185:0004b8",
+    "11185:0004d3",
+    "11185:0004e5"
+   ],
+   "samples": {
+    "%001B": "Higashihara",
+    "%001T": "360"
+   },
+   "approximateRightEdge": 376
+  }
+ ]
+}

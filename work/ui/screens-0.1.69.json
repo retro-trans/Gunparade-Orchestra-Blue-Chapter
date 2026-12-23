@@ -1,0 +1,120 @@
+{
+ "version": "0.1.69",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 via PINE. Cold boot followed by six opening-window layout proofs with sample substitutions. The roster uses a simulated five-guest group in the ISO script. The final layout shows a meal and its effects outside the shop.",
+ "screens": [
+  {
+   "file": "20261220_195724_858231_v0169_title.png",
+   "id": "title",
+   "ids": [],
+   "kind": "gameplay",
+   "label": "Cold boot title menu",
+   "rect": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261220_195810_036684_v0169_kurano_proof_11906_052ce7_ea100a07_7b756819da.png",
+   "id": "roster",
+   "ids": [
+    "11906:052ce7"
+   ],
+   "kind": "layout proof",
+   "label": "Guest list with duplicate surnames and diner description",
+   "rect": [
+    48,
+    333,
+    398,
+    79
+   ]
+  },
+  {
+   "file": "20261220_195821_543381_v0169_kurano_proof_11760_0014c8_ea100a07_01f7fe2346.png",
+   "id": "cat",
+   "ids": [
+    "11760:0014c8",
+    "11760:0014d5"
+   ],
+   "kind": "layout proof",
+   "label": "Long name in lunch invitation",
+   "rect": [
+    48,
+    333,
+    359,
+    79
+   ]
+  },
+  {
+   "file": "20261220_195834_044110_v0169_kurano_proof_11760_00492f_ea100a07_c01c38c70b.png",
+   "id": "frog",
+   "ids": [
+    "11760:00492f",
+    "11760:00494c",
+    "11760:00496b"
+   ],
+   "kind": "layout proof",
+   "label": "Saito's reaction to chicken",
+   "rect": [
+    48,
+    333,
+    361,
+    79
+   ]
+  },
+  {
+   "file": "20261220_195845_173851_v0169_kurano_proof_11760_005aeb_ea100a07_f08926e823.png",
+   "id": "kudo",
+   "ids": [
+    "11760:005aeb",
+    "11760:005afe"
+   ],
+   "kind": "layout proof",
+   "label": "Kudo's change of register",
+   "rect": [
+    48,
+    333,
+    301,
+    51
+   ]
+  },
+  {
+   "file": "20261220_195856_345990_v0169_kurano_proof_11760_00a12a_ea100a07_4fceb75044.png",
+   "id": "decline",
+   "ids": [
+    "11760:00a12a",
+    "11760:00a13b"
+   ],
+   "kind": "layout proof",
+   "label": "Long name in evasive reply",
+   "rect": [
+    48,
+    333,
+    414,
+    51
+   ]
+  },
+  {
+   "file": "20261220_195907_076865_v0169_kurano_proof_ee_2929a8_ea100a07_bdfa0029d3.png",
+   "id": "jumbo",
+   "ids": [
+    "ee:2929a8",
+    "ee:292b20"
+   ],
+   "kind": "layout proof",
+   "label": "Jumbo Set Meal and stat gains",
+   "rect": [
+    48,
+    333,
+    258,
+    51
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "source": "BMSGDB1.DBX, member 3257. Numbers refer to msgno. Where noted, member 3258 is the source.",
+ "terms": [
+  {
+   "jp": "ウェンディシステム",
+   "en": "Wendy System",
+   "msgno": 4476,
+   "source": "BMSGC31.DBX, member 3215",
+   "note": "Named component of Glory in this exchange. Mai also identifies it in Radiance in BMSGC50.DBX message 6984. Wendy spelling follows 12572:00c7da."
+  },
+  {
+   "jp": "センスオブワンダー",
+   "en": "sense of wonder",
+   "msgno": 9366,
+   "source": "BMSGC68.DBX, member 3252",
+   "note": "Shima's recurring phrase. See 11760:005326 and 11965:0030a5."
+  },
+  {
+   "jp": "ママン",
+   "en": "Maman",
+   "msgno": 9102,
+   "source": "BMSGC66.DBX, member 3250",
+   "note": "Shinoyama addresses Maman and Dad together. Compare 11742:0014d4 and 11897:001d47."
+  },
+  {
+   "jp": "加奈子",
+   "en": "Kanako",
+   "msgno": 8839,
+   "source": "BMSGC64.DBX, member 3248",
+   "note": "Otsuka addresses Kanako after victory and calls her name when dying. Matches memories.json."
+  },
+  {
+   "jp": "光輝号",
+   "en": "Radiance",
+   "msgno": 4608,
+   "source": "BMSGC32.DBX, member 3216",
+   "note": "Short form of Type 0 Radiance in 11929:01337d. Distinct from Glory in the preceding file."
+  },
+  {
+   "jp": "グリフ",
+   "en": "vision",
+   "msgno": 4212,
+   "source": "BMSGC29.DBX, member 3213",
+   "note": "A pilot's dreamlike experience while linked to the machine. Descriptive wording pending confirmation of an official English name. Compare https://nazomoe.pun.jp/mw/index.php?title=%E5%A3%AB%E9%AD%82%E5%8F%B7"
+  },
+  {
+   "jp": "マルトク兵器",
+   "en": "Marutoku weapon",
+   "msgno": 9,
+   "note": "Keep the designation. Compare https://w.atwiki.jp/gpo_white/pages/99.html"
+  },
+  {
+   "jp": "超Ｈ目標",
+   "en": "Hecatoncheir",
+   "msgno": 41,
+   "note": "SMSGDB1.DBX message 28 identifies the Super H target by name. Matches briefings.json."
+  },
+  {
+   "jp": "コガ",
+   "en": "Koga",
+   "msgno": 114,
+   "note": "Kaen Yuki's partner."
+  },
+  {
+   "jp": "愛ボールセンサーマーク１",
+   "en": "Mark I Loveball Sensor",
+   "msgno": 155,
+   "note": "Wordplay on the Mark I Eyeball. Compare https://w.atwiki.jp/wiki3_hope/pages/176.html"
+  },
+  {
+   "jp": "バルト",
+   "en": "Balt",
+   "msgno": 173,
+   "note": "Huang's partner. Provisional spelling. See https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+  },
+  {
+   "jp": "グリンガム",
+   "en": "Gringam",
+   "msgno": 180,
+   "note": "Kenji Gen's partner. Matches gt_miki."
+  },
+  {
+   "jp": "リューン",
+   "en": "Ryun",
+   "msgno": 226,
+   "note": "Provisional spelling of the being in the pact."
+  },
+  {
+   "jp": "たんぽぽ",
+   "en": "Dandelion",
+   "msgno": 236,
+   "note": "Keep the capitalization used in the story."
+  },
+  {
+   "jp": "防衛拠点",
+   "en": "stronghold",
+   "msgno": 21,
+   "source": "SMSGDB1.DBX"
+  },
+  {
+   "jp": "突破",
+   "en": "Break Through",
+   "msgno": 15,
+   "source": "SMSGDB1.DBX",
+   "note": "Confirm against the live command menu."
+  },
+  {
+   "jp": "司令ユニット",
+   "en": "command unit",
+   "msgno": 12,
+   "source": "SMSGDB1.DBX"
+  },
+  {
+   "jp": "衛生官",
+   "en": "medic",
+   "msgno": 10,
+   "source": "SMSGDB1.DBX"
+  },
+  {
+   "jp": "主計兵",
+   "en": "quartermaster",
+   "msgno": 31,
+   "source": "SMSGDB1.DBX"
+  }
+ ]
+}

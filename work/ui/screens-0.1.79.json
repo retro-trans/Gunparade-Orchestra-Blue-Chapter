@@ -1,0 +1,232 @@
+{
+ "version": "0.1.79",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live strategy meetings.",
+ "screens": [
+  {
+   "file": "20261220_225724_186068_v0179_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_225813_111001_v0179_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_225840_093867_v0179_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_225853_134973_v0179_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "opening",
+   "label": "Strategy meeting opening",
+   "ids": [
+    "11748:0000a7"
+   ],
+   "file": "20261220_225925_126971_v0179_kurano_proof_11748_0000a7_ea100a07_2742a938e8.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "maintenance",
+   "label": "Urgent repairs before combat",
+   "ids": [
+    "11748:007eee",
+    "11748:007f15",
+    "11748:007f38"
+   ],
+   "file": "20261220_225940_531895_v0179_kurano_proof_11748_007eee_ea100a07_44d24c022e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "motion",
+   "label": "Named proposer",
+   "ids": [
+    "11748:00a416",
+    "11748:00a434"
+   ],
+   "file": "20261220_225955_969945_v0179_kurano_proof_11748_00a416_ea100a07_f2401fc431.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "against",
+   "label": "Eris votes against the motion",
+   "ids": [
+    "11748:00f25f",
+    "11748:00f26a"
+   ],
+   "file": "20261220_230008_482917_v0179_kurano_proof_11748_00f25f_ea100a07_b02cf1803d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "assign",
+   "label": "Orders for a front-line soldier and a mechanic",
+   "ids": [
+    "11748:010d7a",
+    "11748:010d8e",
+    "11748:010da2"
+   ],
+   "file": "20261220_230024_373936_v0179_kurano_proof_11748_010d7a_ea100a07_6d59455855.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "dress",
+   "label": "Next school uniform",
+   "ids": [
+    "11748:010e16",
+    "11748:010e28",
+    "11748:010e39"
+   ],
+   "file": "20261220_230040_681740_v0179_kurano_proof_11748_010e16_ea100a07_7761dd73ca.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "discipline",
+   "label": "Discipline motion for two people",
+   "ids": [
+    "11748:026a53",
+    "11748:026a68"
+   ],
+   "file": "20261220_230058_415469_v0179_kurano_proof_11748_026a53_ea100a07_543ea0fd90.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "none",
+   "label": "No motion and the group reaction",
+   "ids": [
+    "11748:02cec3"
+   ],
+   "file": "20261220_230114_471481_v0179_kurano_proof_11748_02cec3_ea100a07_57b147400f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "trade",
+   "label": "Full names in a reassignment vote",
+   "ids": [
+    "11748:02e72f",
+    "11748:02e740"
+   ],
+   "file": "20261220_230127_742905_v0179_kurano_proof_11748_02e72f_ea100a07_fd37869d9d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "uniform",
+   "label": "Proposed new uniform",
+   "ids": [
+    "11748:031d01",
+    "11748:031d11"
+   ],
+   "file": "20261220_230142_662363_v0179_kurano_proof_11748_031d01_ea100a07_2481decfb1.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261220_230202_269179_v0179_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

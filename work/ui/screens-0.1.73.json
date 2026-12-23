@@ -1,0 +1,275 @@
+{
+ "version": "0.1.73",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height. Illustration rectangles enclose the translated labels. For individual cells in 640 by 448 texture space see lesson.json.",
+ "route": "Muted PCSX2 via PINE. New Game, no transfer, Stargazing, Kurano. The first capture labeled dedication shows June 1. Only the fully printed dedication serves as the anchor. Temporary previews test the first illustrated page outside the live guide menu.",
+ "narrationRect": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261220_213029_722630_v0173_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_213058_995174_v0173_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_213131_215212_v0173_dedication.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_213144_243109_v0173_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_213230_379594_v0173_lesson_301.png",
+   "id": 301,
+   "path": "tutorial/tu_gakuen_001.tm2",
+   "label": "School HUD and stat callouts",
+   "kind": "temporary illustration proof",
+   "first": "11880:002205",
+   "last": "11880:002230",
+   "rect": [
+    18,
+    22,
+    606,
+    275
+   ]
+  },
+  {
+   "file": "20261220_213247_679545_v0173_lesson_307.png",
+   "id": 307,
+   "path": "tutorial/tu_gakuen_007.tm2",
+   "label": "Student stats",
+   "kind": "temporary illustration proof",
+   "first": "11880:003a22",
+   "last": "11880:003a7c",
+   "rect": [
+    137,
+    27,
+    326,
+    272
+   ]
+  },
+  {
+   "file": "20261220_213257_784781_v0173_lesson_309.png",
+   "id": 309,
+   "path": "tutorial/tu_gakuen_009.tm2",
+   "label": "Group commands and R1",
+   "kind": "temporary illustration proof",
+   "first": "11880:003fb8",
+   "last": "11880:003fe7",
+   "rect": [
+    144,
+    30,
+    326,
+    269
+   ]
+  },
+  {
+   "file": "20261220_213315_549723_v0173_lesson_312.png",
+   "id": 312,
+   "path": "tutorial/tu_gakuen_012.tm2",
+   "label": "Class timetable",
+   "kind": "temporary illustration proof",
+   "first": "11880:005346",
+   "last": "11880:005346",
+   "rect": [
+    144,
+    30,
+    321,
+    269
+   ]
+  },
+  {
+   "file": "20261220_213327_467091_v0173_lesson_315.png",
+   "id": 315,
+   "path": "tutorial/tu_gakuen_015.tm2",
+   "label": "Relationship ratings",
+   "kind": "temporary illustration proof",
+   "first": "11880:006b79",
+   "last": "11880:006bb5",
+   "rect": [
+    144,
+    30,
+    355,
+    269
+   ]
+  },
+  {
+   "file": "20261220_213337_260955_v0173_lesson_317.png",
+   "id": 317,
+   "path": "tutorial/tu_gakuen_017.tm2",
+   "label": "Look command",
+   "kind": "temporary illustration proof",
+   "first": "11880:008ff4",
+   "last": "11880:009007",
+   "rect": [
+    212,
+    200,
+    222,
+    99
+   ]
+  },
+  {
+   "file": "20261220_213348_537027_v0173_lesson_324.png",
+   "id": 324,
+   "path": "tutorial/tu_gakuen_024.tm2",
+   "label": "Traits and conditions",
+   "kind": "temporary illustration proof",
+   "first": "11880:00eb59",
+   "last": "11880:00ebad",
+   "rect": [
+    27,
+    27,
+    390,
+    272
+   ]
+  },
+  {
+   "file": "20261220_213357_779976_v0173_lesson_325.png",
+   "id": 325,
+   "path": "tutorial/tu_gakuen_030.tm2",
+   "label": "Cast and biography",
+   "kind": "temporary illustration proof",
+   "first": "11880:00cbb7",
+   "last": "11880:00cbb7",
+   "rect": [
+    144,
+    30,
+    342,
+    269
+   ]
+  },
+  {
+   "file": "20261220_213409_797593_v0173_lesson_329.png",
+   "id": 329,
+   "path": "tutorial/tu_kunren_001.tm2",
+   "label": "Skill levels",
+   "kind": "temporary illustration proof",
+   "first": "11881:000844",
+   "last": "11881:000871",
+   "rect": [
+    137,
+    27,
+    336,
+    272
+   ]
+  },
+  {
+   "file": "20261220_213422_038844_v0173_lesson_332.png",
+   "id": 332,
+   "path": "tutorial/tu_kunren_004.tm2",
+   "label": "Training success",
+   "kind": "temporary illustration proof",
+   "first": "11881:001351",
+   "last": "11881:0013af",
+   "rect": [
+    180,
+    122,
+    276,
+    96
+   ]
+  },
+  {
+   "file": "20261220_213433_752282_v0173_lesson_336.png",
+   "id": 336,
+   "path": "tutorial/tu_kunren_008.tm2",
+   "label": "Fitness training clock",
+   "kind": "temporary illustration proof",
+   "first": "11881:003456",
+   "last": "11881:0034b0",
+   "rect": [
+    134,
+    30,
+    370,
+    266
+   ]
+  },
+  {
+   "file": "20261220_213444_377904_v0173_lesson_340.png",
+   "id": 340,
+   "path": "tutorial/tu_kunren_012.tm2",
+   "label": "Books and knowledge",
+   "kind": "temporary illustration proof",
+   "first": "11881:004994",
+   "last": "11881:0049c1",
+   "rect": [
+    144,
+    30,
+    326,
+    269
+   ]
+  },
+  {
+   "file": "20261220_213454_576398_v0173_lesson_343.png",
+   "id": 343,
+   "path": "tutorial/tu_kunren_015.tm2",
+   "label": "Comms Room computer",
+   "kind": "temporary illustration proof",
+   "first": "11881:0087a7",
+   "last": "11881:0087d0",
+   "rect": [
+    134,
+    30,
+    370,
+    266
+   ]
+  },
+  {
+   "file": "20261220_213506_596321_v0173_lesson_348.png",
+   "id": 348,
+   "path": "tutorial/tu_kunren_020.tm2",
+   "label": "Dexterity training",
+   "kind": "temporary illustration proof",
+   "first": "11881:003f19",
+   "last": "11881:003f73",
+   "rect": [
+    134,
+    30,
+    370,
+    266
+   ]
+  }
+ ]
+}

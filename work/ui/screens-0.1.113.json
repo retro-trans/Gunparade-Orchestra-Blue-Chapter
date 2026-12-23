@@ -1,0 +1,159 @@
+{
+ "version": "0.1.113",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Scene previews use a temporary background command and a blank text panel. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_070802_849714_v01113_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_070836_620620_v01113_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_070855_939023_v01113_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_070906_341045_v01113_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "scene_76",
+   "member": 76,
+   "label": "Karaoke Contest",
+   "rect": [
+    181,
+    54,
+    265,
+    101
+   ],
+   "kind": "temporary background preview",
+   "file": "20261221_070934_074645_v01113_scene_76.png"
+  },
+  {
+   "id": "scene_96",
+   "member": 96,
+   "label": "Graduation Ceremony",
+   "rect": [
+    176,
+    118,
+    281,
+    41
+   ],
+   "kind": "temporary background preview",
+   "file": "20261221_071039_143146_v01113_scene_96.png"
+  },
+  {
+   "id": "scene_101",
+   "member": 101,
+   "label": "Lord Kiyomasa",
+   "rect": [
+    329,
+    311,
+    30,
+    98
+   ],
+   "kind": "temporary background preview",
+   "file": "20261221_070957_747704_v01113_scene_101.png"
+  },
+  {
+   "id": "scene_116",
+   "member": 116,
+   "label": "Potato Chips",
+   "rect": [
+    228,
+    294,
+    156,
+    86
+   ],
+   "kind": "temporary background preview",
+   "file": "20261221_071006_289744_v01113_scene_116.png"
+  },
+  {
+   "id": "scene_187",
+   "member": 187,
+   "label": "Report Card",
+   "rect": [
+    476,
+    246,
+    96,
+    48
+   ],
+   "kind": "temporary background preview",
+   "secondLabel": "Do the sums.",
+   "secondRect": [
+    80,
+    143,
+    80,
+    30
+   ],
+   "file": "20261221_071014_893806_v01113_scene_187.png"
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_071048_468239_v01113_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "version": "0.1.1",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate x, y, width, height in capture pixels from top left. JP marks pending work. Proof previews use the cached opening window from 0.1.0.",
+ "screens": [
+  {
+   "id": "date",
+   "file": "20261215_202007_924650_v011_verified_date.png",
+   "regions": {"date": [0,214,640,52]}
+  },
+  {
+   "id": "dedication",
+   "file": "20261215_202035_381932_v011_dedication.png",
+   "regions": {"dedication": [48,98,544,228]}
+  },
+  {
+   "id": "12572:006030",
+   "file": "20261215_202130_597730_v011_kurano_proof_12572_006030_4f64f1d13a.png",
+   "proof": true,
+   "regions": {"narration": [48,326,544,92]}
+  },
+  {
+   "id": "13205:0000ce",
+   "file": "20261215_202142_248020_v011_kurano_proof_13205_0000ce_dcaec1466e.png",
+   "proof": true,
+   "regions": {"narration": [48,326,544,92]}
+  },
+  {
+   "file": "20261215_201616_631675_v011_cold_title.png",
+   "id": "boot",
+   "regions": {
+    "console": [
+     31,
+     24,
+     574,
+     430
+    ]
+   }
+  },
+  {
+   "file": "20261215_201820_840465_v011_verified_title.png",
+   "id": "title",
+   "regions": {
+    "menu": [
+     48,
+     68,
+     192,
+     78
+    ]
+   }
+  },
+  {
+   "file": "20261215_201835_315543_v011_transfer_ready.png",
+   "id": "transfer",
+   "regions": {
+    "prompt": [
+     48,
+     354,
+     387,
+     68
+    ],
+    "choice": [
+     447,
+     354,
+     115,
+     68
+    ]
+   }
+  },
+  {
+   "file": "20261215_201843_192433_v011_story.png",
+   "id": "story",
+   "regions": {
+    "choice": [
+     48,
+     68,
+     356,
+     35
+    ],
+    "help": [
+     48,
+     354,
+     544,
+     68
+    ]
+   }
+  },
+  {
+   "file": "20261215_201857_018866_v011_cast.png",
+   "id": "cast",
+   "regions": {
+    "name": [
+     174,
+     85,
+     249,
+     36
+    ],
+    "role_JP": [
+     69,
+     84,
+     84,
+     40
+    ],
+    "legend_JP": [
+     117,
+     430,
+     370,
+     38
+    ]
+   }
+  },
+  {
+   "file": "20261215_201909_392572_v011_confirm.png",
+   "id": "confirm",
+   "regions": {
+    "roles_JP": [
+     61,
+     81,
+     102,
+     79
+    ],
+    "values": [
+     178,
+     80,
+     323,
+     84
+    ],
+    "prompt": [
+     48,
+     354,
+     387,
+     68
+    ]
+   }
+  },
+  {
+   "file": "20261215_201406_572830_v011_proof_12572_006030_4f64f1d13a.png",
+   "id": "12572:006030",
+   "proof": true,
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ]
+   }
+  },
+  {
+   "file": "20261215_201416_502647_v011_proof_12572_00aed2_d337d2b381.png",
+   "id": "12572:00aed2",
+   "proof": true,
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ]
+   }
+  },
+  {
+   "file": "20261215_201425_593514_v011_proof_13217_000b5f_ab556ad477.png",
+   "id": "13217:000b5f",
+   "proof": true,
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ]
+   }
+  }
+ ]
+}

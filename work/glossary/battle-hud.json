@@ -1,0 +1,48 @@
+{
+ "source": "SCPS-15110 PARTS2, MOJI, MOJI02 and RSLFONT0. Compare briefings.json, battlefields.json and the original unit lookup table at file offsets 0x2C0A10 to 0x2C1650.",
+ "orders": {
+  "攻撃": "Attack",
+  "偵察": "Recon",
+  "追従": "Follow",
+  "追跡": "Chase",
+  "補給": "Supply",
+  "治療": "Heal",
+  "通常": "Norm",
+  "待機": "Hold",
+  "警戒": "Alert",
+  "撤退": "Retreat",
+  "突破": "Rush",
+  "呼戻": "Recall",
+  "同調": "Sync"
+ },
+ "hud": {
+  "目標撃破": "Targets Down",
+  "移動成功": "Moved",
+  "救助成功": "Rescued",
+  "敵突破": "Foes Past",
+  "残時間": "Time Left",
+  "防衛拠点": "Defense Base",
+  "撤退成功": "Retreated",
+  "友軍使用率": "Ally Share",
+  "獲得経験値": "EXP Earned",
+  "獲得発言力": "Clout Earned",
+  "撃破ユニット": "Units Defeated",
+  "作戦終了": "Mission Over"
+ },
+ "units": {
+  "アンフィスバエナ": "Amphisbaena",
+  "グレーターデーモン": "Greater Demon",
+  "ベヒモス": "Behemoth",
+  "ペンタ第５世代": "Penta 5",
+  "ロック": "Roc",
+  "ワイト": "Wight",
+  "ナイトメア": "Nightmare",
+  "スケルトン": "Skeleton",
+  "キメラ": "Chimera",
+  "ヴィーヴル": "Vouivre"
+ },
+ "notes": [
+  "Chase is the short command. Pursuit is the tactical priority.",
+  "The tiny enemy labels use common abbreviations. Vouivre, SW Zombie and E. FOX are provisional."
+ ]
+}

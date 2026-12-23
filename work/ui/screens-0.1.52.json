@@ -1,0 +1,1082 @@
+{
+ "version": "0.1.52",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Only entries marked layout proof use temporary 0.1.4 narration. Other images are from a 0.1.52 cold boot, including branches from same-build checkpoints.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261216_082119_551554_v0152_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "80FC5347"
+  },
+  {
+   "file": "20261216_082134_756064_v0152_transfer.png",
+   "id": "transfer",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082145_138162_v0152_cast.png",
+   "id": "cast",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082157_664105_v0152_kurano.png",
+   "id": "kurano",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082217_764840_v0152_opening.png",
+   "id": "opening",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082235_183738_v0152_date.png",
+   "id": "date",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_082248_938919_v0152_prologue.png",
+   "id": "prologue",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_082256_371046_v0152_intro_skip.png",
+   "id": "intro_skip",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082311_901107_v0152_morning.png",
+   "id": "morning",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082321_466336_v0152_teacher.png",
+   "id": "teacher",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_082341_575312_v0152_school.png",
+   "id": "school",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_082350_404708_v0152_street.png",
+   "id": "street",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_082401_253502_v0152_osako.png",
+   "id": "osako",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_082411_881053_v0152_class.png",
+   "id": "class",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082426_628048_v0152_meet.png",
+   "id": "meet",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082449_334192_v0152_meeting.png",
+   "id": "meeting",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082504_408661_v0152_introductions.png",
+   "id": "introductions",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082529_304947_v0152_first_class.png",
+   "id": "first_class",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082555_500245_v0152_briefing.png",
+   "id": "briefing",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082620_560699_v0152_geography.png",
+   "id": "geography",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082704_838312_v0152_platoon.png",
+   "id": "platoon",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082724_417363_v0152_orientation.png",
+   "id": "orientation",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082745_488063_v0152_campus.png",
+   "id": "campus",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082756_859262_v0152_campus_map.png",
+   "id": "campus_map",
+   "mode": "0.1.52 gameplay",
+   "map": [
+    302,
+    52,
+    296,
+    375
+   ]
+  },
+  {
+   "file": "20261216_082809_614212_v0152_campus_button.png",
+   "id": "campus_button",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082822_453869_v0152_map_instruction.png",
+   "id": "map_instruction",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "note": "SELECT icon, CS150 row 886"
+  },
+  {
+   "file": "20261216_082833_774605_v0152_classroom.png",
+   "id": "classroom",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082845_553086_v0152_lessons.png",
+   "id": "lessons",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_082858_300081_v0152_lesson_prompt.png",
+   "id": "lesson_prompt",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ]
+  },
+  {
+   "file": "20261216_082911_113120_v0152_lesson_confirm.png",
+   "id": "lesson_confirm",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_082921_356769_v0152_lesson_result.png",
+   "id": "lesson_result",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082930_410819_v0152_after_lesson.png",
+   "id": "after_lesson",
+   "mode": "0.1.52 gameplay",
+   "results": [
+    72,
+    329,
+    452,
+    87
+   ]
+  },
+  {
+   "file": "20261216_082941_336149_v0152_class_end.png",
+   "id": "class_end",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_082954_977542_v0152_lunch_break.png",
+   "id": "lunch_break",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_083006_508543_v0152_lunch.png",
+   "id": "lunch",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_083016_440567_v0152_free_time.png",
+   "id": "free_time",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_083024_461537_v0152_lunch_room.png",
+   "id": "lunch_room",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_083035_059931_v0152_lunch_class.png",
+   "id": "lunch_class",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_083043_634575_v0152_lunch_talk.png",
+   "id": "lunch_talk",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_083226_365941_v0152_yukari.png",
+   "id": "yukari",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ]
+  },
+  {
+   "file": "20261216_083237_655543_v0152_intro_choice.png",
+   "id": "intro_choice",
+   "mode": "0.1.52 gameplay"
+  },
+  {
+   "file": "20261216_083246_560515_v0152_talk_again.png",
+   "id": "talk_again",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ]
+  },
+  {
+   "file": "20261216_083258_402509_v0152_friend.png",
+   "id": "friend",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_083306_063456_v0152_next_talk.png",
+   "id": "next_talk",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_083327_271283_v0152_talk2.png",
+   "id": "talk2",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_083334_817732_v0152_contact.png",
+   "id": "contact",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ]
+  },
+  {
+   "file": "20261216_083344_461556_v0152_contact2.png",
+   "id": "contact2",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "partial": true
+  },
+  {
+   "file": "20261216_083356_882644_v0152_contact3.png",
+   "id": "contact3",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "partial": true
+  },
+  {
+   "file": "20261216_083403_246327_v0152_contact4.png",
+   "id": "contact4",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ]
+  },
+  {
+   "file": "20261216_083415_092140_v0152_contact_end.png",
+   "id": "contact_end",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_083424_292294_v0152_square.png",
+   "id": "square",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ],
+   "heading": [
+    36,
+    16,
+    110,
+    28
+   ]
+  },
+  {
+   "file": "20261216_083435_210263_v0152_triangle.png",
+   "id": "triangle",
+   "mode": "0.1.52 gameplay",
+   "clout": [
+    445,
+    345,
+    74,
+    30
+   ]
+  },
+  {
+   "file": "20261216_083447_755791_v0152_talk3.png",
+   "id": "talk3",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_083459_530662_v0152_intro1.png",
+   "id": "intro1",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_083510_862617_v0152_intro11.png",
+   "id": "intro11",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_083522_838762_v0152_intro12.png",
+   "id": "intro12",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_083542_837389_v0152_retry.png",
+   "id": "retry",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "partial": true
+  },
+  {
+   "file": "20261216_083554_874733_v0152_retry2.png",
+   "id": "retry2",
+   "mode": "0.1.52 gameplay",
+   "choices": [
+    36,
+    17,
+    514,
+    275
+   ],
+   "help": [
+    49,
+    350,
+    545,
+    65
+   ],
+   "note": "13002:0045a5 clipped after 19 bytes before ellipsis on unselected line"
+  },
+  {
+   "file": "20261216_083615_849005_v0152_chat.png",
+   "id": "chat",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261216_083651_519236_v0152_chat2.png",
+   "id": "chat2",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "partial": true
+  },
+  {
+   "file": "20261216_083723_914607_v0152_chat3.png",
+   "id": "chat3",
+   "mode": "0.1.52 gameplay",
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "dialogue": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "partial": true
+  },
+  {
+   "file": "20261216_083753_016916_v0152_chat4.png",
+   "id": "chat4",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_083809_823993_v0152_command.png",
+   "id": "command",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_083821_899917_v0152_command2.png",
+   "id": "command2",
+   "mode": "0.1.52 gameplay",
+   "narration": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "file": "20261216_083831_016819_v0152_found.png",
+   "id": "found",
+   "mode": "0.1.52 gameplay",
+   "location": [
+    488,
+    17,
+    152,
+    36
+   ],
+   "stats": [
+    440,
+    350,
+    198,
+    115
+   ]
+  },
+  {
+   "file": "20261216_083851_362507_v0152_kurano_proof_11833_0007f4_ea100a07_83286ebc9e.png",
+   "ids": [
+    "11833:0007f4"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    390,
+    23
+   ]
+  },
+  {
+   "file": "20261216_083902_715009_v0152_kurano_proof_11833_001012_ea100a07_1d016c4aa8.png",
+   "ids": [
+    "11833:001012",
+    "11833:00102f"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    408,
+    51
+   ]
+  },
+  {
+   "file": "20261216_083912_432809_v0152_kurano_proof_11833_001194_ea100a07_f85eef431f.png",
+   "ids": [
+    "11833:001194"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    244,
+    23
+   ]
+  },
+  {
+   "file": "20261216_083923_439579_v0152_kurano_proof_11833_0011cb_ea100a07_ec251737b1.png",
+   "ids": [
+    "11833:0011cb",
+    "11833:0011d7"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    414,
+    51
+   ]
+  },
+  {
+   "file": "20261216_083933_349876_v0152_kurano_proof_11833_001231_ea100a07_f0c34acedd.png",
+   "ids": [
+    "11833:001231"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    300,
+    23
+   ]
+  },
+  {
+   "file": "20261216_083943_965608_v0152_kurano_proof_11833_0014f9_ea100a07_a0a7160c94.png",
+   "ids": [
+    "11833:0014f9",
+    "11833:00150e"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    300,
+    51
+   ]
+  },
+  {
+   "file": "20261216_083953_584556_v0152_kurano_proof_11833_001929_ea100a07_f46c67f4dc.png",
+   "ids": [
+    "11833:001929"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    72,
+    23
+   ]
+  },
+  {
+   "file": "20261216_084005_816433_v0152_kurano_proof_11833_001cd1_ea100a07_ea3a6bae77.png",
+   "ids": [
+    "11833:001cd1",
+    "11833:001ce2",
+    "11833:001d09"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    450,
+    79
+   ]
+  },
+  {
+   "file": "20261216_084015_922051_v0152_kurano_proof_11833_001da5_ea100a07_2571a06eab.png",
+   "ids": [
+    "11833:001da5"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    418,
+    23
+   ]
+  },
+  {
+   "file": "20261216_084028_225117_v0152_kurano_proof_11833_001fc8_ea100a07_f85ef8129f.png",
+   "ids": [
+    "11833:001fc8",
+    "11833:001fed",
+    "11833:002010"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    442,
+    79
+   ]
+  },
+  {
+   "file": "20261216_084040_350369_v0152_kurano_proof_11833_0020d4_ea100a07_85a75c5141.png",
+   "ids": [
+    "11833:0020d4",
+    "11833:0020eb",
+    "11833:002100"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    422,
+    79
+   ]
+  },
+  {
+   "file": "20261216_084052_113998_v0152_kurano_proof_11833_00275f_ea100a07_c3045fd31f.png",
+   "ids": [
+    "11833:00275f",
+    "11833:002782"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    406,
+    51
+   ]
+  },
+  {
+   "file": "20261216_084101_971415_v0152_kurano_proof_11833_002828_ea100a07_efc5e5341c.png",
+   "ids": [
+    "11833:002828",
+    "11833:00283f"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    196,
+    51
+   ]
+  }
+ ]
+}

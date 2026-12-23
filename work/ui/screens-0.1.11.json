@@ -1,0 +1,144 @@
+{
+ "version": "0.1.11",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261215_225430_098600_v0111_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "BCE79653"
+  },
+  {
+   "file": "20261215_225502_347545_v0111_kurano_proof_11242_000387_ea100a07_c52b953054.png",
+   "ids": [
+    "11242:000387",
+    "11242:0003a0",
+    "11242:0003d1"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    327,
+    78
+   ]
+  },
+  {
+   "file": "20261215_225512_841946_v0111_kurano_proof_11244_0005db_ea100a07_2a6f09924b.png",
+   "ids": [
+    "11244:0005db",
+    "11244:0005fa",
+    "11244:00060c"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    275,
+    78
+   ]
+  },
+  {
+   "file": "20261215_225523_530838_v0111_kurano_proof_11246_000332_ea100a07_ffbc618b05.png",
+   "ids": [
+    "11246:000332",
+    "11246:000361",
+    "11246:000382"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    386,
+    78
+   ]
+  },
+  {
+   "file": "20261215_225533_323080_v0111_kurano_proof_11254_00259f_ea100a07_e94d904d3b.png",
+   "ids": [
+    "11254:00259f",
+    "11254:0025b9"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    348,
+    50
+   ]
+  },
+  {
+   "file": "20261215_225543_450492_v0111_kurano_proof_11260_0025f4_ea100a07_66c920fd40.png",
+   "ids": [
+    "11260:0025f4",
+    "11260:002609",
+    "11260:002620"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    281,
+    78
+   ]
+  },
+  {
+   "file": "20261215_225620_455196_v0111_kurano_proof_11288_000409_ea100a07_b483b026ab.png",
+   "ids": [
+    "11288:000409",
+    "11288:000424",
+    "11288:000436"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    332,
+    78
+   ]
+  },
+  {
+   "file": "20261215_225643_285045_v0111_note.png",
+   "ids": [
+    "11262:002d2a"
+   ],
+   "kind": "manual capture after preview timeout",
+   "bounds": [
+    48,
+    333,
+    301,
+    24
+   ]
+  },
+  {
+   "file": "20261215_225659_412406_v0111_kurano_proof_11262_002d2a_ea100a07_404ea395ed.png",
+   "ids": [
+    "11262:002d2a"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    301,
+    24
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "version": "0.1.87",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live TV broadcasts.",
+ "screens": [
+  {
+   "file": "20261221_014606_453207_v0187_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_014631_177992_v0187_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_014650_656869_v0187_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_014701_639094_v0187_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "watch",
+   "label": "Current program from the menu",
+   "ids": [
+    "11858:0000af"
+   ],
+   "file": "20261221_014724_238166_v0187_kurano_proof_11858_0000af_ea100a07_454003d0c2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "missed",
+   "label": "Missing the beginning",
+   "ids": [
+    "11858:000639",
+    "11858:000660"
+   ],
+   "file": "20261221_014735_960242_v0187_kurano_proof_11858_000639_ea100a07_6ef55b7004.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "opening",
+   "label": "Sea Parade March title",
+   "ids": [
+    "11858:000a07",
+    "11858:000a2c"
+   ],
+   "file": "20261221_014746_564660_v0187_kurano_proof_11858_000a07_ea100a07_964f4b01da.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "dead_end",
+   "label": "Kuresato on the Dead End",
+   "ids": [
+    "11858:00dc08",
+    "11858:00dc21",
+    "11858:00dc48"
+   ],
+   "file": "20261221_014759_772511_v0187_kurano_proof_11858_00dc08_ea100a07_08e3bdf9cc.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "sword",
+   "label": "The apparition in the swamp",
+   "ids": [
+    "11858:0107c5",
+    "11858:0107f6",
+    "11858:01081f"
+   ],
+   "file": "20261221_014812_984056_v0187_kurano_proof_11858_0107c5_ea100a07_141ebefa58.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "diary",
+   "label": "Kan corrects her own spelling",
+   "ids": [
+    "11858:017cde",
+    "11858:017d0d"
+   ],
+   "file": "20261221_014825_097557_v0187_kurano_proof_11858_017cde_ea100a07_c3679eae97.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "tellers",
+   "label": "Introduction to the Tellers",
+   "ids": [
+    "11858:025290",
+    "11858:0252ad",
+    "11858:0252d4"
+   ],
+   "file": "20261221_014837_390626_v0187_kurano_proof_11858_025290_ea100a07_9ce1a95df2.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "children",
+   "label": "Children's refrain",
+   "ids": [
+    "11858:02c153",
+    "11858:02c16c",
+    "11858:02c183"
+   ],
+   "file": "20261221_014848_345958_v0187_kurano_proof_11858_02c153_ea100a07_8260e782f4.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "foil",
+   "label": "Yoriki's repeated complaint",
+   "ids": [
+    "11858:02e3aa"
+   ],
+   "file": "20261221_015019_519698_v0187_kurano_proof_11858_02e3aa_ea100a07_d8d02ce5c8.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_015036_543679_v0187_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

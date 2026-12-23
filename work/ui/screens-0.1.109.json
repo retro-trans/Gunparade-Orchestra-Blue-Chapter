@@ -1,0 +1,462 @@
+{
+ "version": "0.1.109",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication, then the classroom. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_061507_734913_v01109_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_061533_062128_v01109_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_061552_452012_v01109_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_061602_738063_v01109_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "intro",
+   "label": "Walking to school",
+   "rect": [
+    32,
+    325,
+    576,
+    95
+   ],
+   "kind": "gameplay",
+   "file": "20261221_061619_962856_v01109_intro.png"
+  },
+  {
+   "id": "welcome",
+   "label": "Osako welcomes Kurano",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_061758_840634_v01109_welcome.png"
+  },
+  {
+   "id": "village",
+   "label": "Classroom introduction",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_061823_445615_v01109_village.png"
+  },
+  {
+   "id": "class",
+   "label": "Homeroom",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_061847_611588_v01109_class.png"
+  },
+  {
+   "id": "briefing",
+   "label": "Kurano becomes commander",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_061914_393850_v01109_briefing.png"
+  },
+  {
+   "id": "morning",
+   "label": "SELECT icon and campus map instructions",
+   "rect": [
+    30,
+    272,
+    580,
+    148
+   ],
+   "kind": "gameplay",
+   "file": "20261221_061954_340554_v01109_morning.png"
+  },
+  {
+   "id": "map",
+   "label": "Attend Class choices and help",
+   "rect": [
+    14,
+    15,
+    575,
+    405
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062013_745305_v01109_map.png"
+  },
+  {
+   "id": "classes",
+   "label": "Thursday subjects through period 4",
+   "rect": [
+    29,
+    321,
+    581,
+    99
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062025_136191_v01109_classes.png"
+  },
+  {
+   "id": "aftermath",
+   "label": "English stat labels, changes and totals",
+   "rect": [
+    38,
+    293,
+    510,
+    128
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062041_539759_v01109_aftermath.png"
+  },
+  {
+   "id": "noon",
+   "label": "Military, World and Gossip",
+   "rect": [
+    39,
+    288,
+    490,
+    133
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062052_488953_v01109_noon.png"
+  },
+  {
+   "id": "knowledge",
+   "label": "History",
+   "rect": [
+    39,
+    288,
+    490,
+    85
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062100_574288_v01109_knowledge.png"
+  },
+  {
+   "id": "lunch",
+   "label": "Fitness, Charm and Dexterity",
+   "rect": [
+    39,
+    288,
+    490,
+    133
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062110_491554_v01109_lunch.png"
+  },
+  {
+   "id": "bell",
+   "label": "End of morning classes",
+   "rect": [
+    30,
+    323,
+    580,
+    99
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062123_443817_v01109_bell.png"
+  },
+  {
+   "id": "hungry",
+   "label": "Meal tutorial",
+   "rect": [
+    30,
+    323,
+    580,
+    99
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062139_017080_v01109_hungry.png"
+  },
+  {
+   "id": "food",
+   "label": "Classroom HUD after lunch bell",
+   "rect": [
+    0,
+    350,
+    640,
+    118
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062148_338732_v01109_food.png"
+  },
+  {
+   "id": "triangle",
+   "label": "Main status page",
+   "rect": [
+    12,
+    12,
+    374,
+    413
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062155_559418_v01109_triangle.png"
+  },
+  {
+   "id": "manga",
+   "label": "Item title and manga description",
+   "rect": [
+    12,
+    105,
+    364,
+    313
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062206_139780_v01109_manga.png"
+  },
+  {
+   "id": "phone",
+   "label": "Game Cell description",
+   "rect": [
+    12,
+    105,
+    364,
+    313
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062210_915246_v01109_phone.png"
+  },
+  {
+   "id": "medals",
+   "label": "Medals and total kills",
+   "rect": [
+    12,
+    16,
+    616,
+    405
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062218_959324_v01109_medals.png"
+  },
+  {
+   "id": "tab4",
+   "label": "Skills and experience",
+   "rect": [
+    12,
+    103,
+    614,
+    318
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062223_327877_v01109_tab4.png"
+  },
+  {
+   "id": "tab5",
+   "label": "Traits and latent slots, crowded labels",
+   "rect": [
+    15,
+    101,
+    340,
+    200
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062227_793848_v01109_tab5.png"
+  },
+  {
+   "id": "menu",
+   "label": "Square opens the item list",
+   "rect": [
+    32,
+    16,
+    566,
+    406
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062300_284585_v01109_menu.png"
+  },
+  {
+   "id": "campus",
+   "label": "Japanese map heading and campus locations",
+   "rect": [
+    19,
+    12,
+    221,
+    401
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062308_880915_v01109_campus.png"
+  },
+  {
+   "id": "campuslast",
+   "label": "Japanese locations through Home",
+   "rect": [
+    19,
+    12,
+    221,
+    401
+   ],
+   "kind": "gameplay",
+   "file": "20261221_062324_461109_v01109_campuslast.png"
+  },
+  {
+   "id": "tempmap",
+   "kind": "temporary map proof",
+   "rect": [
+    18,
+    12,
+    578,
+    415
+   ],
+   "label": "Translated list and current location",
+   "file": "20261221_062533_034148_v01109_tempmap.png"
+  },
+  {
+   "id": "templast",
+   "kind": "temporary map proof",
+   "rect": [
+    18,
+    12,
+    578,
+    415
+   ],
+   "label": "List wrap to Home",
+   "file": "20261221_062546_980506_v01109_templast.png"
+  },
+  {
+   "id": "tempcafe",
+   "kind": "temporary map proof",
+   "rect": [
+    18,
+    12,
+    578,
+    415
+   ],
+   "label": "Akebono Diner and image",
+   "file": "20261221_062554_923647_v01109_tempcafe.png"
+  },
+  {
+   "id": "support0",
+   "label": "War Record candidates",
+   "ids": [
+    "ee:28119c",
+    "ee:281234",
+    "ee:2812cc"
+   ],
+   "file": "20261221_062610_058973_v01109_kurano_proof_ee_28119c_ea100a07_5a685cdd63.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "support1",
+   "label": "Allied soldiers",
+   "ids": [
+    "ee:281578",
+    "ee:281610",
+    "ee:2816a8"
+   ],
+   "file": "20261221_062620_821197_v01109_kurano_proof_ee_281578_ea100a07_5fe7d6c414.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "support2",
+   "label": "Additional names",
+   "ids": [
+    "ee:281740",
+    "ee:2817d8",
+    "ee:281870"
+   ],
+   "file": "20261221_062631_094414_v01109_kurano_proof_ee_281740_ea100a07_eaaa750cdb.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_062645_732129_v01109_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

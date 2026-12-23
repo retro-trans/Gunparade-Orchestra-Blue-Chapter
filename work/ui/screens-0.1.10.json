@@ -1,0 +1,118 @@
+{
+ "version": "0.1.10",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261215_224331_522562_v0110_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "E67EB62D"
+  },
+  {
+   "file": "20261215_224350_268439_v0110_kurano_proof_11219_001395_ea100a07_e365e7d619.png",
+   "ids": [
+    "11219:001395",
+    "11219:0013a4",
+    "11219:0013c5"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    262,
+    78
+   ]
+  },
+  {
+   "file": "20261215_224401_390604_v0110_kurano_proof_11221_008caa_ea100a07_b973d5a67b.png",
+   "ids": [
+    "11221:008caa",
+    "11221:008cbf",
+    "11221:008d12"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    354,
+    78
+   ]
+  },
+  {
+   "file": "20261215_224412_771691_v0110_kurano_proof_11228_0001b6_ea100a07_46c8257943.png",
+   "ids": [
+    "11228:0001b6",
+    "11228:0001d7",
+    "11228:0001f8"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    388,
+    78
+   ]
+  },
+  {
+   "file": "20261215_224423_801720_v0110_kurano_proof_11231_00309f_ea100a07_49d3f7a532.png",
+   "ids": [
+    "11231:00309f",
+    "11231:0030b9",
+    "11231:0030dd"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    338,
+    78
+   ]
+  },
+  {
+   "file": "20261215_224434_246125_v0110_kurano_proof_11234_0052fc_ea100a07_fe7cf0d18c.png",
+   "ids": [
+    "11234:0052fc",
+    "11234:005317",
+    "11234:005329"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    333,
+    78
+   ]
+  },
+  {
+   "file": "20261215_224443_749732_v0110_kurano_proof_11236_000176_ea100a07_3d89a9e53f.png",
+   "ids": [
+    "11236:000176",
+    "11236:000191"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    282,
+    51
+   ]
+  }
+ ]
+}

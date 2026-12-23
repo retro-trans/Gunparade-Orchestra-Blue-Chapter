@@ -1,0 +1,171 @@
+{
+ "version": "0.1.112",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. The help replays load new ISO text into a temporary status panel from 0.1.110. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_065501_300189_v01112_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_065524_667682_v01112_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_065543_968556_v01112_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_065554_283659_v01112_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "help_s16",
+   "kind": "temporary status help preview",
+   "label": "Trust",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065616_879267_v01112_help_s16.png"
+  },
+  {
+   "id": "help_a06",
+   "kind": "temporary status help preview",
+   "label": "Trajectory",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065630_838637_v01112_help_a06.png"
+  },
+  {
+   "id": "help_a03",
+   "kind": "temporary status help preview",
+   "label": "Penetration",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065821_544443_v01112_help_a03.png"
+  },
+  {
+   "id": "help_m01",
+   "kind": "temporary status help preview",
+   "label": "Vital Parts",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065831_528893_v01112_help_m01.png"
+  },
+  {
+   "id": "help_s14",
+   "kind": "temporary status help preview",
+   "label": "Defense Type",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065752_064115_v01112_help_s14.png"
+  },
+  {
+   "id": "help_a07",
+   "kind": "temporary status help preview",
+   "label": "Blast and Shrapnel",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065801_878062_v01112_help_a07.png"
+  },
+  {
+   "id": "help_s01",
+   "kind": "temporary status help preview",
+   "label": "Acceleration Time",
+   "rect": [
+    308,
+    132,
+    315,
+    293
+   ],
+   "file": "20261221_065811_743362_v01112_help_s01.png"
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_065853_133913_v01112_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

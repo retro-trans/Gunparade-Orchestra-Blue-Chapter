@@ -1,0 +1,386 @@
+{
+ "version": "0.1.65",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2. New Game, no transfer, Stargazing, Mizuho Kurano. Cold boot with PINE controller input. All samples from gameplay.",
+ "screens": [
+  {
+   "file": "20261220_183301_003843_v0165_title.png",
+   "id": "title",
+   "label": "Title menu",
+   "rect": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261220_183325_224883_v0165_cast.png",
+   "id": "cast",
+   "label": "Mizuho Kurano selected",
+   "rect": [
+    48,
+    68,
+    407,
+    61
+   ]
+  },
+  {
+   "file": "20261220_183532_690742_v0165_arrive.png",
+   "id": "arrive",
+   "label": "Village Center clipped on the right",
+   "rect": [
+    524,
+    17,
+    116,
+    35
+   ]
+  },
+  {
+   "file": "20261220_183550_920457_v0165_firstclass.png",
+   "id": "firstclass",
+   "label": "School Road clipped on the right",
+   "rect": [
+    548,
+    17,
+    92,
+    35
+   ]
+  },
+  {
+   "file": "20261220_183705_814817_v0165_transfer.png",
+   "id": "transfer",
+   "label": "New student",
+   "rows": [
+    "11878:0088cd",
+    "11878:0088ec",
+    "11878:008907"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183714_751744_v0165_introduce.png",
+   "id": "introduce",
+   "label": "Live player name",
+   "rows": [
+    "11878:008966",
+    "11878:008984"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183728_526550_v0165_narration.png",
+   "id": "narration",
+   "label": "Introduction choice menu in Japanese",
+   "rect": [
+    68,
+    89,
+    257,
+    111
+   ],
+   "prompt": [
+    32,
+    325,
+    577,
+    90
+   ],
+   "slot": 135,
+   "member": 11906,
+   "instructions": [
+    2131,
+    3553,
+    3555,
+    3557
+   ]
+  },
+  {
+   "file": "20261220_183746_518947_v0165_briefing.png",
+   "id": "briefing",
+   "label": "Return from introduction",
+   "rows": [
+    "11878:0089f1",
+    "11878:008a14"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183818_453099_v0165_itokawa.png",
+   "id": "itokawa",
+   "label": "Explanation",
+   "rows": [
+    "11878:008aea",
+    "11878:008b19"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183834_119703_v0165_commander.png",
+   "id": "commander",
+   "label": "Take a seat",
+   "rows": [
+    "11878:008cf7",
+    "11878:008d0a"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183911_377654_v0165_command.png",
+   "id": "command",
+   "label": "Geography",
+   "rows": [
+    "11878:00667b",
+    "11878:006692"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183931_480888_v0165_platoon.png",
+   "id": "platoon",
+   "label": "Garrison",
+   "rows": [
+    "11878:0068cd",
+    "11878:0068f8"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_183947_606992_v0165_leader.png",
+   "id": "leader",
+   "label": "New commander",
+   "rows": [
+    "11878:008dc5",
+    "11878:008ddd"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_184006_125170_v0165_advice.png",
+   "id": "advice",
+   "label": "Casualties",
+   "rows": [
+    "11878:009219",
+    "11878:009234",
+    "11878:00925f"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_184036_204312_v0165_tour.png",
+   "id": "tour",
+   "label": "Tour",
+   "rows": [
+    "11878:0094e9",
+    "11878:00950a",
+    "11878:009531"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_184054_185463_v0165_campus.png",
+   "id": "campus",
+   "label": "Campus map",
+   "rect": [
+    302,
+    52,
+    296,
+    375
+   ]
+  },
+  {
+   "file": "20261220_184113_964345_v0165_mapbutton.png",
+   "id": "mapbutton",
+   "label": "Map explanation",
+   "rows": [
+    "11878:009762",
+    "11878:009781",
+    "11878:0097aa"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_184128_716601_v0165_select.png",
+   "id": "select",
+   "label": "Select button",
+   "rows": [
+    "11878:0097d9",
+    "11878:009802",
+    "11878:009831"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ],
+   "button": [
+    147,
+    322,
+    45,
+    26
+   ]
+  },
+  {
+   "file": "20261220_184146_010602_v0165_class.png",
+   "id": "class",
+   "label": "Homeroom ends",
+   "rows": [
+    "11878:00310c",
+    "11878:00311f"
+   ],
+   "speaker": [
+    32,
+    273,
+    136,
+    33
+   ],
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  },
+  {
+   "file": "20261220_184219_959597_v0165_period.png",
+   "id": "period",
+   "label": "First period after homeroom",
+   "rect": [
+    30,
+    310,
+    580,
+    108
+   ]
+  }
+ ]
+}

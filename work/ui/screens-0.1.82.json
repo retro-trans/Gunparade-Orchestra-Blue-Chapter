@@ -1,0 +1,231 @@
+{
+ "version": "0.1.82",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live work, flirtation or walk-home events.",
+ "screens": [
+  {
+   "file": "20261220_234839_544881_v0182_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_234926_566960_v0182_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_234946_081126_v0182_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_234956_450379_v0182_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "kurano",
+   "label": "Kurano compares her heartbeat to finding a star",
+   "ids": [
+    "11807:0019db",
+    "11807:0019f0",
+    "11807:001a17"
+   ],
+   "file": "20261220_235025_285500_v0182_kurano_proof_11807_0019db_ea100a07_0446101846.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "shimashima",
+   "label": "Shimashima reacts to a compliment",
+   "ids": [
+    "11807:00312b"
+   ],
+   "file": "20261220_235035_364815_v0182_kurano_proof_11807_00312b_ea100a07_8bbf8aeedb.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "look",
+   "label": "Two full names in a reaction",
+   "ids": [
+    "11807:0068de",
+    "11807:0068e7"
+   ],
+   "file": "20261220_235046_452235_v0182_kurano_proof_11807_0068de_ea100a07_19350fbf83.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "invite",
+   "label": "Walk home invitation and two-line name substitution",
+   "ids": [
+    "11859:00147d"
+   ],
+   "file": "20261220_235057_518693_v0182_kurano_proof_11859_00147d_ea100a07_128175fe29.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "listen",
+   "label": "Listener and speaker",
+   "ids": [
+    "11859:0029e1",
+    "11859:0029f6"
+   ],
+   "file": "20261220_235108_937714_v0182_kurano_proof_11859_0029e1_ea100a07_3e8716c98c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lullaby",
+   "label": "Eris sings by the sea",
+   "ids": [
+    "11859:006efb",
+    "11859:006f16",
+    "11859:006f47"
+   ],
+   "file": "20261220_235121_496110_v0182_kurano_proof_11859_006efb_ea100a07_1e8cd6e982.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "ring",
+   "label": "A military ring in the moonlight",
+   "ids": [
+    "11859:006e69",
+    "11859:006e94"
+   ],
+   "file": "20261220_235133_378546_v0182_kurano_proof_11859_006e69_ea100a07_59530bd621.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "work",
+   "label": "Animal request to work together",
+   "ids": [
+    "11812:0004d8"
+   ],
+   "file": "20261220_235144_402696_v0182_kurano_proof_11812_0004d8_ea100a07_214b01cbf7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "credit",
+   "label": "Kudo names her partner",
+   "ids": [
+    "11812:001fb1",
+    "11812:001fd4"
+   ],
+   "file": "20261220_235156_019938_v0182_kurano_proof_11812_001fb1_ea100a07_840984a3b6.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "break",
+   "label": "Taking time to relax",
+   "ids": [
+    "11812:006e93",
+    "11812:006eb2",
+    "11812:006ec7"
+   ],
+   "file": "20261220_235207_720994_v0182_kurano_proof_11812_006e93_ea100a07_bf916d6158.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261220_235224_776654_v0182_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

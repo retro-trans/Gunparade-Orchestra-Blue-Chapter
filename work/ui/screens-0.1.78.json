@@ -1,0 +1,226 @@
+{
+ "version": "0.1.78",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot, title state restored after the idle movie started, then Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live gift conversations.",
+ "screens": [
+  {
+   "file": "20261220_223144_532926_v0178_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_223331_417768_v0178_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_223350_700571_v0178_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_223401_368783_v0178_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "tip",
+   "label": "Ordinary rumor",
+   "ids": [
+    "11792:00005f",
+    "11792:000070"
+   ],
+   "file": "20261220_223419_617561_v0178_kurano_proof_11792_00005f_ea100a07_686490b7e6.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "animal",
+   "label": "Three names in the animal hint",
+   "ids": [
+    "11792:00036a"
+   ],
+   "file": "20261220_223431_459086_v0178_kurano_proof_11792_00036a_ea100a07_e517e07a6c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "long",
+   "label": "Longest item expansion",
+   "ids": [
+    "11792:00074d",
+    "11792:000762",
+    "11792:00076e"
+   ],
+   "file": "20261220_223445_365529_v0178_kurano_proof_11792_00074d_ea100a07_461ba06ad7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "dream",
+   "label": "Kaen and the strange dream",
+   "ids": [
+    "11792:0010ec",
+    "11792:0010fe"
+   ],
+   "file": "20261220_223501_416098_v0178_kurano_proof_11792_0010ec_ea100a07_1be59a2b78.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wind",
+   "label": "Shimashima murmurs a hint",
+   "ids": [
+    "11792:001b26",
+    "11792:001b48"
+   ],
+   "file": "20261220_223516_322566_v0178_kurano_proof_11792_001b26_ea100a07_c1fca77724.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "dismiss",
+   "label": "Dismissive reply",
+   "ids": [
+    "11792:00201c",
+    "11792:002025"
+   ],
+   "file": "20261220_223529_541196_v0178_kurano_proof_11792_00201c_ea100a07_bd4a4c5e0c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "nod",
+   "label": "Animal acknowledgment",
+   "ids": [
+    "11792:0037b9",
+    "11792:0037c2"
+   ],
+   "file": "20261220_223543_362384_v0178_kurano_proof_11792_0037b9_ea100a07_1322db496f.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "thanks",
+   "label": "Animal thanks the speaker",
+   "ids": [
+    "11792:00491e",
+    "11792:004929"
+   ],
+   "file": "20261220_223555_023969_v0178_kurano_proof_11792_00491e_ea100a07_df451dd944.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "socks",
+   "label": "Generic socks label",
+   "ids": [
+    "11906:02f40b"
+   ],
+   "file": "20261220_223604_649886_v0178_kurano_proof_11906_02f40b_ea100a07_c2fe62ab3c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261220_223622_611863_v0178_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  },
+  {
+   "id": "idle",
+   "file": "20261220_223313_420976_v0178_idle.png",
+   "kind": "live title movie",
+   "label": "Idle title sequence with menu polling suspended",
+   "rect": [
+    0,
+    0,
+    640,
+    480
+   ]
+  }
+ ]
+}

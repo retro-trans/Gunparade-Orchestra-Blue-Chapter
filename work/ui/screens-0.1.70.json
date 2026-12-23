@@ -1,0 +1,149 @@
+{
+ "version": "0.1.70",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Only the title is from a fresh boot. The eight other images use the opening narration window. Guest lists come from the offline script interpreter. Other variables use examples.",
+ "screens": [
+  {
+   "file": "20261220_201749_887794_v0170_title.png",
+   "id": "title",
+   "ids": [],
+   "kind": "gameplay",
+   "label": "Title screen after cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ]
+  },
+  {
+   "file": "20261220_201821_289963_v0170_kurano_proof_11860_001749_ea100a07_d7e53b2e33.png",
+   "id": "sakuma",
+   "ids": [
+    "11860:001749",
+    "11860:001764",
+    "11860:001777"
+   ],
+   "kind": "layout proof",
+   "label": "Sakuma offers to pay, then takes it back",
+   "rect": [
+    48,
+    333,
+    318,
+    80
+   ]
+  },
+  {
+   "file": "20261220_201834_659482_v0170_kurano_proof_11862_00050d_ea100a07_b04b60117c.png",
+   "id": "animal",
+   "ids": [
+    "11862:00050d",
+    "11862:00051a"
+   ],
+   "kind": "layout proof",
+   "label": "Restaurant invitation with the long animal name sample",
+   "rect": [
+    48,
+    333,
+    255,
+    80
+   ]
+  },
+  {
+   "file": "20261220_201845_520732_v0170_kurano_proof_11862_00514b_ea100a07_d3c44ba49c.png",
+   "id": "meal",
+   "ids": [
+    "11862:00514b"
+   ],
+   "kind": "layout proof",
+   "label": "Cuisine and diner substitutions",
+   "rect": [
+    48,
+    333,
+    251,
+    53
+   ]
+  },
+  {
+   "file": "20261220_201856_295122_v0170_kurano_proof_11863_005fac_ea100a07_0a8c0c4ab2.png",
+   "id": "host",
+   "ids": [
+    "11863:005fac"
+   ],
+   "kind": "layout proof",
+   "label": "The host cannot cancel",
+   "rect": [
+    48,
+    333,
+    449,
+    26
+   ]
+  },
+  {
+   "file": "20261220_201907_688410_v0170_kurano_proof_11751_0040d4_ea100a07_3833a3cf6d.png",
+   "id": "meet",
+   "ids": [
+    "11751:0040d4",
+    "11751:0040f0"
+   ],
+   "kind": "layout proof",
+   "label": "Sunday time and meeting place",
+   "rect": [
+    48,
+    333,
+    408,
+    53
+   ]
+  },
+  {
+   "file": "20261220_201921_122002_v0170_kurano_proof_11906_05a407_ea100a07_5a14c5b995.png",
+   "id": "nine",
+   "ids": [
+    "11906:05a407"
+   ],
+   "kind": "layout proof",
+   "label": "Restaurant roster from slot 78",
+   "rect": [
+    48,
+    333,
+    455,
+    80
+   ]
+  },
+  {
+   "file": "20261220_201933_166784_v0170_kurano_proof_11906_05d05e_ea100a07_a21e7d5555.png",
+   "id": "five",
+   "ids": [
+    "11906:05d05e"
+   ],
+   "kind": "layout proof",
+   "label": "Sunday roster from slot 79",
+   "rect": [
+    48,
+    333,
+    455,
+    80
+   ]
+  },
+  {
+   "file": "20261220_201945_296375_v0170_kurano_proof_11751_006d4d_ea100a07_1ddf333d42.png",
+   "id": "busy",
+   "ids": [
+    "11751:006d4d",
+    "11751:006d6f"
+   ],
+   "kind": "layout proof",
+   "label": "Worker and caller, both stressed with the same long name",
+   "rect": [
+    48,
+    333,
+    462,
+    53
+   ]
+  }
+ ]
+}

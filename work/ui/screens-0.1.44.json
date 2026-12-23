@@ -1,0 +1,236 @@
+{
+ "version": "0.1.44",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "proof": "Temporary narration page in 0.1.4 window. Only checks layout.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "screens": [
+  {
+   "file": "20261216_065030_780543_v0144_title.png",
+   "id": "title",
+   "mode": "cold boot",
+   "menu": [
+    48,
+    68,
+    192,
+    78
+   ],
+   "crc": "8E7F82DD"
+  },
+  {
+   "file": "20261216_065053_318158_v0144_kurano_proof_11906_06e5ad_ea100a07_2e4e95c2cd.png",
+   "ids": [
+    "11906:06e5ad",
+    "11906:06e5c5"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    452,
+    79
+   ]
+  },
+  {
+   "file": "20261216_065102_567104_v0144_kurano_proof_11906_075717_ea100a07_74b509d57d.png",
+   "ids": [
+    "11906:075717"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    320,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065113_612023_v0144_kurano_proof_11906_07ca7a_ea100a07_ae61232c5d.png",
+   "ids": [
+    "11906:07ca7a"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    308,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065123_981659_v0144_kurano_proof_11906_086681_ea100a07_aff81642df.png",
+   "ids": [
+    "11906:086681"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    250,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065134_690032_v0144_kurano_proof_11929_007825_ea100a07_33c098e9d0.png",
+   "ids": [
+    "11929:007825"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    188,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065145_933862_v0144_kurano_proof_11778_0000f4_ea100a07_16e6824788.png",
+   "ids": [
+    "11778:0000f4"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    304,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065158_689075_v0144_kurano_proof_11778_00083a_ea100a07_dca18ad833.png",
+   "ids": [
+    "11778:00083a",
+    "11778:00084b",
+    "11778:00086c"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    344,
+    79
+   ]
+  },
+  {
+   "file": "20261216_065208_295039_v0144_kurano_proof_11778_000f83_ea100a07_62c6756913.png",
+   "ids": [
+    "11778:000f83"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    364,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065217_575100_v0144_kurano_proof_11778_000fa5_ea100a07_0261fed6a1.png",
+   "ids": [
+    "11778:000fa5"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    328,
+    23
+   ]
+  },
+  {
+   "file": "20261216_065605_263580_v0144_kurano_proof_11778_001534_ea100a07_88f4a9ca4d.png",
+   "ids": [
+    "11778:001534",
+    "11778:00155b",
+    "11778:001586"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    438,
+    79
+   ]
+  },
+  {
+   "file": "20261216_065641_490902_v0144_kurano_proof_11778_00196d_ea100a07_867baefe77.png",
+   "ids": [
+    "11778:00196d",
+    "11778:001998"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    450,
+    51
+   ]
+  },
+  {
+   "file": "20261216_065652_846473_v0144_kurano_proof_11778_001a47_ea100a07_0a9f3c2e37.png",
+   "ids": [
+    "11778:001a47",
+    "11778:001a72"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    444,
+    51
+   ]
+  },
+  {
+   "file": "20261216_065704_257999_v0144_kurano_proof_11778_001bf3_ea100a07_63ccd6c2e9.png",
+   "ids": [
+    "11778:001bf3",
+    "11778:001c1a",
+    "11778:001c43"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    338,
+    79
+   ]
+  },
+  {
+   "file": "20261216_065715_349064_v0144_kurano_proof_11778_001f5e_ea100a07_5492319646.png",
+   "ids": [
+    "11778:001f5e",
+    "11778:001f89"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    460,
+    51
+   ]
+  },
+  {
+   "file": "20261216_065727_014865_v0144_kurano_proof_11778_00207e_ea100a07_2788c40d36.png",
+   "ids": [
+    "11778:00207e",
+    "11778:0020af",
+    "11778:0020dc"
+   ],
+   "kind": "layout proof",
+   "bounds": [
+    48,
+    333,
+    416,
+    79
+   ]
+  }
+ ]
+}

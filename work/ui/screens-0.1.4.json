@@ -1,0 +1,138 @@
+{
+ "version": "0.1.4",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate x, y, width, height in capture pixels.",
+ "screens": [
+  {
+   "id": "notice",
+   "file": "20261215_210830_691523_v014_notice.png",
+   "regions": {
+    "message": [130, 201, 379, 78]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "title",
+   "file": "20261215_211047_529931_v014_title.png",
+   "regions": {
+    "chapter": [327, 102, 91, 52],
+    "subtitle": [320, 372, 306, 24],
+    "controls": [231, 434, 154, 29]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "new_game",
+   "file": "20261215_211100_920185_v014_new_game.png",
+   "regions": {
+    "transfer": [46, 351, 515, 63],
+    "controls": [191, 433, 261, 31]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "story",
+   "file": "20261215_211108_283120_v014_story.png",
+   "regions": {
+    "story": [48, 69, 356, 34],
+    "description": [47, 355, 544, 63]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "cast",
+   "file": "20261215_211113_490962_v014_cast.png",
+   "regions": {
+    "role": [77, 81, 60, 41],
+    "description": [47, 326, 540, 94]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "status",
+   "file": "20261215_211122_494382_v014_status.png",
+   "regions": {
+    "sex": [345, 15, 31, 41],
+    "class_grade": [15, 59, 120, 39],
+    "rank": [261, 59, 116, 39],
+    "traits": [119, 120, 230, 169],
+    "stats": [359, 103, 256, 320]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "traithelp_full",
+   "file": "20261215_211133_698743_v014_traithelp_full.png",
+   "regions": {
+    "frame": [310, 132, 310, 292],
+    "description": [336, 184, 248, 224]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "next",
+   "file": "20261215_211143_138424_v014_next.png",
+   "regions": {
+    "name": [174, 85, 249, 37],
+    "description": [47, 326, 540, 94]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "ishizuka",
+   "file": "20261215_211152_300494_v014_ishizuka.png",
+   "regions": {
+    "sex": [345, 15, 31, 41],
+    "class_grade": [15, 59, 120, 39],
+    "rank": [261, 59, 116, 39],
+    "traits": [119, 120, 230, 169],
+    "stats": [359, 103, 256, 320]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "castconfirm",
+   "file": "20261215_211205_649959_v014_castconfirm.png",
+   "regions": {
+    "labels": [82, 78, 55, 78],
+    "selection": [178, 78, 286, 78]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "opening",
+   "file": "20261215_211235_544493_v014_opening.png",
+   "regions": {
+    "date": [97, 224, 296, 34]
+   },
+   "mode": "Cold boot"
+  },
+  {
+   "id": "full_dedication",
+   "file": "20261215_211408_722139_v014_full_dedication.png",
+   "regions": {
+    "dedication": [45, 100, 480, 224]
+   },
+   "mode": "Restored dedication state"
+  },
+  {
+   "id": "prologue_full",
+   "file": "20261215_211444_410270_v014_prologue_full.png",
+   "regions": {
+    "page": [47, 326, 546, 91]
+   },
+   "mode": "Restored dedication state"
+  },
+  {
+   "id": "kurano_proof_11037_000099_ea100a07_814abc2360",
+   "file": "20261215_211457_421100_v014_kurano_proof_11037_000099_ea100a07_814abc2360.png",
+   "regions": {
+    "page": [47, 326, 546, 91]
+   },
+   "mode": "Narration window proof only"
+  }
+ ]
+}

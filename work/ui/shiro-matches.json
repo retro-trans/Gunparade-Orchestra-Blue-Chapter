@@ -1,0 +1,636 @@
+{
+ "source": "White Chapter 0.8.6",
+ "sprites": {
+  "1688": {
+   "name": "BT_SL02.TM2",
+   "ao": []
+  },
+  "9271": {
+   "name": "BT_SL02.TM2",
+   "ao": [
+    10933,
+    10967
+   ]
+  },
+  "9305": {
+   "name": "BT_SL02.TM2",
+   "ao": [
+    10933,
+    10967
+   ]
+  },
+  "11132": {
+   "name": "BT_SL02.TM2",
+   "ao": [
+    13450
+   ]
+  },
+  "11232": {
+   "name": "BT_SL02.TM2",
+   "ao": [
+    13529
+   ]
+  },
+  "9312": {
+   "name": "HFF08.TM2",
+   "ao": [
+    2197,
+    10974
+   ]
+  },
+  "2198": {
+   "name": "HFF08.TM2",
+   "ao": [
+    2197,
+    10974
+   ]
+  },
+  "9317": {
+   "name": "ST_BM00.TM2",
+   "ao": [
+    10979
+   ]
+  },
+  "9323": {
+   "name": "ST_DSAP.TM2",
+   "ao": [
+    10985
+   ]
+  },
+  "9327": {
+   "name": "ST_MST01.TM2",
+   "ao": [
+    10989
+   ]
+  },
+  "9328": {
+   "name": "ST_MST02.TM2",
+   "ao": [
+    10990
+   ]
+  },
+  "9329": {
+   "name": "ST_MST03.TM2",
+   "ao": [
+    10991
+   ]
+  },
+  "9332": {
+   "name": "ST_SKL02.TM2",
+   "ao": [
+    10994
+   ]
+  },
+  "9331": {
+   "name": "ST_SKL00.TM2",
+   "ao": [
+    10993
+   ]
+  },
+  "9306": {
+   "name": "FM_MN1.TM2",
+   "ao": [
+    10968,
+    13453
+   ]
+  },
+  "11135": {
+   "name": "FM_MN1.TM2",
+   "ao": [
+    10968,
+    13453
+   ]
+  },
+  "2186": {
+   "name": "FM_VC1.TM2",
+   "ao": [
+    2185
+   ]
+  },
+  "9308": {
+   "name": "FM_VC1.TM2",
+   "ao": [
+    10970,
+    13467
+   ]
+  },
+  "11149": {
+   "name": "FM_VC1.TM2",
+   "ao": [
+    10970,
+    13467
+   ]
+  },
+  "2187": {
+   "name": "FM_VC2.TM2",
+   "ao": [
+    2186
+   ]
+  },
+  "11150": {
+   "name": "FM_VC2.TM2",
+   "ao": [
+    13468
+   ]
+  },
+  "11136": {
+   "name": "FM_MN2.TM2",
+   "ao": [
+    13454
+   ]
+  },
+  "11137": {
+   "name": "FM_MN3.TM2",
+   "ao": [
+    13455
+   ]
+  },
+  "11139": {
+   "name": "FM_MN5.TM2",
+   "ao": [
+    13457
+   ]
+  },
+  "11140": {
+   "name": "FM_MV00.TM2",
+   "ao": [
+    13458
+   ]
+  },
+  "11141": {
+   "name": "FM_MV01.TM2",
+   "ao": [
+    13459
+   ]
+  },
+  "11142": {
+   "name": "FM_MV02.TM2",
+   "ao": [
+    13460
+   ]
+  },
+  "11145": {
+   "name": "FM_STS0.TM2",
+   "ao": [
+    13463
+   ]
+  },
+  "11186": {
+   "name": "TM_DAY.TM2",
+   "ao": [
+    13506
+   ]
+  },
+  "11185": {
+   "name": "TM_DATA1.TM2",
+   "ao": [
+    13505
+   ]
+  },
+  "11188": {
+   "name": "TM_TIME1.TM2",
+   "ao": [
+    13508
+   ]
+  },
+  "1635": {
+   "name": "BF_BLT0.TM2",
+   "ao": []
+  },
+  "1647": {
+   "name": "BF_SK0.TM2",
+   "ao": [
+    1616
+   ]
+  },
+  "1702": {
+   "name": "COMF.TM2",
+   "ao": [
+    1641
+   ]
+  },
+  "2446": {
+   "name": "STF1.TM2",
+   "ao": [
+    2416
+   ]
+  },
+  "2447": {
+   "name": "STICN1.TM2",
+   "ao": [
+    2417
+   ]
+  },
+  "2455": {
+   "name": "TROUBLE.TM2",
+   "ao": [
+    2425
+   ]
+  },
+  "2188": {
+   "name": "F_OST.TM2",
+   "ao": [
+    2187
+   ]
+  },
+  "2294": {
+   "name": "SCALE_F.TM2",
+   "ao": [
+    2270
+   ]
+  },
+  "2288": {
+   "name": "SB_OPR.TM2",
+   "ao": []
+  },
+  "2289": {
+   "name": "SB_PLACE1.TM2",
+   "ao": []
+  },
+  "2290": {
+   "name": "SB_PLACE1_2.TM2",
+   "ao": []
+  },
+  "2291": {
+   "name": "SB_PLACE2.TM2",
+   "ao": []
+  },
+  "2292": {
+   "name": "SB_PLACE2_2.TM2",
+   "ao": []
+  },
+  "11157": {
+   "name": "HLIST.TM2",
+   "ao": [
+    13476
+   ]
+  },
+  "11123": {
+   "name": "BB_CT01.TM2",
+   "ao": [
+    13441
+   ]
+  },
+  "11194": {
+   "name": "BB_CT02.TM2",
+   "ao": []
+  },
+  "11205": {
+   "name": "BB_CT03.TM2",
+   "ao": []
+  },
+  "11217": {
+   "name": "BB_CT04.TM2",
+   "ao": [
+    13514
+   ]
+  },
+  "9281": {
+   "name": "UDL00_1.TM2",
+   "ao": [
+    10943
+   ]
+  },
+  "9283": {
+   "name": "UDL01_0.TM2",
+   "ao": [
+    10945
+   ]
+  },
+  "9284": {
+   "name": "UDL01_2.TM2",
+   "ao": [
+    10946
+   ]
+  },
+  "9287": {
+   "name": "UDL01_6.TM2",
+   "ao": [
+    10949
+   ]
+  },
+  "9286": {
+   "name": "UDL01_4.TM2",
+   "ao": []
+  },
+  "11191": {
+   "name": "UDL01_4.TM2",
+   "ao": [
+    13511
+   ]
+  },
+  "11113": {
+   "name": "FICTION.TM2",
+   "ao": []
+  },
+  "1703": {
+   "name": "COMF01.TM2",
+   "ao": [
+    1642
+   ]
+  },
+  "1634": {
+   "name": "BF_BFT.TM2",
+   "ao": [
+    1603
+   ]
+  },
+  "1707": {
+   "name": "DTTM.TM2",
+   "ao": [
+    1646
+   ]
+  },
+  "11124": {
+   "name": "BB_NM.TM2",
+   "ao": [
+    13442
+   ]
+  },
+  "2453": {
+   "name": "TAG_M.TM2",
+   "ao": [
+    2423
+   ]
+  },
+  "2199": {
+   "name": "HFF10.TM2",
+   "ao": [
+    2198
+   ]
+  },
+  "2266": {
+   "name": "RE_04.TM2",
+   "ao": []
+  },
+  "11255": {
+   "name": "TT_RG1.TM2",
+   "ao": [
+    13556
+   ]
+  },
+  "11256": {
+   "name": "TT_RG2.TM2",
+   "ao": [
+    13557
+   ]
+  },
+  "11257": {
+   "name": "TT_RG3.TM2",
+   "ao": []
+  },
+  "2271": {
+   "name": "RSLCALL.TM2",
+   "ao": [
+    2253
+   ]
+  },
+  "11181": {
+   "name": "SM_WD.TM2",
+   "ao": [
+    13501
+   ]
+  },
+  "11254": {
+   "name": "TT_CT1.TM2",
+   "ao": [
+    13555
+   ]
+  },
+  "2286": {
+   "name": "SB_FINISH.TM2",
+   "ao": [
+    2264
+   ]
+  },
+  "2250": {
+   "name": "MOJI.TM2",
+   "ao": [
+    2236
+   ]
+  },
+  "2251": {
+   "name": "MOJI01.TM2",
+   "ao": []
+  },
+  "2272": {
+   "name": "RSLFONT0.TM2",
+   "ao": [
+    2254
+   ]
+  },
+  "2252": {
+   "name": "MOJI02.TM2",
+   "ao": [
+    2237
+   ]
+  },
+  "9292": {
+   "name": "C2_FONT.TM2",
+   "ao": [
+    10954
+   ]
+  },
+  "9293": {
+   "name": "C_FONT.TM2",
+   "ao": [
+    10955
+   ]
+  },
+  "11189": {
+   "name": "TR_RS.TM2",
+   "ao": [
+    13509
+   ]
+  },
+  "1698": {
+   "name": "COL_BAR.TM2",
+   "ao": [
+    1637
+   ]
+  },
+  "2273": {
+   "name": "RSLFONT1.TM2",
+   "ao": [
+    2255
+   ]
+  },
+  "11173": {
+   "name": "PTF_P00.TM2",
+   "ao": [
+    13492
+   ]
+  },
+  "11174": {
+   "name": "PTF_P01.TM2",
+   "ao": [
+    13493
+   ]
+  },
+  "11175": {
+   "name": "PTF_P02.TM2",
+   "ao": [
+    13494
+   ]
+  },
+  "11165": {
+   "name": "LK_M.TM2",
+   "ao": [
+    13484
+   ]
+  },
+  "331": {
+   "name": "SCHEDULE.TM2",
+   "ao": [
+    110
+   ]
+  },
+  "1625": {
+   "name": "BFGSMR.TM2",
+   "ao": [
+    1594
+   ]
+  },
+  "1531": {
+   "name": "PARTS2.TM2",
+   "ao": []
+  },
+  "11237": {
+   "name": "INFO_B.TM2",
+   "ao": [
+    13534
+   ]
+  },
+  "1629": {
+   "name": "BF_AVB01.TM2",
+   "ao": [
+    1598
+   ]
+  },
+  "11193": {
+   "name": "YAVANETALL.TM2",
+   "ao": [
+    13513
+   ]
+  },
+  "9128": {
+   "name": "ASCII_18.TM2",
+   "ao": [
+    10851
+   ]
+  },
+  "9129": {
+   "name": "ASCII_24.TM2",
+   "ao": [
+    10852
+   ]
+  }
+ },
+ "stories": {
+  "13394": {
+   "white": 11081,
+   "file": "D13.TUFF",
+   "original": "281731b914d5945588189d972a823c5940370077e16fa93e715f012010df1fc0",
+   "rendered": "41bbda6dce1c9ca226a8ced417bca6b116d2d5f6142b644493ae97dce066f274",
+   "count": 7
+  },
+  "13398": {
+   "white": 11083,
+   "file": "D33.TUFF",
+   "original": "fa83733b5f10179889fbfddf4211a1f1117b1950ec6f67d94cdbc469a3d73353",
+   "rendered": "6a4f30af0f055c0e38b808404c7bff0ffda41eec72c0a5d5edb0b7fea9ebd89a",
+   "count": 18
+  },
+  "13400": {
+   "white": 11085,
+   "file": "D34_1D.TUFF",
+   "original": "541a4263a46460ca0337919a04698579ee1424f3f1fd165fc22f0bc9d16d392f",
+   "rendered": "a333086f5e232e33a0fafe22a8a339cd37f96448c481987642f9f49701d52781",
+   "count": 23
+  },
+  "13402": {
+   "white": 11087,
+   "file": "D34_1E.TUFF",
+   "original": "f21523499d9343465091d7a50c5548cc728c9e286d05c052982d27f849f91571",
+   "rendered": "d22d14424ff7a4a78cf2cd2396305535610e1f27f65ce84e94ae1df0736baf0c",
+   "count": 19
+  },
+  "13404": {
+   "white": 11089,
+   "file": "D34_1F.TUFF",
+   "original": "7078945dc66280eedaf0862491420c7be78bbf52cb3b1191b05e07f59a35047d",
+   "rendered": "16bd2455d3e5f3506ea81a954139d5917c8bd4327d2867b5bae9029f2b128fca",
+   "count": 25
+  },
+  "13406": {
+   "white": 11091,
+   "file": "D34_1G.TUFF",
+   "original": "b932dce3a2b4a8c07929b8f9c0f0d5fae4e6a678496a96654df7c51b1b3a3b95",
+   "rendered": "3374fef800dd57928168c8b8e562c55b7d865d8864e9bfd17fe5c7c4679f4741",
+   "count": 27
+  },
+  "13408": {
+   "white": 11093,
+   "file": "D34_1J.TUFF",
+   "original": "561085a3a93efbcd32b426c5aef0686356b51f843293b4fb10978f5a3a21057f",
+   "rendered": "9e35506edc5d4091fb191d80272cf8d845a5637431cdf6b8d37e65d08d6e8862",
+   "count": 9
+  },
+  "13410": {
+   "white": 11095,
+   "file": "D35_1A.TUFF",
+   "original": "78de70b376189ba9c5caa652aac75a86d414c67eda39e150b849492cc2ebc7f5",
+   "rendered": "c6166e9a059576d23258841abe168ca224c1bd981a3fe9eefecdcefd4d6ee733",
+   "count": 21
+  },
+  "13412": {
+   "white": 11097,
+   "file": "D35_1H.TUFF",
+   "original": "e869c10b29ebf0604b2ea4a32dc3820c875741c0300708e40b5354afec184ebe",
+   "rendered": "8e744a1c7b41a400898e269ade52a3f5d469a4cc6bcce96e804be1f1ce7da2df",
+   "count": 8
+  },
+  "13414": {
+   "white": 11099,
+   "file": "D35_1I.TUFF",
+   "original": "68f2a3e639655488fabde24a922033bb5a5ec571e865bb6b5fc53fabd571883f",
+   "rendered": "8e02edd803e7b13053b4c5d03ecda41ece9feac37480ef27d447b9fe13a65bf4",
+   "count": 13
+  },
+  "13416": {
+   "white": 11101,
+   "file": "D35_1K.TUFF",
+   "original": "0326ef116ddcf213ce733ac0300048526e23b5c17fef0299caa05e086ab91185",
+   "rendered": "7c0c7a793d9549f93b38df4726ec21eeea61c2de2f837e47ad6b4ef82adacbc9",
+   "count": 14
+  },
+  "13418": {
+   "white": 11103,
+   "file": "D35_1M.TUFF",
+   "original": "c5d31b153aeb1b122dc4909d8516ba3e6892cfcf189559e31cf5055d1bbe4025",
+   "rendered": "4dd80d183124cc6a47b88284b96ee4dc6d89639310195c95be39017c2f315ccf",
+   "count": 11
+  },
+  "13420": {
+   "white": 11105,
+   "file": "D35_1N.TUFF",
+   "original": "3934bf1ac39ecafb1df301248b75a459b0c0499ffbfb7a0e1c747b0a99a7616f",
+   "rendered": "8a7c4f8d1a6b1b2840156ad826b544794de0e18189121ff248036e284ad231b9",
+   "count": 2
+  },
+  "13422": {
+   "white": 11107,
+   "file": "D35_1O.TUFF",
+   "original": "f1d395975b1f73bc5cd55b15416bd97e79aecd624daa229fa9318daa41a3ce5b",
+   "rendered": "5345f7c63c21affc0a2dfd3e1be2fc8479ff788c777b5e8a1d385c5049c88432",
+   "count": 4
+  },
+  "13424": {
+   "white": 11109,
+   "file": "D35_1P.TUFF",
+   "original": "b5fbfbc9f5d964169db5e58a4d18e7a41c0b60147c0409a99b0bf6744d2c7104",
+   "rendered": "9365eabf602edf4f43241dbba1a62dcf602a11b268f32cdc59a9f7da8be6d42e",
+   "count": 6
+  }
+ }
+}

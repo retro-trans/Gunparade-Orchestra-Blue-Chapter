@@ -1,0 +1,188 @@
+{
+ "version": "0.1.91",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. Battle samples test layout outside combat. The credits use the original staff scene in a disposable state.",
+ "screens": [
+  {
+   "file": "20261221_030121_449795_v0191_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_030149_863609_v0191_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_030209_303333_v0191_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_030219_614927_v0191_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "retreat",
+   "label": "Order to withdraw",
+   "ids": [
+    "03257:00073e"
+   ],
+   "file": "20261221_030629_626965_v0191_kurano_proof_03257_00073e_ea100a07_1990b1fed1.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "signal",
+   "label": "Genju signal with long sample",
+   "ids": [
+    "03257:0012e1"
+   ],
+   "file": "20261221_030641_089721_v0191_kurano_proof_03257_0012e1_ea100a07_8d520258d3.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "mode",
+   "label": "Combat mode initialization",
+   "ids": [
+    "03257:001b4d"
+   ],
+   "file": "20261221_030652_905501_v0191_kurano_proof_03257_001b4d_ea100a07_f222978d45.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "partner",
+   "label": "Koga waiting for orders",
+   "ids": [
+    "03257:003f20"
+   ],
+   "file": "20261221_030705_426412_v0191_kurano_proof_03257_003f20_ea100a07_fceb5c1a87.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "sync",
+   "label": "Synchronization narration",
+   "ids": [
+    "03257:007c98"
+   ],
+   "file": "20261221_030716_664109_v0191_kurano_proof_03257_007c98_ea100a07_09a5a3ba0b.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "cover",
+   "label": "Request for cover with two names",
+   "ids": [
+    "03257:00b563"
+   ],
+   "file": "20261221_030727_845032_v0191_kurano_proof_03257_00b563_ea100a07_56bc358548.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "chant",
+   "label": "Zengyo’s recitation",
+   "ids": [
+    "03257:00cb1a"
+   ],
+   "file": "20261221_030740_032880_v0191_kurano_proof_03257_00cb1a_ea100a07_6d07881e8e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "staff_end",
+   "file": "20261221_030611_057048_v0191_staff_end.png",
+   "kind": "temporary staff scene",
+   "label": "Copyright clearance",
+   "rect": [
+    30,
+    0,
+    550,
+    480
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_030758_305058_v0191_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

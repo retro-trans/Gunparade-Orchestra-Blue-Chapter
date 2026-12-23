@@ -1,0 +1,218 @@
+{
+ "version": "0.1.80",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live outings or dates.",
+ "screens": [
+  {
+   "file": "20261220_231200_520499_v0180_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_231222_373987_v0180_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_231241_699983_v0180_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_231252_122015_v0180_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "casual",
+   "label": "Casual Sunday outing",
+   "ids": [
+    "11808:00007a"
+   ],
+   "file": "20261220_231309_874840_v0180_kurano_proof_11808_00007a_ea100a07_437ba20d7a.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "cat",
+   "label": "Cat's request with a long display name",
+   "ids": [
+    "11808:000549",
+    "11808:000558"
+   ],
+   "file": "20261220_231321_465202_v0180_kurano_proof_11808_000549_ea100a07_544cc85fcd.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "plan",
+   "label": "Kaen's secret orders",
+   "ids": [
+    "11808:001751",
+    "11808:001770",
+    "11808:001799"
+   ],
+   "file": "20261220_231334_024102_v0180_kurano_proof_11808_001751_ea100a07_91cb77c746.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "meetup",
+   "label": "Nine on Sunday at Village Center",
+   "ids": [
+    "11808:003a0c",
+    "11808:003a28"
+   ],
+   "file": "20261220_231345_339192_v0180_kurano_proof_11808_003a0c_ea100a07_3833a3cf6d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "date",
+   "label": "Explicit date invitation",
+   "ids": [
+    "11810:000078",
+    "11810:000093"
+   ],
+   "file": "20261220_231356_357507_v0180_kurano_proof_11810_000078_ea100a07_d92eca0f0e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "mai",
+   "label": "Mai's hesitant invitation",
+   "ids": [
+    "11810:001da7",
+    "11810:001dd0",
+    "11810:001dfd"
+   ],
+   "file": "20261220_231409_680125_v0180_kurano_proof_11810_001da7_ea100a07_efc97b9c25.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "yes",
+   "label": "The Count agrees to an escort",
+   "ids": [
+    "11810:003991",
+    "11810:0039b0",
+    "11810:0039d7"
+   ],
+   "file": "20261220_231422_774798_v0180_kurano_proof_11810_003991_ea100a07_316d260233.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "village",
+   "label": "Toshiro's special reply",
+   "ids": [
+    "11810:00441d",
+    "11810:00444a",
+    "11810:004461"
+   ],
+   "file": "20261220_231435_405688_v0180_kurano_proof_11810_00441d_ea100a07_d79e06379e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "decline",
+   "label": "Mibuya's refusal",
+   "ids": [
+    "11810:0065ad",
+    "11810:0065c6"
+   ],
+   "file": "20261220_231445_756221_v0180_kurano_proof_11810_0065ad_ea100a07_0f41567a0c.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261220_231502_884371_v0180_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

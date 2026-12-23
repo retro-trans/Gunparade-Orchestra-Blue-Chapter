@@ -1,0 +1,120 @@
+{
+ "version": "0.1.68",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 via PINE. Cold boot followed by six temporary text layouts in the opening window. Sample names and subjects are synthetic.",
+ "screens": [
+  {
+   "file": "20261220_193716_650193_v0168_title.png",
+   "id": "title",
+   "ids": [],
+   "kind": "gameplay",
+   "label": "Cold boot title menu",
+   "rect": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261220_193733_862196_v0168_kurano_proof_11761_001817_ea100a07_4df1eb68ea.png",
+   "id": "distant",
+   "ids": [
+    "11761:001817",
+    "11761:001836"
+   ],
+   "kind": "layout proof",
+   "label": "CS033 chilly conversation",
+   "rect": [
+    48,
+    333,
+    398,
+    79
+   ]
+  },
+  {
+   "file": "20261220_193749_781811_v0168_kurano_proof_11762_001889_ea100a07_59b372f282.png",
+   "id": "tajima",
+   "ids": [
+    "11762:001889",
+    "11762:0018a8"
+   ],
+   "kind": "layout proof",
+   "label": "Tajima's repaired topic",
+   "rect": [
+    48,
+    333,
+    414,
+    51
+   ]
+  },
+  {
+   "file": "20261220_193803_077813_v0168_kurano_proof_11770_000c2e_ea100a07_810ceebd29.png",
+   "id": "araki",
+   "ids": [
+    "11770:000c2e",
+    "11770:000c45"
+   ],
+   "kind": "layout proof",
+   "label": "Araki's repaired topic",
+   "rect": [
+    48,
+    333,
+    371,
+    51
+   ]
+  },
+  {
+   "file": "20261220_193816_768509_v0168_kurano_proof_11770_0029ff_ea100a07_81dbdddb76.png",
+   "id": "away",
+   "ids": [
+    "11770:0029ff",
+    "11770:002a20"
+   ],
+   "kind": "layout proof",
+   "label": "Sirius excuse with two sample names",
+   "rect": [
+    48,
+    333,
+    360,
+    79
+   ]
+  },
+  {
+   "file": "20261220_193829_952159_v0168_kurano_proof_11770_00e1af_ea100a07_f7c735600d.png",
+   "id": "count",
+   "ids": [
+    "11770:00e1af",
+    "11770:00e1d6",
+    "11770:00e1fb"
+   ],
+   "kind": "layout proof",
+   "label": "The Count reconsiders",
+   "rect": [
+    48,
+    333,
+    421,
+    79
+   ]
+  },
+  {
+   "file": "20261220_193841_569564_v0168_kurano_proof_11770_011599_ea100a07_be6d8c4f01.png",
+   "id": "result",
+   "ids": [
+    "11770:011599"
+   ],
+   "kind": "layout proof",
+   "label": "One-sided breakup result",
+   "rect": [
+    48,
+    333,
+    355,
+    51
+   ]
+  }
+ ]
+}

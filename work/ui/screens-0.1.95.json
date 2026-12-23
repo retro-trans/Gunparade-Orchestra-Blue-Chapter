@@ -1,0 +1,162 @@
+{
+ "version": "0.1.95",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They test layout only.",
+ "screens": [
+  {
+   "file": "20261221_035951_986444_v0195_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay",
+   "wordmark": {
+    "label": "Gunparade Orchestra",
+    "member": 13558,
+    "rect": [
+     160,
+     283,
+     256,
+     30
+    ],
+    "texture": [
+     0,
+     195,
+     256,
+     28
+    ]
+   }
+  },
+  {
+   "file": "20261221_040029_204184_v0195_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_040048_626727_v0195_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_040058_902703_v0195_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "hope",
+   "label": "Threads of fate",
+   "ids": [
+    "03214:0019b7"
+   ],
+   "file": "20261221_040134_902700_v0195_kurano_proof_03214_0019b7_ea100a07_3e809e5ede.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "wendy",
+   "label": "Glory and Wendy",
+   "ids": [
+    "03215:00114f"
+   ],
+   "file": "20261221_040146_435257_v0195_kurano_proof_03215_00114f_ea100a07_d8678de947.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "partner",
+   "label": "Animal call",
+   "ids": [
+    "03216:000189"
+   ],
+   "file": "20261221_040157_669122_v0195_kurano_proof_03216_000189_ea100a07_a1182c9e1d.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "kinjo",
+   "label": "Radiance and its pilot",
+   "ids": [
+    "03217:00131f"
+   ],
+   "file": "20261221_040209_802042_v0195_kurano_proof_03217_00131f_ea100a07_04f6751e53.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "ryuzoji",
+   "label": "A costly rescue",
+   "ids": [
+    "03218:00051b"
+   ],
+   "file": "20261221_040222_303075_v0195_kurano_proof_03218_00051b_ea100a07_9ead712f85.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_040236_312322_v0195_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

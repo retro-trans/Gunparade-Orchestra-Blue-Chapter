@@ -1,0 +1,208 @@
+{
+ "version": "0.1.0",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate x, y, width, height in capture pixels from top left. JP marks pending text.",
+ "screens": [
+  {
+   "id": "title",
+   "file": "20261215_191659_993341_v010_verified_title.png",
+   "regions": {
+    "menu": [
+     48,
+     68,
+     192,
+     78
+    ],
+    "legend_JP": [
+     226,
+     431,
+     180,
+     36
+    ]
+   }
+  },
+  {
+   "id": "story",
+   "file": "20261215_191716_618270_v010_verified_story.png",
+   "regions": {
+    "header": [
+     31,
+     20,
+     545,
+     30
+    ],
+    "choice": [
+     48,
+     68,
+     356,
+     35
+    ],
+    "help": [
+     48,
+     354,
+     544,
+     68
+    ]
+   }
+  },
+  {
+   "id": "cast",
+   "file": "20261215_191344_224993_v010_cast_final.png",
+   "regions": {
+    "header": [
+     31,
+     20,
+     545,
+     30
+    ],
+    "role_JP": [
+     69,
+     84,
+     84,
+     40
+    ],
+    "name": [
+     174,
+     85,
+     249,
+     36
+    ],
+    "profile": [
+     48,
+     326,
+     544,
+     96
+    ]
+   }
+  },
+  {
+   "id": "date",
+   "file": "20261215_192055_863084_v010_reloaded.png",
+   "regions": {
+    "date": [
+     0,
+     214,
+     640,
+     52
+    ]
+   }
+  },
+  {
+   "id": "dedication",
+   "file": "20261215_192112_136323_v010_dedication_fit.png",
+   "regions": {
+    "dedication": [
+     48,
+     98,
+     544,
+     228
+    ]
+   }
+  },
+  {
+   "id": "prologue",
+   "file": "20261215_192139_594173_v010_prologue_fit.png",
+   "regions": {
+    "narration": [
+     48,
+     326,
+     544,
+     92
+    ]
+   }
+  },
+  {
+   "id": "memory",
+   "file": "20261215_192538_926767_v010_memory.png",
+   "regions": {
+    "memory": [
+     48,
+     126,
+     544,
+     178
+    ]
+   }
+  },
+  {
+   "id": "greeting",
+   "file": "20261215_192616_828705_v010_osako.png",
+   "regions": {
+    "speaker": [
+     33,
+     273,
+     136,
+     33
+    ],
+    "dialogue": [
+     48,
+     321,
+     532,
+     86
+    ],
+    "advance": [
+     578,
+     391,
+     25,
+     22
+    ]
+   }
+  },
+  {
+   "id": "village",
+   "file": "20261215_192630_608837_v010_arrival1.png",
+   "regions": {
+    "location_JP": [
+     486,
+     16,
+     154,
+     36
+    ],
+    "time_JP": [
+     0,
+     389,
+     174,
+     36
+    ],
+    "date_JP": [
+     0,
+     428,
+     208,
+     37
+    ],
+    "stats_JP": [
+     519,
+     350,
+     106,
+     113
+    ],
+    "clout_JP": [
+     285,
+     427,
+     234,
+     38
+    ]
+   }
+  },
+  {
+   "id": "welcome",
+   "file": "20261215_192644_914965_v010_arrival3.png",
+   "regions": {
+    "speaker": [
+     33,
+     273,
+     136,
+     33
+    ],
+    "dialogue": [
+     48,
+     321,
+     532,
+     86
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "version": "0.1.71",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Only the title is from a cold boot. Other captures use the opening narration window and current fonts for layout checks.",
+ "screens": [
+  {
+   "file": "20261220_203641_229642_v0171_title.png",
+   "id": "title",
+   "ids": [],
+   "kind": "gameplay",
+   "label": "Title screen after cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ]
+  },
+  {
+   "file": "20261220_203710_520385_v0171_kurano_proof_11882_00067b_ea100a07_3a49b894b6.png",
+   "id": "organize",
+   "ids": [
+    "11882:00067b",
+    "11882:0006aa",
+    "11882:0006d3"
+   ],
+   "kind": "layout proof",
+   "label": "Organize, allies and mission overview",
+   "rect": [
+    48,
+    333,
+    464,
+    80
+   ]
+  },
+  {
+   "file": "20261220_203724_301862_v0171_kurano_proof_11882_00356a_ea100a07_b3bcb65c7c.png",
+   "id": "carriers",
+   "ids": [
+    "11882:00356a",
+    "11882:003599"
+   ],
+   "kind": "layout proof",
+   "label": "Two records with a third line for aircraft",
+   "rect": [
+    48,
+    333,
+    474,
+    80
+   ]
+  },
+  {
+   "file": "20261220_203737_834273_v0171_kurano_proof_11882_00753a_ea100a07_d79bff8d39.png",
+   "id": "retreat",
+   "ids": [
+    "11882:00753a",
+    "11882:007561",
+    "11882:007580"
+   ],
+   "kind": "layout proof",
+   "label": "40 percent threshold",
+   "rect": [
+    48,
+    333,
+    434,
+    80
+   ]
+  },
+  {
+   "file": "20261220_203750_679342_v0171_kurano_proof_11882_00e505_ea100a07_81751dbb9f.png",
+   "id": "helicopter",
+   "ids": [
+    "11882:00e505",
+    "11882:00e518",
+    "11882:00e539"
+   ],
+   "kind": "layout proof",
+   "label": "L2 to descend and R2 to climb",
+   "rect": [
+    48,
+    333,
+    412,
+    80
+   ]
+  },
+  {
+   "file": "20261220_203802_939846_v0171_kurano_proof_11882_00fba5_ea100a07_a9659b702f.png",
+   "id": "orders",
+   "ids": [
+    "11882:00fba5",
+    "11882:00fbb4",
+    "11882:00fbd9"
+   ],
+   "kind": "layout proof",
+   "label": "Select opens Orders",
+   "rect": [
+    48,
+    333,
+    312,
+    80
+   ]
+  },
+  {
+   "file": "20261220_203815_288643_v0171_kurano_proof_11882_01025d_ea100a07_e9b6ce1636.png",
+   "id": "options",
+   "ids": [
+    "11882:01025d",
+    "11882:01028a"
+   ],
+   "kind": "layout proof",
+   "label": "Start opens Options",
+   "rect": [
+    48,
+    333,
+    395,
+    53
+   ]
+  },
+  {
+   "file": "20261220_203936_974558_v0171_kurano_proof_11882_0127c4_ea100a07_75b25c86f3.png",
+   "id": "target",
+   "ids": [
+    "11882:0127c4",
+    "11882:0127eb",
+    "11882:012816"
+   ],
+   "kind": "layout proof",
+   "label": "R2 and L2 cycling",
+   "rect": [
+    48,
+    333,
+    424,
+    80
+   ]
+  },
+  {
+   "file": "20261220_203949_597670_v0171_kurano_proof_11882_012e9d_ea100a07_890d1e2736.png",
+   "id": "order_buttons",
+   "ids": [
+    "11882:012e9d",
+    "11882:012ec4",
+    "11882:012eed"
+   ],
+   "kind": "layout proof",
+   "label": "Circle, Triangle and Square",
+   "rect": [
+    48,
+    333,
+    407,
+    80
+   ]
+  },
+  {
+   "file": "20261220_204001_958440_v0171_kurano_proof_11882_0142e5_ea100a07_7b4712f82d.png",
+   "id": "confirm",
+   "ids": [
+    "11882:0142e5",
+    "11882:01430c"
+   ],
+   "kind": "layout proof",
+   "label": "Circle and Cross",
+   "rect": [
+    48,
+    333,
+    453,
+    53
+   ]
+  }
+ ]
+}

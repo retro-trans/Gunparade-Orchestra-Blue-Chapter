@@ -1,0 +1,88 @@
+{
+ "version": "0.1.5",
+ "size": [
+  640,
+  480
+ ],
+ "mode": "Temporary narration proofs in the 0.1.4 opening state. No Romcom route playback.",
+ "units": "Approximate x, y, width, height in capture pixels.",
+ "textArea": [
+  47,
+  326,
+  546,
+  91
+ ],
+ "substitutions": {
+  "%001A": "Yokoyama",
+  "%001B": "Higashihara"
+ },
+ "screens": [
+  {
+   "id": "11081_000140",
+   "file": "20261215_212523_772388_v015_kurano_proof_11081_000140_ea100a07_3935961a6d.png",
+   "rows": [
+    "11081:000140",
+    "11081:000159",
+    "11081:000176"
+   ],
+   "regions": {
+    "ink": [
+     47,
+     333,
+     354,
+     80
+    ]
+   }
+  },
+  {
+   "id": "11081_000099",
+   "file": "20261215_212546_276799_v015_kurano_proof_11081_000099_ea100a07_8fa686db31.png",
+   "rows": [
+    "11081:000099",
+    "11081:0000b2"
+   ],
+   "regions": {
+    "ink": [
+     47,
+     333,
+     291,
+     51
+    ]
+   }
+  },
+  {
+   "id": "11063_002301",
+   "file": "20261215_212557_413569_v015_kurano_proof_11063_002301_ea100a07_8e886dba61.png",
+   "rows": [
+    "11063:002301",
+    "11063:002317",
+    "11063:00233a"
+   ],
+   "regions": {
+    "ink": [
+     47,
+     333,
+     393,
+     80
+    ]
+   }
+  },
+  {
+   "id": "11081_0034ab",
+   "file": "20261215_212614_832686_v015_kurano_proof_11081_0034ab_ea100a07_745cd27576.png",
+   "rows": [
+    "11081:0034ab",
+    "11081:0034c8",
+    "11081:0034e1"
+   ],
+   "regions": {
+    "ink": [
+     47,
+     333,
+     479,
+     80
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "note": "Romcom keepsake stories. References are dialogue member and one-based row. Keep established roster spellings. Descriptions cover only the remembered encounters.",
+  "people": [
+    {
+      "jp": "シオネ",
+      "en": "Shione",
+      "full": "Shione Arada",
+      "gender": "female",
+      "role": "Girl remembered by Setoguchi",
+      "voice": "Kind to the ogre despite her strength",
+      "ref": "11447 rows 29–40",
+      "source": "https://www.alfasystem.net/novel/etc/return/16-1.htm"
+    },
+    {
+      "jp": "鬼",
+      "en": "ogre",
+      "nickname": "Deku",
+      "role": "Setoguchi in the memory",
+      "voice": "Broken speech, frightened and fond of Shione",
+      "ref": "11447 rows 29–40, 11449 row 41, 11451 rows 47–59",
+      "source": "https://www.alfasystem.net/novel/etc/return/16-1.htm"
+    },
+    {
+      "jp": "勇美",
+      "en": "Yumi",
+      "possible_identity": "Yumi Araigi",
+      "ref": "11447 row 49",
+      "source": "https://www.ne.jp/asahi/home/textnerd/gpm/words/g-mode.html",
+      "note": "Reading only. The interrupted recollection leaves the identity uncertain."
+    },
+    {
+      "jp": "加奈子",
+      "en": "Kanako",
+      "role": "Hiroshi Ishizuka's younger sister",
+      "gender": "female",
+      "ref": "11447 row 101, 11449 rows 126–128",
+      "source": "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+    },
+    {
+      "jp": "ちえぞー",
+      "en": "Chiezo",
+      "role": "Chie Nakayama's nickname for herself",
+      "ref": "11466 row 150",
+      "source": "SC3_6D_TXT.BIN"
+    }
+  ],
+  "terms": [
+    {
+      "jp": "グレートワイズマン",
+      "en": "Great Wise Man",
+      "ref": "11447 row 85",
+      "source": "https://www.alfasystem.net/novel/etc/gtp/0603.html",
+      "provisional": true
+    },
+    {
+      "jp": "黒にして兄弟",
+      "en": "Brothers in Black",
+      "ref": "11451 row 79",
+      "source": "https://nazomoe.pun.jp/mw/index.php?title=%E3%82%A8%E3%82%A4%E3%82%B8%E3%83%A3%E5%85%84%E5%BC%9F",
+      "provisional": true
+    },
+    {
+      "jp": "絢爛舞踏",
+      "en": "Kenran Buto",
+      "ref": "11451 row 121, HINT003.TXT",
+      "provisional": true
+    }
+  ]
+}

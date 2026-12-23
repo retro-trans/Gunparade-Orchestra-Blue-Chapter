@@ -1,0 +1,191 @@
+{
+ "version": "0.1.90",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. A disposable state started the original staff scene with Kurano. It tests the roll and its return, skipping ending conditions.",
+ "screens": [
+  {
+   "file": "20261221_024024_515827_v0190_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_024506_516347_v0190_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_024525_768870_v0190_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_024536_194359_v0190_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "staff_first",
+   "label": "Opening credit",
+   "kind": "temporary staff scene",
+   "file": "20261221_024629_494935_v0190_staff_first.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_plan",
+   "label": "Writers",
+   "kind": "temporary staff scene",
+   "file": "20261221_024641_557200_v0190_staff_plan.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_graphics",
+   "label": "Combat leads",
+   "kind": "temporary staff scene",
+   "file": "20261221_024721_756939_v0190_staff_graphics.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_music",
+   "label": "Voice recording",
+   "kind": "temporary staff scene",
+   "file": "20261221_024827_826170_v0190_staff_music.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_voices",
+   "label": "Huang and other voice credits",
+   "kind": "temporary staff scene",
+   "file": "20261221_025243_912835_v0190_staff_voices.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_cast",
+   "label": "Additional cast",
+   "kind": "temporary staff scene",
+   "file": "20261221_024851_262250_v0190_staff_cast.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_notice",
+   "label": "Font and MPEG notices",
+   "kind": "temporary staff scene",
+   "file": "20261221_025324_299337_v0190_staff_notice.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_rights",
+   "label": "Developers",
+   "kind": "temporary staff scene",
+   "file": "20261221_024935_141721_v0190_staff_rights.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_end",
+   "label": "Copyright overlaps the model",
+   "kind": "temporary staff scene",
+   "file": "20261221_025352_252034_v0190_staff_end.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "staff_copyright",
+   "label": "Return to the opening narration",
+   "kind": "temporary staff scene",
+   "file": "20261221_025018_821430_v0190_staff_copyright.png",
+   "rect": [
+    32,
+    0,
+    540,
+    480
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_025416_560010_v0190_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

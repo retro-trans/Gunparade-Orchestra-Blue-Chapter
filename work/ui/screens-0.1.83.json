@@ -1,0 +1,221 @@
+{
+ "version": "0.1.83",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show live gossip or karaoke scenes.",
+ "screens": [
+  {
+   "file": "20261221_000425_663503_v0183_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_000507_792366_v0183_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_000527_103150_v0183_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261221_000537_310075_v0183_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "rumor",
+   "label": "Two names in a rumor",
+   "ids": [
+    "11803:0016cb"
+   ],
+   "file": "20261221_000600_979167_v0183_kurano_proof_11803_0016cb_ea100a07_29aac63028.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "defense",
+   "label": "Saito defends a friend",
+   "ids": [
+    "11803:000ba4",
+    "11803:000bc8",
+    "11803:000be5"
+   ],
+   "file": "20261221_000613_710892_v0183_kurano_proof_11803_000ba4_ea100a07_5de5a3b9e0.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "warning",
+   "label": "Maho hears the rumor spread",
+   "ids": [
+    "11803:005f43",
+    "11803:005f59",
+    "11803:005f64"
+   ],
+   "file": "20261221_000625_732711_v0183_kurano_proof_11803_005f43_ea100a07_99ea757002.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "sakuma",
+   "label": "Sakuma as a master liar",
+   "ids": [
+    "11803:005127",
+    "11803:00513e",
+    "11803:00515f"
+   ],
+   "file": "20261221_000638_053319_v0183_kurano_proof_11803_005127_ea100a07_98fbd7200e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "pet",
+   "label": "Karaoke invitation with caller name",
+   "ids": [
+    "11865:000570",
+    "11865:00057f"
+   ],
+   "file": "20261221_000649_531967_v0183_kurano_proof_11865_000570_ea100a07_3669684893.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "secret",
+   "label": "Kaen issues secret orders",
+   "ids": [
+    "11865:001638",
+    "11865:001657",
+    "11865:001684"
+   ],
+   "file": "20261221_000702_243100_v0183_kurano_proof_11865_001638_ea100a07_5620c02ce7.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "success",
+   "label": "Tajima after a good outing",
+   "ids": [
+    "11865:0052e5",
+    "11865:0052fe",
+    "11865:00531d"
+   ],
+   "file": "20261221_000714_022055_v0183_kurano_proof_11865_0052e5_ea100a07_0e705c4c74.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "average",
+   "label": "Takigawa rates a mediocre outing",
+   "ids": [
+    "11865:007197",
+    "11865:0071c2",
+    "11865:0071df"
+   ],
+   "file": "20261221_000726_330163_v0183_kurano_proof_11865_007197_ea100a07_9aa85b1979.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "poor",
+   "label": "Wakamiya would rather do squats",
+   "ids": [
+    "11865:0099b6",
+    "11865:0099d7",
+    "11865:0099ea"
+   ],
+   "file": "20261221_000737_909130_v0183_kurano_proof_11865_0099b6_ea100a07_1669dfce6e.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "lesson_288",
+   "file": "20261221_000754_779353_v0183_lesson_288.png",
+   "kind": "temporary guide preview",
+   "label": "Options illustration and the first instruction",
+   "rect": [
+    128,
+    20,
+    384,
+    286
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "version": "0.1.66",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Capture pixels, x, y, width, height. Approximate except measured HUD glyph bounds.",
+ "route": "Muted PCSX2, cold boot through PINE. New Game, no transfer, Stargazing, Mizuho Kurano, Give a cute intro.",
+ "screens": [
+  {
+   "file": "20261220_185553_836950_v0166_title.png",
+   "id": "title",
+   "label": "Title menu",
+   "rect": [
+    48,
+    68,
+    192,
+    78
+   ]
+  },
+  {
+   "file": "20261220_185606_899998_v0166_cast.png",
+   "id": "cast",
+   "label": "Mizuho Kurano selected",
+   "rect": [
+    48,
+    68,
+    407,
+    61
+   ]
+  },
+  {
+   "file": "20261220_185730_215369_v0166_arrive.png",
+   "id": "arrive",
+   "label": "Village Center",
+   "rect": [
+    428,
+    20,
+    134,
+    24
+   ]
+  },
+  {
+   "file": "20261220_185834_320850_v0166_road.png",
+   "id": "road",
+   "label": "School Road",
+   "rect": [
+    428,
+    20,
+    118,
+    24
+   ]
+  },
+  {
+   "file": "20261220_185834_320850_v0166_road.png",
+   "id": "sign",
+   "label": "Japanese diner sign in scenery, pending",
+   "rect": [
+    175,
+    176,
+    41,
+    47
+   ]
+  },
+  {
+   "file": "20261220_185927_296373_v0166_introduce.png",
+   "id": "introduce",
+   "label": "Introduction request",
+   "rect": [
+    30,
+    310,
+    580,
+    109
+   ]
+  },
+  {
+   "file": "20261220_185933_171448_v0166_choices.png",
+   "id": "choices",
+   "label": "Cool, cute and dull introduction choices",
+   "rect": [
+    56,
+    88,
+    268,
+    114
+   ]
+  },
+  {
+   "file": "20261220_185933_171448_v0166_choices.png",
+   "id": "question",
+   "label": "What will you do?",
+   "rect": [
+    36,
+    348,
+    604,
+    69
+   ]
+  },
+  {
+   "file": "20261220_185955_055066_v0166_response.png",
+   "id": "response",
+   "label": "Result after choosing the second option",
+   "rect": [
+    32,
+    325,
+    576,
+    92
+   ]
+  },
+  {
+   "file": "20261220_190012_633041_v0166_resume.png",
+   "id": "resume",
+   "label": "Return to homeroom",
+   "rect": [
+    30,
+    310,
+    580,
+    109
+   ]
+  }
+ ]
+}

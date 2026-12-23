@@ -1,0 +1,307 @@
+{
+ "menus": [
+  {
+   "id": "11906:0a454e",
+   "jp": "はい",
+   "en": "Yes"
+  },
+  {
+   "id": "11906:0a455c",
+   "jp": "いいえ",
+   "en": "No"
+  },
+  {
+   "id": "11906:0a4577",
+   "jp": "戦闘説明",
+   "en": "Combat Guide"
+  },
+  {
+   "id": "11906:0a49dc",
+   "jp": "終了",
+   "en": "Exit"
+  },
+  {
+   "id": "11906:0a4b46",
+   "jp": "ブリーフィングについて",
+   "en": "Briefing"
+  },
+  {
+   "id": "11906:0a4b99",
+   "jp": "リザルトについて",
+   "en": "Results"
+  },
+  {
+   "id": "11906:0a4be6",
+   "jp": "兵器について",
+   "en": "Equipment"
+  },
+  {
+   "id": "11906:0a4c2f",
+   "jp": "兵科について",
+   "en": "Classes"
+  },
+  {
+   "id": "11906:0a4c78",
+   "jp": "戦闘メイン画面「表示説明」",
+   "en": "Battle HUD"
+  },
+  {
+   "id": "11906:0a4ccf",
+   "jp": "戦闘メイン画面「操作説明」",
+   "en": "Controls"
+  },
+  {
+   "id": "11906:0a4d26",
+   "jp": "コマンド選択画面について",
+   "en": "Orders"
+  },
+  {
+   "id": "11906:0a4d7b",
+   "jp": "全体メニューについて",
+   "en": "Main Menu"
+  },
+  {
+   "id": "11906:0a4dcc",
+   "jp": "オプション画面について",
+   "en": "Options"
+  },
+  {
+   "id": "11906:0a5708",
+   "jp": "ウォードレスって何なの？",
+   "en": "Wardress"
+  },
+  {
+   "id": "11906:0a572a",
+   "jp": "キャリアって何なの？",
+   "en": "Carriers"
+  },
+  {
+   "id": "11906:0a5748",
+   "jp": "戻る",
+   "en": "Back"
+  },
+  {
+   "id": "11906:0a57b2",
+   "jp": "動物兵器とは？",
+   "en": "War Animals"
+  },
+  {
+   "id": "11906:0a5c9d",
+   "jp": "動物兵器って何なの？",
+   "en": "War Animal Basics"
+  },
+  {
+   "id": "11906:0a5cbb",
+   "jp": "動物兵器の性格に関して",
+   "en": "Temperament"
+  },
+  {
+   "id": "11906:0a5cdb",
+   "jp": "動物兵器の体重について",
+   "en": "Weight"
+  },
+  {
+   "id": "11906:0a5cfb",
+   "jp": "動物兵器の乗り降りに関して",
+   "en": "Mount / Dismount"
+  },
+  {
+   "id": "11906:0a5d1f",
+   "jp": "動物兵器のダメージ回復に関して",
+   "en": "Healing"
+  },
+  {
+   "id": "11906:0a6078",
+   "jp": "兵科説明",
+   "en": "Class Overview"
+  },
+  {
+   "id": "11906:0a608a",
+   "jp": "戦車兵",
+   "en": "Tank Crew"
+  },
+  {
+   "id": "11906:0a609a",
+   "jp": "航空兵",
+   "en": "Pilot"
+  },
+  {
+   "id": "11906:0a60aa",
+   "jp": "突撃兵",
+   "en": "Assault"
+  },
+  {
+   "id": "11906:0a60ba",
+   "jp": "偵察兵",
+   "en": "Scout"
+  },
+  {
+   "id": "11906:0a60ca",
+   "jp": "狙撃兵",
+   "en": "Sniper"
+  },
+  {
+   "id": "11906:0a60da",
+   "jp": "砲撃兵",
+   "en": "Gunner"
+  },
+  {
+   "id": "11906:0a60ea",
+   "jp": "衛生兵",
+   "en": "Medic"
+  },
+  {
+   "id": "11906:0a60fa",
+   "jp": "整備兵",
+   "en": "Mechanic"
+  },
+  {
+   "id": "11906:0a6c7b",
+   "jp": "レーダーまわり",
+   "en": "Radar"
+  },
+  {
+   "id": "11906:0a6c93",
+   "jp": "自小隊情報",
+   "en": "Platoon Info"
+  },
+  {
+   "id": "11906:0a6ca7",
+   "jp": "メッセージ表示",
+   "en": "Messages"
+  },
+  {
+   "id": "11906:0a6cbf",
+   "jp": "識別表示",
+   "en": "ID Markers"
+  },
+  {
+   "id": "11906:0a6cd1",
+   "jp": "自小隊位置表示",
+   "en": "Platoon Position"
+  },
+  {
+   "id": "11906:0a6ce9",
+   "jp": "照準",
+   "en": "Reticle"
+  },
+  {
+   "id": "11906:0a6cf7",
+   "jp": "警戒システム",
+   "en": "Alert System"
+  },
+  {
+   "id": "11906:0a6d0d",
+   "jp": "狙撃モード",
+   "en": "Sniper Mode"
+  },
+  {
+   "id": "11906:0a8000",
+   "jp": "自機操作",
+   "en": "Unit Controls"
+  },
+  {
+   "id": "11906:0a801d",
+   "jp": "カメラ切り替え",
+   "en": "Switch Camera"
+  },
+  {
+   "id": "11906:0a8035",
+   "jp": "レーダー（２Ｄマップ）切り替え",
+   "en": "Radar and 2D Map"
+  },
+  {
+   "id": "11906:0a805d",
+   "jp": "画面切り替え",
+   "en": "Switch Screens"
+  },
+  {
+   "id": "11906:0a81e3",
+   "jp": "同調攻撃",
+   "en": "Sync Attack"
+  },
+  {
+   "id": "11906:0a8e85",
+   "jp": "表示説明",
+   "en": "Display"
+  },
+  {
+   "id": "11906:0a8e97",
+   "jp": "全体マップ",
+   "en": "Full Map"
+  },
+  {
+   "id": "11906:0a8eab",
+   "jp": "部下情報",
+   "en": "Subordinate Info"
+  },
+  {
+   "id": "11906:0a8ebd",
+   "jp": "コマンド設定（部下への指示）",
+   "en": "Issue Orders"
+  },
+  {
+   "id": "11906:0a9779",
+   "jp": "航空支援について",
+   "en": "Air Support"
+  },
+  {
+   "id": "11906:0a9793",
+   "jp": "全体待機、全体追従について",
+   "en": "Hold and Follow"
+  }
+ ],
+ "terms": {
+  "部隊編成": "Organize",
+  "作戦概要": "Overview",
+  "作戦開始": "Start Mission",
+  "戦力予算値": "force budget",
+  "戦力値": "WP",
+  "戦力ゲージ": "force gauges",
+  "部位耐久度": "part durability",
+  "戦車兵": "Tank Crew",
+  "アクター": "Actor",
+  "キャリア": "carrier",
+  "発見対応コマンド": "response to enemy contact",
+  "命令重視": "Orders",
+  "攻撃重視": "Attack",
+  "追跡重視": "Pursuit",
+  "守備重視": "Defense",
+  "全体待機": "All Hold",
+  "全体追従": "All Follow",
+  "同調攻撃": "Sync Attack",
+  "機嫌": "Mood",
+  "気性": "Temper",
+  "別働": "Split Up",
+  "騎乗": "Mount",
+  "鵺": "Nue",
+  "雷電": "Raiden",
+  "対馬": "Tsushima",
+  "対馬　強襲型": "Tsushima (Assault)",
+  "攻勢作戦": "Offensive",
+  "八瀬川": "Yase River",
+  "山道": "Mountain Road",
+  "司令幻獣": "Command Genju",
+  "戦況ポイント": "War Score",
+  "目標撃破": "Targets Down",
+  "戦況変動": "Tide of War",
+  "ゴブリンリーダー": "Goblin Leader",
+  "自動擲弾銃": "Auto Grenade Launcher",
+  "グラップルクロー": "Grapple Claw",
+  "整備ランク": "Repair Rank",
+  "大勝": "Major Victory"
+ },
+ "mapSources": [
+  "https://w.atwiki.jp/gpo-blue/pages/61.html",
+  "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/newsletter/no.744.pdf#page=14",
+  "https://adventure-j.com/ogasawara-islands/",
+  "https://kotobank.jp/word/%E5%85%AB%E7%80%AC%E5%B7%9D-1429371"
+ ],
+ "notes": [
+  "Yase River follows the English account of the Kominato trail on Chichijima. The combat wiki pairs this location with Mountain Road.",
+  "The combat illustrations abbreviate Vampire Bat to V-Bat, Goblin Leader to Goblin L and Mountain Road to Mt. Road.",
+  "CS154 uses Tank Crew as in skill help. The shorter status label is Tanker.",
+  "All Hold, All Follow, Split Up, Mount and the four contact priorities are provisional until the corresponding battle menus can be tested.",
+  "Menu sources are CSPCAQA slot 111. Numbered titles share the same terms as their captions."
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "version": "0.1.74",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate capture pixels, x, y, width, height.",
+ "route": "Muted PCSX2 through PINE. Cold boot to Kurano, June 1 and the dedication. Temporary previews use sample participants and the narration window with the current fonts. They do not show the live breakup event.",
+ "screens": [
+  {
+   "file": "20261220_214136_233351_v0174_title.png",
+   "id": "title",
+   "label": "Cold boot",
+   "rect": [
+    48,
+    68,
+    192,
+    79
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_214205_082406_v0174_cast.png",
+   "id": "cast",
+   "label": "Kurano selected",
+   "rect": [
+    33,
+    52,
+    420,
+    77
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_214235_439148_v0174_date.png",
+   "id": "date",
+   "label": "June 1",
+   "rect": [
+    98,
+    227,
+    292,
+    26
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "file": "20261220_214256_296288_v0174_dedication.png",
+   "id": "dedication",
+   "label": "Fully printed dedication anchor",
+   "rect": [
+    48,
+    102,
+    473,
+    221
+   ],
+   "kind": "gameplay"
+  },
+  {
+   "id": "uneasy",
+   "ids": [
+    "11828:0011e6",
+    "11828:00120c"
+   ],
+   "label": "Broaching the subject",
+   "file": "20261220_214310_834596_v0174_kurano_proof_11828_0011e6_ea100a07_fa598ff362.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "widest",
+   "ids": [
+    "11828:002433",
+    "11828:002452",
+    "11828:002467"
+   ],
+   "label": "Widest line of the request",
+   "file": "20261220_214323_874081_v0174_kurano_proof_11828_002433_ea100a07_9f383d3467.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "scipio",
+   "ids": [
+    "11828:003813",
+    "11828:00381e",
+    "11828:003845"
+   ],
+   "label": "Scipio accepts",
+   "file": "20261220_214334_764223_v0174_kurano_proof_11828_003813_ea100a07_d18527b850.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "breakup",
+   "ids": [
+    "11828:005401"
+   ],
+   "label": "Two-name result",
+   "file": "20261220_214346_095630_v0174_kurano_proof_11828_005401_ea100a07_e0cb489fbf.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "protest",
+   "ids": [
+    "11828:006cf4",
+    "11828:006d11"
+   ],
+   "label": "Shimashima objects",
+   "file": "20261220_214357_739385_v0174_kurano_proof_11828_006cf4_ea100a07_8bb7bf39f0.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "refusal",
+   "ids": [
+    "11828:00d140",
+    "11828:00d165"
+   ],
+   "label": "A vow across lives",
+   "file": "20261220_214408_840304_v0174_kurano_proof_11828_00d140_ea100a07_c1620f59ee.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "ended",
+   "ids": [
+    "11828:00e740",
+    "11828:00e74e",
+    "11828:00e768"
+   ],
+   "label": "The partner thinks it ended",
+   "file": "20261220_214421_576003_v0174_kurano_proof_11828_00e740_ea100a07_98dc321500.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  },
+  {
+   "id": "together",
+   "ids": [
+    "11828:00e77f",
+    "11828:00e78d",
+    "11828:00e7a9"
+   ],
+   "label": "The actor thinks it continues",
+   "file": "20261220_214434_236533_v0174_kurano_proof_11828_00e77f_ea100a07_cd6ae8a8dc.png",
+   "kind": "temporary narration proof",
+   "rect": [
+    47,
+    326,
+    546,
+    91
+   ]
+  }
+ ]
+}

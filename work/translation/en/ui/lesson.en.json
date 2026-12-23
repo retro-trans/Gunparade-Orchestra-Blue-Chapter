@@ -1,0 +1,1091 @@
+{
+ "objective": [
+  "Targets Down"
+ ],
+ "objectiveRadar": [
+  "Targets Down"
+ ],
+ "leader": [
+  "H. Ishizuka"
+ ],
+ "radarLeader": [
+  "",
+  "H. Ishizuka"
+ ],
+ "unit0": [
+  "Kurano"
+ ],
+ "order0F": [
+  "Follow"
+ ],
+ "order0H": [
+  "Hold"
+ ],
+ "order0N": [
+  "Normal"
+ ],
+ "unit1": [
+  "Nagano"
+ ],
+ "order1F": [
+  "Follow"
+ ],
+ "order1H": [
+  "Hold"
+ ],
+ "order1N": [
+  "Normal"
+ ],
+ "unit2": [
+  "Shima"
+ ],
+ "order2F": [
+  "Follow"
+ ],
+ "order2H": [
+  "Hold"
+ ],
+ "order2N": [
+  "Normal"
+ ],
+ "unit3": [
+  "Tsujino"
+ ],
+ "order3F": [
+  "Follow"
+ ],
+ "order3H": [
+  "Hold"
+ ],
+ "order3N": [
+  "Normal"
+ ],
+ "order4F": [
+  "Follow"
+ ],
+ "order4H": [
+  "Hold"
+ ],
+ "order4N": [
+  "Normal"
+ ],
+ "selected": [
+  "",
+  "",
+  "Tsujino",
+  "Hold",
+  "Shima",
+  "Hold"
+ ],
+ "mission": [
+  "Mission Info"
+ ],
+ "radar": [
+  "Radar"
+ ],
+ "platoon": [
+  "Platoon Info"
+ ],
+ "sortie": [
+  "Yase River",
+  "Mt. Road",
+  "Offensive"
+ ],
+ "report": [
+  "Shima here.",
+  "In position."
+ ],
+ "markers": [
+  "ID Markers"
+ ],
+ "enemy": [
+  "Enemy ID"
+ ],
+ "position": [
+  "Platoon",
+  "Positions"
+ ],
+ "aim269": [
+  "Reticle"
+ ],
+ "aim270": [
+  "Reticle"
+ ],
+ "aim271": [
+  "Reticle"
+ ],
+ "reload": [
+  "Loading",
+  "Next Round"
+ ],
+ "empty": [
+  "Out of",
+  "Ammo"
+ ],
+ "broken": [
+  "Malfunction",
+  "Broken"
+ ],
+ "alert": [
+  "Alert System"
+ ],
+ "vbat": [
+  "V-Bat"
+ ],
+ "locked": [
+  "V-Bat"
+ ],
+ "lock2": [
+  "V-Bat"
+ ],
+ "swarm": [
+  "V-Bat",
+  "V-Bat",
+  "V-Bat"
+ ],
+ "scope": [
+  "Kobold"
+ ],
+ "turret": [
+  "Minotaur",
+  "V-Bat"
+ ],
+ "air": [
+  "Goblin L",
+  "Gob",
+  ""
+ ],
+ "weapon": [
+  "Switch Weapon",
+  "Type 99 Sniper Rifle",
+  "Knife",
+  "",
+  ""
+ ],
+ "camera": [
+  "Switch Unit",
+  "Camera"
+ ],
+ "subWeapon": [
+  "Change Unit",
+  "Weapon",
+  "Type 97 Assault Rifle",
+  "Knife"
+ ],
+ "radarZoom": [
+  "Radar"
+ ],
+ "brief": [
+  "Mission Briefing",
+  "In this offensive, we will break through enemy lines",
+  "and destroy the command unit.",
+  "Skip",
+  "Next"
+ ],
+ "balance": [
+  "War Score   400 / Even",
+  "Select"
+ ],
+ "briefMenu": [
+  "Briefing Menu",
+  "Organize",
+  "Budget",
+  "Platoon Start",
+  "Unit     Combat Unit",
+  "Allies",
+  "Share",
+  "Allied Start",
+  "Overview",
+  "Offensive",
+  "Command Genju",
+  "Genju Intel",
+  "Difficulty 3",
+  "Scouts",
+  "Main",
+  "Artillery",
+  "Small",
+  "Medium",
+  "Small",
+  "Start Mission",
+  "OK"
+ ],
+ "allies": [
+  "Allies",
+  "Allied Share / Budget",
+  "Back"
+ ],
+ "organize": [
+  "Organize"
+ ],
+ "input": [
+  "Select",
+  "OK"
+ ],
+ "exitMenu": [
+  "Exit"
+ ],
+ "backMenu": [
+  "Back"
+ ],
+ "soldier0": [
+  "Hiroshi Ishizuka"
+ ],
+ "scout0": [
+  "Scout  Rank",
+  "Okinawa S",
+  "No carrier"
+ ],
+ "totals0": [
+  "Total Kills",
+  "Assault Rank",
+  "Clout"
+ ],
+ "soldier1": [
+  "Mizuho Kurano"
+ ],
+ "scout1": [
+  "Scout  Rank",
+  "Okinawa",
+  "No carrier"
+ ],
+ "totals1": [
+  "Total Kills",
+  "Scout Rank",
+  "Clout"
+ ],
+ "soldier2": [
+  "Eitaro Nagano"
+ ],
+ "scout2": [
+  "Scout  Rank",
+  "Okinawa",
+  "No carrier"
+ ],
+ "totals2": [
+  "Total Kills",
+  "Scout Rank",
+  "Clout"
+ ],
+ "soldier3": [
+  "Takeharu Shima"
+ ],
+ "scout3": [
+  "Scout  Rank",
+  "Okinawa",
+  "No carrier"
+ ],
+ "totals3": [
+  "Total Kills",
+  "Scout Rank",
+  "Clout"
+ ],
+ "soldier4": [
+  "Tomomi Tsujino"
+ ],
+ "scout4": [
+  "Scout  Rank",
+  "Okinawa",
+  "No carrier"
+ ],
+ "totals4": [
+  "Total Kills",
+  "Scout Rank",
+  "Clout"
+ ],
+ "missionInfo": [
+  "Mission   Offensive",
+  "Field     Yase River",
+  "Budget"
+ ],
+ "victory": [
+  "Major",
+  "Victory",
+  "Offensive",
+  "Enemy Losses",
+  "Our Losses",
+  "Targets Down"
+ ],
+ "resultsNext": [
+  "Next"
+ ],
+ "leaderStats": [
+  "Platoon Leader Results",
+  "Hiroshi Ishizuka",
+  "Kills",
+  "EXP Earned",
+  "Clout Earned",
+  "Mission",
+  "Difficulty",
+  "Operation",
+  "WP Budget",
+  "Ally Share",
+  "Major Victory",
+  "Level 1",
+  "Offensive",
+  "Units Defeated",
+  "Minotaur",
+  "Vampire Bat",
+  "Kobold",
+  "Goblin Leader"
+ ],
+ "statistics": [
+  "Combat Record"
+ ],
+ "scrap": [
+  "Damaged Carriers and Wardress",
+  "The following carriers and Wardress",
+  "are damaged and will be scrapped.",
+  "Okinawa S",
+  "Hiroshi Ishizuka"
+ ],
+ "equipment": [
+  "Name",
+  "WP",
+  "Type",
+  "kg",
+  "Classes",
+  "Main Stats",
+  "Weapons",
+  "Durability",
+  "Core",
+  "Weapons",
+  "Mobility",
+  "Armor",
+  "Arms",
+  "Change",
+  "Help",
+  "Back",
+  "Sub"
+ ],
+ "gear256": [
+  "Okinawa",
+  "Wardress",
+  "Tank",
+  "Air",
+  "Aslt",
+  "Sct",
+  "Snp",
+  "Gun",
+  "Med",
+  "Free",
+  "Free",
+  "Locked"
+ ],
+ "gear257": [
+  "Type 99 Amphib.",
+  "Carrier",
+  "Tank",
+  "Air",
+  "Aslt",
+  "Sct",
+  "Snp",
+  "Gun",
+  "Med",
+  "Fixed",
+  "Fixed",
+  "Locked"
+ ],
+ "gear298": [
+  "Tsushima (Assault)",
+  "Carrier",
+  "Tank",
+  "Air",
+  "Aslt",
+  "Sct",
+  "Snp",
+  "Gun",
+  "Med",
+  "Free",
+  "Fixed",
+  "Free"
+ ],
+ "amphib": [
+  "Auto Grenade Launcher",
+  "12.7 mm HMG"
+ ],
+ "claw": [
+  "Grapple Claw"
+ ],
+ "attributes": [
+  "Stats",
+  "Stamina",
+  "Spirit"
+ ],
+ "class": [
+  "Assault  Rank",
+  "Okinawa",
+  "No carrier",
+  "Class",
+  "The backbone of the infantry.",
+  "Many weapons to choose from.",
+  "Higher ranks boost firepower.",
+  "Skills Needed"
+ ],
+ "pickClass": [
+  "Tank Rank",
+  "Pilot Rank",
+  "Aslt Rank",
+  "Scout Rank",
+  "Sniper Rank",
+  "Gunner Rank",
+  "Medic Rank",
+  "Clout Cost",
+  "Clout"
+ ],
+ "repair": [
+  "Maintenance",
+  "Dock A",
+  "Okinawa",
+  "Eris Yamamoto",
+  "Hirokazu Takeda",
+  "Toshiro Suzuki",
+  "Eris Yamamoto",
+  "Hirokazu Takeda",
+  "Toshiro Suzuki",
+  "Masayoshi Ono",
+  "Rank",
+  "Rank",
+  "Rank",
+  "Rank",
+  "Repair Rank",
+  "Status",
+  "Standing by."
+ ],
+ "map": [
+  "Full Map",
+  "Offensive",
+  "Us",
+  "Enemy",
+  "Targets Down",
+  "Kurano",
+  "Nagano",
+  "Shima",
+  "Tsujino",
+  "Follow",
+  "Follow",
+  "Follow",
+  "Follow",
+  "Follow",
+  "Attack",
+  "Attack",
+  "Attack",
+  "Attack",
+  "Zoom",
+  "Select",
+  "Back",
+  "Filter"
+ ],
+ "all": [
+  "All"
+ ],
+ "follow": [
+  "Okinawa",
+  "Eitaro Nagano",
+  "Follow"
+ ],
+ "targetInfo": [
+  "Recon",
+  "S Tgt",
+  "Chase",
+  "Atk"
+ ],
+ "onlyEnemy": [
+  "Vampire Bat",
+  "Enemies",
+  "Map Filter"
+ ],
+ "slime": [
+  "String Slime",
+  "Unit Details"
+ ],
+ "forces": [
+  "Force Ratio"
+ ],
+ "fullMap": [
+  "Full Map"
+ ],
+ "units": [
+  "Unit Info"
+ ],
+ "main": [
+  "Main Menu",
+  "Clout Cost",
+  "Clout",
+  "Select",
+  "OK",
+  "Back"
+ ],
+ "support287": [
+  "Air Support Lv 1",
+  "Air Support Lv 2",
+  "Air Support Lv 3",
+  "All Follow",
+  "All Hold"
+ ],
+ "support296": [
+  "Air Support Lv 1",
+  "Air Support Lv 2",
+  "Air Support Lv 3",
+  "All Follow",
+  "All Hold"
+ ],
+ "assist": [
+  "Air support underway!"
+ ],
+ "settings": [
+  "Options",
+  "Effects",
+  "Voices",
+  "Message Speed",
+  "High",
+  "High",
+  "High",
+  "Normal",
+  "Zoom Map",
+  "Descend (Heli)",
+  "Cycle Camera",
+  "Select",
+  "Attack",
+  "Climb (Heli)",
+  "Orders",
+  "Options",
+  "Switch Weapon",
+  "OK",
+  "Cancel / Transform",
+  "Main Menu",
+  "Left Stick",
+  "Move / Select",
+  "Right Stick - Aim",
+  "R3 - Lock On / Scope",
+  "Select",
+  "Change",
+  "Back"
+ ],
+ "trend": [
+  "Tide of War",
+  "War",
+  "Winning",
+  "Ahead",
+  "Even",
+  "Behind",
+  "Losing",
+  "Recon",
+  "Daily",
+  "Jun 14",
+  "Jun 15",
+  "Jun 16",
+  "Jun 17",
+  "Jun 18",
+  "Jun 19",
+  "Jun 20"
+ ],
+ "commandTitle": [
+  "Choose a Command"
+ ],
+ "actionKeys": [
+  "Select",
+  "OK",
+  "Back"
+ ],
+ "singleKeys": [
+  "OK",
+  "Back"
+ ],
+ "readOn": [
+  "Next"
+ ],
+ "cloutUsage": [
+  "Clout Cost",
+  "Clout"
+ ],
+ "menu302,316": [
+  "Chat",
+  "Give training orders",
+  "Let's train together",
+  "Let's study together",
+  "Train skills together",
+  "Let's go to karaoke"
+ ],
+ "menu303": [
+  "Submit a requisition",
+  "Shop by mail",
+  "Organize units",
+  "Hangar list",
+  "War situation",
+  "Exit"
+ ],
+ "paperwork": [
+  "Administration",
+  "Select a task."
+ ],
+ "menu304": [
+  "Examine"
+ ],
+ "menu305": [
+  "Train abilities",
+  "Practice skills"
+ ],
+ "menu306": [
+  "Ask how they're doing",
+  "Ask what they like",
+  "Where are they?",
+  "Can I have that item?",
+  "Want to trade?",
+  "Here's a gift"
+ ],
+ "itemsSchool": [
+  "Items",
+  "A Network Cell lets you",
+  "run other programs."
+ ],
+ "menu308": [
+  "Network Cell",
+  "Cyber Fairy",
+  "Yakisoba Bun",
+  "Sports Paper",
+  "Shogi Piece"
+ ],
+ "menu323": [
+  "Network Cell",
+  "Cyber Fairy",
+  "Sports Drink",
+  "Chocolate",
+  "Military Quarterly",
+  "Shogi Piece"
+ ],
+ "menu309": [
+  "Call them over",
+  "Let's all hang out!",
+  "Group karaoke",
+  "Let's do our best!",
+  "Slack off",
+  "End the day"
+ ],
+ "locations": [
+  "View Locations",
+  "Below Obs.",
+  "Entrance",
+  "Gate",
+  "Field"
+ ],
+ "classQuestion": [
+  "Attend Class",
+  "Science is next. How hard will you try?"
+ ],
+ "menu313": [
+  "Give it my all",
+  "Normal effort",
+  "Slack off"
+ ],
+ "travel": [
+  "Map List",
+  "Where would you like to go?"
+ ],
+ "menu314": [
+  "Home",
+  "School Road",
+  "Back Gate",
+  "Village Center",
+  "Ogiura",
+  "Karaoke"
+ ],
+ "relations": [
+  "Current Relationships",
+  "Ishizuka",
+  "Kurano",
+  "Friend",
+  "Affec.",
+  "Trust",
+  "Neutral",
+  "Neutral",
+  "The two have",
+  "an ordinary",
+  "relationship."
+ ],
+ "lookPerson": [
+  "Serious",
+  "",
+  "",
+  "On the move",
+  "I won't stand for evil!",
+  "Ayako Miyako",
+  "Select",
+  "Status",
+  "Cancel"
+ ],
+ "smile": [
+  "Laugh",
+  "Junichi Tajima flashed a smile."
+ ],
+ "strategy": [
+  "H. Ishizuka",
+  "All right, let's start the strategy meeting."
+ ],
+ "lunch": [
+  "Cafeteria",
+  "Stamina",
+  "Spirit",
+  "Price",
+  "Cash",
+  "Stamina +100   Spirit +100"
+ ],
+ "menu320": [
+  "Jumbo Set Meal",
+  "Curry",
+  "Ramen",
+  "Udon",
+  "Beef Bowl",
+  "Water"
+ ],
+ "menu321": [
+  "Let's all hang out!",
+  "Let's do our best!",
+  "Slack off",
+  "End the day"
+ ],
+ "menu322": [
+  "Wardress",
+  "Carriers",
+  "Wardress Weapons",
+  "Carrier Weapons",
+  "Ammo",
+  "Food and Boosters"
+ ],
+ "requisition": [
+  "Requisition",
+  "Requisition Wardress."
+ ],
+ "shimashima": [
+  "Shimashima won't sit still."
+ ],
+ "menu330": [
+  "Train abilities"
+ ],
+ "trainTired": [
+  "Training wore me out.",
+  "Stamina",
+  "Spirit",
+  "Max Stamina"
+ ],
+ "excellent": [
+  "Great Success!"
+ ],
+ "headHome": [
+  "I was tired, so I decided to go home."
+ ],
+ "menu340": [
+  "Tactics Manual",
+  "World History",
+  "Gossip Column",
+  "Japanese History",
+  "Never mind"
+ ],
+ "study": [
+  "Knowledge Training",
+  "Which book will you study from?"
+ ],
+ "schoolHUD": [
+  "STA",
+  "SPR",
+  "Morale",
+  "Clout"
+ ],
+ "dateThu": [
+  "Thu, Jun 1"
+ ],
+ "dateMon": [
+  "Mon, Jun 5"
+ ],
+ "dateClipped": [
+  "",
+  "Thu, Jun 1"
+ ],
+ "walking301": [
+  "Classroom",
+  "12:52"
+ ],
+ "walking311": [
+  "School Road",
+  "15:06"
+ ],
+ "walking334": [
+  "Training Room",
+  "14:47"
+ ],
+ "walking335": [
+  "School Rear",
+  "11:35"
+ ],
+ "walking336": [
+  "Training Room",
+  "14:05"
+ ],
+ "walking337": [
+  "School Entrance",
+  "12:03"
+ ],
+ "walking338": [
+  "Inside Hangar",
+  "12:14"
+ ],
+ "walking339": [
+  "Home",
+  "12:19"
+ ],
+ "walking341": [
+  "Simulator Room",
+  "12:27"
+ ],
+ "walking342": [
+  "Infirmary",
+  "12:39"
+ ],
+ "walking343": [
+  "Comms Room",
+  "12:42"
+ ],
+ "walking344": [
+  "Comms Room",
+  "12:45"
+ ],
+ "walking345": [
+  "Below Obs.",
+  "12:51"
+ ],
+ "walking346": [
+  "Cafeteria",
+  "13:15"
+ ],
+ "walking347": [
+  "Inside Hangar",
+  "7:07"
+ ],
+ "walking348": [
+  "Observatory",
+  "7:21"
+ ],
+ "clockPartial": [
+  ""
+ ],
+ "schoolArrows": [
+  "Map Name",
+  "Date / Time",
+  "Clout",
+  "Stamina, Spirit",
+  "and Morale"
+ ],
+ "ring": [
+  "Multipurpose",
+  "Ring",
+  "Diner",
+  "Ake-",
+  "bono"
+ ],
+ "hours": [
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri",
+  "Sat",
+  "English",
+  "Japanese",
+  "Physics",
+  "Science",
+  "History",
+  "Music",
+  "Math",
+  "Tech",
+  "History",
+  "PE",
+  "Classics",
+  "PE",
+  "Science",
+  "Politics",
+  "English",
+  "Politics",
+  "Physics",
+  "Japanese",
+  "Classics",
+  "Geog.",
+  "IT",
+  "Geog.",
+  "IT",
+  "English",
+  "Home Ec",
+  "Math",
+  "Art",
+  "History",
+  "Science",
+  "Health",
+  "Period 1",
+  "Period 2",
+  "Period 3",
+  "Period 4",
+  "Period 5",
+  "Break",
+  "Break",
+  "Break",
+  "Lunch"
+ ],
+ "casting": [
+  "Choose the Cast",
+  "Select",
+  "OK",
+  "Status",
+  "Back"
+ ],
+ "castNames325": [
+  "Hiroshi Ishizuka",
+  "Tomomi Tsujino",
+  "Eitaro Nagano",
+  "Junichi Tajima",
+  "Koji Otsuka"
+ ],
+ "castNames327": [
+  "Hiroshi Ishizuka",
+  "Mizuho Kurano",
+  "Eitaro Nagano",
+  "Junichi Tajima",
+  "Koji Otsuka"
+ ],
+ "castNames328": [
+  "Hirokazu Takeda",
+  "Chie Nakayama",
+  "Yukari Tanoue",
+  "Azusa Hikomuro"
+ ],
+ "roles": [
+  "Hero",
+  "(Player)",
+  "Heroine",
+  "Rating +300",
+  "Friend",
+  "Rating +250",
+  "Comrade",
+  "Rating +150",
+  "Comrade",
+  "Rating +150"
+ ],
+ "classmates": [
+  "Classmate",
+  "Classmate",
+  "Classmate",
+  "Classmate"
+ ],
+ "profile325": [
+  "An honorable soldier from the navy.",
+  "He questions the need for a stargazing unit,",
+  "but works hard to do his duty all the same."
+ ],
+ "profile327": [
+  "She loves astronomy. Her mind wanders the stars",
+  "as she waits for her prince to arrive.",
+  "She's a first-rate marksman."
+ ],
+ "profile328": [
+  "A lonely girl who's shut everyone out.",
+  "She tries to drift through life as invisible",
+  "as the air itself."
+ ],
+ "statusDetails": [
+  "Name",
+  "Hiroshi Ishizuka",
+  "Age",
+  "Sex",
+  "M",
+  "Class",
+  "Scout",
+  "Rank",
+  "",
+  "Exp.",
+  "Grade",
+  "2nd Lt."
+ ],
+ "stats307": [
+  "Stats",
+  "Stamina",
+  "Spirit",
+  "Morale",
+  "Fitness",
+  "Knowledge",
+  "Military",
+  "World",
+  "Gossip",
+  "History",
+  "Charm",
+  "Dexterity"
+ ],
+ "stats324": [
+  "Stats",
+  "Stamina",
+  "Spirit",
+  "Morale",
+  "Fitness",
+  "Knowledge",
+  "Military",
+  "World",
+  "Gossip",
+  "History",
+  "Charm",
+  "Dexterity"
+ ],
+ "funds": [
+  "Clout",
+  "Cash",
+  "Sub",
+  "Items"
+ ],
+ "statusKeys": [
+  "Help",
+  "Back"
+ ],
+ "studentTraits": [
+  "Traits",
+  "Traits",
+  "Conditions",
+  "Main",
+  "Sub",
+  "Latent",
+  "Trait 1",
+  "Class rep type",
+  "Trait 2",
+  "Many burdens",
+  "Trait 1",
+  "Lost family",
+  "Trait 2",
+  "Hates war",
+  "Trait 1",
+  "Go / Shogi",
+  "Trait 2",
+  "Intellectual",
+  "Select",
+  "OK",
+  "Back"
+ ],
+ "skillPanel": [
+  "Skills",
+  "Melee",
+  "Aim",
+  "Arty.",
+  "Med.",
+  "Drive",
+  "Pilot",
+  "Comp.",
+  "Maint.",
+  "Music",
+  "Lead",
+  "Strat.",
+  "Dev.",
+  "Home",
+  "Discr.",
+  "Talk",
+  "Admin",
+  "Sync",
+  "Sight",
+  "Genius",
+  "Luck",
+  "Medals",
+  "Sub"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "language": "en",
+ "source": "SCPS-15110 CS150TXT.BIN. Numbers refer to original one-based dialogue rows. Check equipment against inventory names and rows 578–798 against the homeroom review at member 12014.",
+ "units": {
+  "自衛軍": "Self-Defense Army",
+  "警備師団": "Security Division",
+  "警護師団": "Guard Division",
+  "山岳騎兵": "mountain cavalry",
+  "海軍陸戦隊": "naval landing force",
+  "海兵隊": "Marine Corps",
+  "５１２１小隊": "5121st Platoon"
+ },
+ "maps": {
+  "内之浦": "Uchinoura",
+  "関門海峡": "Kanmon Strait",
+  "中国山地": "Chugoku Mountains",
+  "硫黄島": "Iwo Jima",
+  "駿河湾": "Suruga Bay",
+  "熊本要塞": "Kumamoto Fortress"
+ },
+ "projects": {
+  "糸川作戦": "Operation Itokawa",
+  "糸川計画": "Project Itokawa"
+ },
+ "combat": {
+  "攻撃重視": "Attack Focus",
+  "追跡重視": "Pursuit Focus",
+  "命令重視": "Order Focus",
+  "栄光号": "Glory",
+  "光焔号": "Blaze",
+  "Ｇアサルト": "G Assault",
+  "零式減口径砲": "Type 0 Subcal. Gun",
+  "騎兵槍": "Cavalry Lance",
+  "騎兵銃": "carbine"
+ },
+ "animals": {
+  "鵺": "Nue",
+  "雷電": "Raiden",
+  "月光": "Gekko",
+  "隼": "Hayabusa",
+  "疾風": "Hayate"
+ },
+ "enemies": {
+  "ゴブリン": "Goblin",
+  "スキュラ": "Scylla",
+  "ヒトウバン": "Hitoban",
+  "バジリスク": "Basilisk",
+  "オウルベアー": "Owlbear",
+  "オウルベア": "Owlbear",
+  "コボルト": "Kobold",
+  "ゴルゴーン": "Gorgon",
+  "ミノタウロス": "Minotaur",
+  "ヴァンパイアバット": "Vampire Bat",
+  "ストリングスライム": "String Slime",
+  "Ｇ・トード": "G. Toad",
+  "Ｇ・タランテラ": "G. Tarantella",
+  "ヘカトンケイル": "Hecatoncheir"
+ },
+ "notes": [
+  "Hitoban follows the project's unmarked long vowels. Provisional spelling pending an in-game English label.",
+  "Attack, Pursuit and Order Focus are provisional instructional terms. Compare the tactical UI when that screen is localized.",
+  "The count's 0.124 list uses the longer Owlbear spelling. Osako and Zengyo use the shorter one.",
+  "Operation and Project refer to the same Itokawa program.",
+  "Guard Division uses the wording of 108th Guard Division in terms.json. Kojima's Security Division has a different source term."
+ ],
+ "references": [
+  "https://w.atwiki.jp/sakaki-gunparade/pages/46.html",
+  "SCPS-15110 11878 rows 87–108, 308–386, 403–423, 548–553, 637–677, 729–774, 816–821, 891–902, 1075–1103 and 1383–1431."
+ ]
+}

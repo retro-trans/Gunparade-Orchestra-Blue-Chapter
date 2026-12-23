@@ -1,0 +1,118 @@
+{
+ "version": "0.1.120",
+ "size": [
+  640,
+  480
+ ],
+ "units": "Approximate x, y, width, height in pixels",
+ "screens": [
+  {
+   "file": "20261223_173309_025830_qa120_v02.png",
+   "id": "v02",
+   "label": "Japanese pickup message",
+   "rect": [
+    45,
+    324,
+    235,
+    49
+   ],
+   "note": "At 11:52 press Circle near the classroom lockers. Expected \u201cFound a notebook!\u201d The Japanese suffix with punctuation is present at SCPS_151.10 file offset 0x292DF8. Check the item name lookup as well."
+  },
+  {
+   "file": "20261223_173359_220429_qa120_x01.png",
+   "id": "x01",
+   "label": "Inventory control",
+   "rect": [
+    35,
+    78,
+    410,
+    343
+   ],
+   "note": "Square shows Notebook and a complete English description."
+  },
+  {
+   "file": "20261223_173139_705460_qa120_q05.png",
+   "id": "q05",
+   "label": "Clipped surname",
+   "rect": [
+    508,
+    75,
+    132,
+    40
+   ],
+   "note": "Choose We could be friends after meeting Chie. Nakayama extends past the right border. Right-align within the panel and test long surnames."
+  },
+  {
+   "file": "20261223_173224_030719_qa120_s04.png",
+   "id": "s04",
+   "label": "Short surname control",
+   "rect": [
+    508,
+    75,
+    132,
+    40
+   ],
+   "note": "Osako fits in the same result panel."
+  },
+  {
+   "file": "20261223_173619_799485_qa120_zf03.png",
+   "id": "zf03",
+   "label": "Japanese rank and incorrect recovery totals",
+   "rect": [
+    40,
+    100,
+    362,
+    160
+   ],
+   "note": "After declining the save and confirming continuation, the June 2 pay screen displays the Japanese rank for Second Lieutenant. Stamina +68 and Spirit +83 both lead to 0/0. The arrows and totals also start in different columns. Check value formatting before assuming any damage to game data."
+  },
+  {
+   "file": "20261223_173526_142312_qa120_zc02.png",
+   "id": "zc02",
+   "label": "Prior stats",
+   "rect": [
+    10,
+    58,
+    615,
+    358
+   ],
+   "note": "June 1 Reports shows maximum Stamina 90 and Spirit 110. Both shoulder buttons say Next. Both toggle the two pages, so Switch would be clearer."
+  },
+  {
+   "file": "20261223_172616_920939_qa120_c07.png",
+   "id": "c07",
+   "label": "Ordinal error",
+   "rect": [
+    130,
+    128,
+    397,
+    161
+   ],
+   "note": "211th Astronomy Team should read 211st Astronomy Team. Confirmed in opening.en.json and battle_shared.en.json."
+  },
+  {
+   "file": "20261223_173054_577578_qa120_o02.png",
+   "id": "o02",
+   "label": "Minor visual artifact",
+   "rect": [
+    0,
+    415,
+    67,
+    10
+   ],
+   "note": "Small dark marks remain below the status item description after text settles. Compare against the original renderer before attributing this to translation."
+  },
+  {
+   "file": "20261223_173635_113472_qa120_zg05.png",
+   "id": "zg05",
+   "label": "June 2 checkpoint",
+   "rect": [
+    22,
+    267,
+    596,
+    157
+   ],
+   "note": "Osako arrives at home. Matching PINE state retained."
+  }
+ ]
+}
